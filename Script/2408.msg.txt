@@ -1,1173 +1,1194 @@
-#### File 2: 2 ####
-#Upper Window; Size: 6; Elbert
-■■■■■■■Well,　this　is　the　place　where　Lord
-Reese　said　we　should　rendezvous...
+#### File 1: 2 ####
+#Upper Window; Size: 6; Элберт
+■■■■■■■Стало быть, здесь лорд Риз велел
+назначить встречу...
 -----------------------
-#Upper Window; Size: 6; Elbert
-■Oh,●[30]　is　that　a　message?
+#Upper Window; Size: 6; Элберт
+■А, это что?●[30] Послание?
 -----------------------
-#Lower Window; Size: 6; Christine
-■■■■Yes,●[30]　it's　from　General　Ward.
+#Lower Window; Size: 6; Кристина
+■■■■Именно так,●[30]　от генерала Уорда.
 -----------------------
-#Lower Window; Size: 6; Christine
-■"We　have　come　across　a　group　of
-Narvian　deserters　nearby.
+#Lower Window; Size: 6; Кристина
+■"Мы столкнулись с шайкой нарвийских
+клятвопреступников.
 -----------------------
-#Lower Window; Size: 6; Christine
+#Lower Window; Size: 6; Кристина
 
-Please　ride　out　to　aid　us　in
-defending　the　village　to　the　east."
+Немедля седлайте коней и скачите 
+вслед нам - отстаивать восточное село."
 -----------------------
-#Upper Window; Size: 6; Elbert
-■■■Well,●[30]　if　those　are　your　dear　daddy's
-orders,●[30]　we'd　better　get　going!
+#Upper Window; Size: 6; Элберт
+■■■Что ж,●[30]　коли таков приказ
+твоего дражайшего батюшки,●[30]
+нам лучше поспешить!!
 -----------------------
-#Lower Window; Size: 6; Christine
-■■■Elbert,●[20]　be　serious.●[60]
-He　may　be　my　father,●[20]　but　he's
-Lord　Reese's　adjutant　first.
+#Lower Window; Size: 6; Кристина
+■■■Элберт,●[20]　оставь эти шутки при себе.●[60]
+Отец мне иль нет,●[20]　но вперёд всему
+он адъютантом лорду Ризу служит.
 -----------------------
-#Upper Window; Size: 6; Elbert
-■■■Ha　ha　ha,●[40]　I'm　only　teasing.●[60]
-Yes,●[30]　let's　head　out.
+#Upper Window; Size: 6; Элберт
+■■■Ха-ха-ха,●[40]　я лишь шучу.●[60]
+Твоя правда, Крис,●[30]　пора в путь.
 -----------------------
-#Upper Window; Size: 6; Elbert
-■Although,●[15]　if　the　General　is　leading,●[30]
-the　battle　will　probably　be　over
-before　we　even　make　it　there.
+#Upper Window; Size: 6; Элберт
+■Вот только,●[15]　коль за дело взялся воевода,●[30]
+глядишь, бой утихнет прежде, чем
+доскачем мы к назначенному месту.
 -----------------------
-#Upper Window; Size: 6; Elbert
-■I　can't　imagine　him　leaving　behind
-any　stragglers　just　for　us.
+#Upper Window; Size: 6; Элберт
+■Уж он-то недобитков не сбережёт
+на нашу долю.
 -----------------------
-#Lower Window; Size: 6; Christine
+#Lower Window; Size: 6; Кристина
 ■■■...●[10]...
 -----------------------
 ###### End ######
 
 #### File 3: 3 ####
-#Upper Window; Size: 6; Ritchens
-■■■■■■■Gah...●[30]
-Don't　act　like　you've　won...
+#Upper Window; Size: 6; Риченс
+■■■■■■■Ха...●[30]
+Не рано ли ты празднуешь победу?..
 -----------------------
-#Upper Window; Size: 6; Ritchens
+#Upper Window; Size: 6; Риченс
 
-In　the　end,●[10]　you'll　end　up　in　the
-same　rotten　pits　as　the　rest　of　us...
+В конечном счёте,●[10]　вас самих схоронят
+в той же смрадной яме,●[30] в которой 
+вы сегодня закопали нас...
 -----------------------
 ■■
 ###### End ######
 
 #### File 4: 4 ####
-#Upper Window; Size: 6; Ritchens
-■■■■■■■■Gah,　get　your　filthy　hands　off　me!●[30]
-You　won't　get　away　with　this...!
+#Upper Window; Size: 6; Риченс
+■■■■■■■■Гр-р, прочь свои грязные лапы, тварь!●[30]
+Попомни моё слово, я горько отплачу 
+вам всем за это!..
 -----------------------
 ■■
 ###### End ######
 
 #### File 5: 5 ####
-#Upper Window; Size: 6; Reese
-■■■■■■■Are　you　Sister　Izerna?
+#Upper Window; Size: 6; Риз
+■■■■■■■Вы, стало быть, сестра Изерна?
 -----------------------
-#Upper Window; Size: 6; Izerna
-■■■■■■Yes,●[30]　I　am...
+#Upper Window; Size: 6; Изерна
+■■■■■■Да,●[30]　я самая, о добрый рыцарь...
 -----------------------
-#Upper Window; Size: 6; Reese
-■■■■■■The　Father　is　worried　about　you.●[60]
-I　will　have　one　of　my　knights
-escort　you　back　to　the　abbey.
+#Upper Window; Size: 6; Риз
+■■■■■■Святой отец тревожился о вас.●[60]
+Я повелю одному из своих рыцарей
+препроводить вас обратно до обители.
 -----------------------
-#Upper Window; Size: 4; Izerna
-■■■■■■The　Father...?●[60]
-Has　something　happened?
+#Upper Window; Size: 4; Изерна
+■■■■■■Святой отец...?●[60]
+Неужто что-то стряслось?
 -----------------------
-#Upper Window; Size: 6; Reese
-■■■■■■I'll　let　him　explain　the　situation,●[60]
-as　I　must　attend　to　the　battle.●[60]
-Do　excuse　me,　Sister.
+#Upper Window; Size: 6; Риз
+■■■■■■Святой отец вам сам всё растолкует.●[60]
+Не обессудьте, сестра.●[60]но долг зовёт
+меня на поле брани.
 -----------------------
-#Upper Window; Size: 6; Izerna
-■■■■■■You're　here　to　save　the　town?!
+#Upper Window; Size: 6; Изерна
+■■■■■■Неужто вы прибыли сюда, чтобы
+избавить нас от беды?!
 -----------------------
-#Upper Window; Size: 6; Izerna
-■Thank　goodness...●[30]
-I'd　heard　from　the　Father　that
-there　wouldn't　be　any　help...
+#Upper Window; Size: 6; Изерна
+■Хвала Тебе, о Верия Светоносная...●[30]
+Святой отец скорбел, что
+не дождёмся мы подмоги...
 -----------------------
-#Upper Window; Size: 6; Izerna
-■In　that　case,　I　will　accompany　you.
+#Upper Window; Size: 6; Изерна
+■Коль скоро так, последую я вслед за вами.
 -----------------------
-#Upper Window; Size: 6; Reese
-■■■■■■Accompany　me?●[60]
-I'm　afraid　I　can't　allow　that.
+#Upper Window; Size: 6; Риз
+■■■■■■Последовать за нами?●[60]
+Боюсь, подобного не вправе я дозволить.
 -----------------------
-#Upper Window; Size: 6; Reese
-■As　I　said,　you　must　return
-to　the　abbey　in　your　village.
+#Upper Window; Size: 6; Риз
+■Я повторюсь, сестра, вам надлежит
+вернуться к воротам родной обители.
 -----------------------
-#Upper Window; Size: 6; Izerna
-■■■■■■If　I　am　to　live　in　accordance　with
-the　teachings　of　Veria,●[30]　I　can't　simply
-run　away　from　this!
+#Upper Window; Size: 6; Изерна
+■■■■■■Покуда следую заветам Верии,●[30]
+не вправе я бежать из малодушья,
+подальше от чужой беды!
 -----------------------
-#Upper Window; Size: 6; Izerna
-■I　can　help　save　the　lives　of
-your　soldiers,　sir　knight!
+#Upper Window; Size: 6; Изерна
+■В моих силах сохранить жизни вашим
+ратникам, о досточтимый рыцарь!
 -----------------------
-#Upper Window; Size: 6; Izerna
-■I　beg　of　you,　don't　simply
-send　me　away!
+#Upper Window; Size: 6; Изерна
+■Молю вас, сударь, не гоните меня
+прочь!
 -----------------------
-#Upper Window; Size: 6; Reese
-■■■■■■I　wouldn't　want　to　hinder　your
-clerical　duties...●[60]　However...●[60]
-...I'll　leave　it　to　your　discretion.
+#Upper Window; Size: 6; Риз
+■■■■■■Как рыцарь Верии, не смею я чинить
+преград для дел праведных...●[60]
+...Поступайте,●[20] как велит вам сердце.
 -----------------------
-#Upper Window; Size: 6; Izerna
-■■■■■■Thank　you　very　much!●[60]
-May　I　have　your　name,　good　sir?
+#Upper Window; Size: 6; Изерна
+■■■■■■Сердечно благодарю вас!●[60]
+Могу ли я узнать ваше имя,
+добрый сударь?
 -----------------------
-#Upper Window; Size: 6; Reese
-■■■■■■I'm　Reese,●[30]　heir　to　the　March　of　Sinon.
+#Upper Window; Size: 6; Риз
+■■■■■■Имя моё — Риз,●[30]　сын маркграфа
+Бернстола Синонского.
 -----------------------
-#Upper Window; Size: 6; Izerna
-■■■■■■What?●[30]　You're　Lord　Reese
-of　Sinon?!
+#Upper Window; Size: 6; Изерна
+■■■■■■Как?●[30]　Так вы - лорд Риз Синонский?!
 -----------------------
-#Upper Window; Size: 6; Reese
-■■■■■■Is　something　the　matter?
+#Upper Window; Size: 6; Риз
+■■■■■■Мой ответ чем-то смутил вас, сестра?
 -----------------------
-#Upper Window; Size: 6; Izerna
-■■■■■■Ah...●[30]　No,　milord...●[60]
+#Upper Window; Size: 6; Изерна
+■■■■■■Ах...●[30]　Отнюдь, милорд...●[60]
 -----------------------
-#Upper Window; Size: 6; Izerna
+#Upper Window; Size: 6; Изерна
 
-I　fear　I　may　have　spoken　too
-brazenly　to　you　earlier...●[60]
+Я лишь стыжусь того, как непочтительно
+ обошлась с вами...●[60]
 -----------------------
-#Upper Window; Size: 6; Izerna
+#Upper Window; Size: 6; Изерна
 
-I　beg　your　forgiveness!
+Прошу простить меня за дерзость!
 -----------------------
-#Upper Window; Size: 6; Reese
-■■■■■■I-It's　really　not　a　problem...
+#Upper Window; Size: 6; Риз
+■■■■■■П-Право, сестра, я не держу на вас обиды...
 -----------------------
 ■■
 ###### End ######
 
 #### File 6: 6 ####
-#Upper Window; Size: 6; Reese
-■■■■■■■It　seems　most　of　the　deserters
-have　been　cleared　out.
+#Upper Window; Size: 6; Риз
+■■■■■■■Полагаю, главные силы изменников
+разбиты.
 -----------------------
-#Upper Window; Size: 6; Ward
-■■■■■■With　their　leader　dead,
-the　remnants　should　scatter.●[60]
-The　villagers　will　be　safe　now.
+#Upper Window; Size: 6; Уорд
+■■■■■■Да, милорд. Лишившись предводителя,
+уцелевшие смутьяны живо разбегутся
+кто куда.●[60] Селянам они больше не угроза.
 -----------------------
-#Upper Window; Size: 5; Reese
-■■■■The　Father　should　be　able　to
-take　care　of　the　rest,　then.●[60]
-Come,　let's　hurry　onward.
+#Upper Window; Size: 5; Риз
+■■■■С остальным святой отец
+управится и сам.●[60]
+Не будем медлить. В путь.
 -----------------------
-#Upper Window; Size: 5; Reese
-■If　we　linger　for　much　longer,
-the　sun　will　set　on　us.
+#Upper Window; Size: 5; Риз
+■Задержимся ещё хоть ненадолго —
+закат застанет нас в дороге.
 -----------------------
-#Upper Window; Size: 4; Ward
-■■■■■■As　you　command,　milord.
+#Upper Window; Size: 4; Уорд
+■■■■■■Воля ваша, лорд Риз.
 -----------------------
 ■■
 ###### End ######
 
 #### File 7: 7 ####
-#Upper Window; Size: 6; Reese
-■■■■■■■It　seems　most　of　the　deserters
-have　been　cleared　out.
+#Upper Window; Size: 6; Риз
+■■■■■■■Полагаю, главные силы изменников
+разбиты.
 -----------------------
-#Upper Window; Size: 6; Ward
-■■■■■■With　their　leader　dead,
-the　remnants　should　scatter.●[60]
-The　villagers　will　be　safe　now.
+#Upper Window; Size: 6; Уорд
+■■■■■■Да, милорд. Лишившись предводителя, 
+уцелевшие смутьяны живо разбегутся
+кто куда.●[60] Селянам они больше не угроза.
 -----------------------
-#Upper Window; Size: 5; Reese
-■■■■The　Father　should　be　able　to
-take　care　of　the　rest,　then.●[60]
-Come,　let's　hurry　onward.
+#Upper Window; Size: 5; Риз
+■■■■С остальным святой отец
+управится и сам.●[60]
+Не будем медлить. В путь.
 -----------------------
-#Upper Window; Size: 5; Reese
-■If　we　linger　for　much　longer,
-the　sun　will　set　on　us.
+#Upper Window; Size: 5; Риз
+■Задержимся ещё хоть ненадолго —
+закат застанет нас в дороге.
 -----------------------
-#Upper Window; Size: 4; Ward
-■■■■■■As　you　command,　milord.
+#Upper Window; Size: 4; Уорд
+■■■■■■Воля ваша, лорд Риз.
 -----------------------
-#Upper Window; Size: 6; Reese
-■■■■■■As　for　you,　Sister　Izerna,●[30]
-I　am　relieved　that　we　were　able
-to　reach　you　safely　in　time.
+#Upper Window; Size: 6; Риз
+■■■■■■Что же до вас, сестра Изерна,●[30]
+тревога отпустила душу оттого,
+что вовремя поспели вам на выручку.
 -----------------------
-#Upper Window; Size: 5; Izerna
-■■■■■■I'm　terribly　sorry　to　have
-inconvenienced　you　so...
+#Upper Window; Size: 5; Изерна
+■■■■■■Прошу простить великодушно, что
+обременила вас заботами...
 -----------------------
-#Upper Window; Size: 5; Izerna
-■You　and　all　the　Sinon　Knights
-have　done　a　great　deed　this　day.
+#Upper Window; Size: 5; Изерна
+■Вы и всё славное воинство Синона
+свершили нынче великий подвиг.
 -----------------------
-#Upper Window; Size: 6; Reese
-■■■■■■You　flatter　me,　Sister.●[60]
-Now　then,●[30]　I　trust　you'll　let　us
-escort　you　as　far　as　Navaron?
+#Upper Window; Size: 6; Риз
+■■■■■■Вы льстите мне, сестра.●[60]
+Что ж,●[30]　полагаю, вы позволите нам
+сопроводить вас до самого Наварона?
 -----------------------
-#Upper Window; Size: 6; Izerna
-■■■■■■That　would　be　very　kind　of　you.●[60]
-I　am　anxious　to　rejoin　the　Father
-and　the　rest　of　my　order...
+#Upper Window; Size: 6; Изерна
+■■■■■■Премного благодарствую, милорд.●[60]
+Мне не терпится вновь воссоединиться
+со святым отцом и сёстрами по вере...
 -----------------------
-#Upper Window; Size: 6; Reese
-■■■■■■I'll　see　to　it　that　you　do.
+#Upper Window; Size: 6; Риз
+■■■■■■Если таково ваше желание, то так
+тому и быть. Даю слово рыцаря.
 -----------------------
-#Upper Window; Size: 6; Reese
+#Upper Window; Size: 6; Риз
 
-We'll　be　stationed　in　Navaron　for
-some　time,　I　imagine,●[30]　so　we　may　be
-seeing　more　of　you　in　the　future.
+Мы остановимся в Навароне на долгий
+срок. Смею надеяться,●[30]　что мы впредь
+ещё не раз свидимся с вами, сестра.
 -----------------------
-#Upper Window; Size: 6; Izerna
-■■■■I　see!●[60]
-I　pray　that　is　the　case.
+#Upper Window; Size: 6; Изерна
+■■■■Неужто!●[60]
+Буду молиться, дабы так и случилось.
 -----------------------
 ■■
 ###### End ######
 
 #### File 8: 8 ####
-#Upper Window; Size: 6; Dean
-■■■■■■■Members　of　the　League?●[60]
-Whew...●[60]　Now　that　you're　here,
-this'll　be　much　easier.
+#Upper Window; Size: 6; Дин
+■■■■■■■Вояки Лиги, стало быть?●[60]
+Фух...●[60]　Раз уж вы подоспели, 
+мы живо тут со всем управимся.
 -----------------------
 ###### End ######
 
-#### File 9: 10 ####
-#Lower Window; Size: 6; Dean
-■■■■■■■Sorry　for　the　wait.
+#### File 9: 9 ####
+#Upper Window; Size: 6; Риченс
+■■■■■■■А вы ещё что за сброд?
 -----------------------
-#Upper Window; Size: 6; Izerna
-■■■■What　did　you　do　to　that　man?
------------------------
-#Lower Window; Size: 6; Dean
-■■■...Can't　you　see　the　blood　all
-over　my　clothes?
------------------------
-#Upper Window; Size: 6; Izerna
-■■■No...●[60]
-You　mean...●[45]　you　killed　him?!
------------------------
-#Lower Window; Size: 6; Dean
-■■■Of　course　I　did.●[50]
-If　I　hadn't,●[15]　he　would've　just　gone
-on　causing　trouble　for　everyone.
------------------------
-#Upper Window; Size: 6; Izerna
-■■■Oh　Goddess...●[45]
-Please　forgive　this　terrible　sinner...
------------------------
-#Lower Window; Size: 6; Dean
-■■■...●[10]...
------------------------
-#Lower Window; Size: 6; Dean
-■...Look,●[15]　Sister.●[50]
-This　place　is　dangerous.●[60]
-You　should　get　out　of　here.
------------------------
-#Lower Window; Size: 6; Dean
-■Cross　the　river　to　the　north,●[10]
-then　go　west　till　you　find　a　road.●[60]
-Follow　it　to　get　to　a　village.
------------------------
-#Upper Window; Size: 6; Izerna
-■■■Okay...●[60]
-Ah...●[10]　Your　shoulder...●[60]
-Are　you　wounded?
------------------------
-#Lower Window; Size: 6; Dean
-■■■Oh,　this?●[30]　Don't　worry.●[60]
-It's　not　that　bad.
------------------------
-#Upper Window; Size: 6; Izerna
-■■■Yes,●[15]　it　is!●[60]
-Hold　still,●[35]　I'll　heal　you!
------------------------
-#Upper Window; Size: 6; Izerna
-■O　Compassionate　Mother,●[30]　please
-hear　the　plea　of　thy　loyal　servant...
------------------------
-#Upper Window; Size: 6; Izerna
-■Let　thy　light　bring　renewed
-life　to　this　man...
------------------------
-###### End ######
+#Upper Window; Size: 6; Риченс
 
-#### File 10: 9 ####
-#Upper Window; Size: 6; Ritchens
-■■■■■■■And　just　who　are　you?
------------------------
-#Upper Window; Size: 6; Ritchens
-
-...The　Berwick　League,　eh?●[60]
-The　League　can　rot　for　all　I　care!
+...Что, Бервикская Лига?●[60]
+Катитесь в бездну, вы и ваша Лига!
 -----------------------
 ■■
 ###### End ######
 
+#### File 10: 10 ####
+#Lower Window; Size: 6; Дин
+■■■■■■■Прости за ожидание.
+-----------------------
+#Upper Window; Size: 6; Изерна
+■■■■Что стало с тем человеком?
+-----------------------
+#Lower Window; Size: 6; Дин
+■■■...Разумей сама, чья кровь на моей
+одежде?
+-----------------------
+#Upper Window; Size: 6; Изерна
+■■■Нет...●[60]
+Вы говорите...●[45]　что лишили его жизни?!
+-----------------------
+#Lower Window; Size: 6; Дин
+■■■Ну разумеется, лишил.●[50]
+Не поступи я так,●[15]　скольких невинных бы
+сжила со света эта падаль.
+-----------------------
+#Upper Window; Size: 6; Изерна
+■■■О Богиня Премилостивая...●[45]
+Вразуми сего заблудшего грехотворца...
+-----------------------
+#Lower Window; Size: 6; Дин
+■■■...●[10]...
+-----------------------
+#Lower Window; Size: 6; Дин
+■...Слушай меня,　сестра.●[50]
+Тебе опасно оставаться здесь.●[60]
+Беги скорей,●[15] пока цела.
+-----------------------
+#Lower Window; Size: 6; Дин
+■Ступай на север через брод,●[10] а после путь
+держи на запад, покуда не достигнешь
+тракта.●[60] Он выведет тебя к деревне.
+-----------------------
+#Upper Window; Size: 6; Изерна
+■■■Я поняла...●[60]
+Ах...●[10]　Ваше плечо...●[60]
+Вы ранены?
+-----------------------
+#Lower Window; Size: 6; Дин
+■■■А, это?●[30]　Не бери в голову.●[60]
+Лишь пустяковая царапина.
+-----------------------
+#Upper Window; Size: 6; Изерна
+■■■Не лгите!●[15]　Даже слепец вмиг уличит 
+в вашей●[60] “царапине” зияющую язву!
+Теперь замрите,●[35]　покуда я врачую рану!
+-----------------------
+#Upper Window; Size: 6; Изерна
+■О Всеблагая Матерь,●[30]　услыши мольбу
+верной рабы Твоей...
+-----------------------
+#Upper Window; Size: 6; Изерна
+■Призри благоутробно на мужа сего,
+возврати ему здравие и силы телесныя...
+-----------------------
+###### End ######
+
 #### File 11: 11 ####
-#Lower Window; Size: 5; Dean
-■■■■■■■Thanks,●[15]　Sister...
+#Lower Window; Size: 5; Дин
+■■■■■■■Благодарю,●[15]　сестра...
 -----------------------
-#Upper Window; Size: 6; Izerna
-■■■■No,●[15]　it　is　I　who　should　be
-thanking　you,●[15]　kind　sir.
+#Upper Window; Size: 6; Изерна
+■■■■Нет,●[15]　это мне должно благодарить вас,●[15]
+добрый сударь.
 -----------------------
-#Upper Window; Size: 6; Izerna
-■Pardon　my　outburst　earlier...●[60]
-I　am　very　grateful　to　you
-for　rescuing　me.
+#Upper Window; Size: 6; Изерна
+■Смиренно молю простить мою
+горячность...●[60]
+Душа моя исполнена глубочайшей
+благодарности за то, что вырвали
+меня из лап беды.
 -----------------------
-#Lower Window; Size: 5; Dean
-■■■Don't　mention　it.
+#Lower Window; Size: 5; Дин
+■■■Не стоит благодарности.
 -----------------------
 ###### End ######
 
 #### File 12: 12 ####
-#Upper Window; Size: 5; Izerna
-■■■■■■■Aaah...●[30]　Mother　Veria...●[10]
+#Upper Window; Size: 5; Изерна
+■■■■■■■Ааах...●[30]　Матерь Верия...●[30] Прими Свою...●[10]
 -----------------------
 ■■
 ###### End ######
 
 #### File 13: 13 ####
-#Upper Window; Size: 6; Benner
-■■■■■■■What,　you　backwater　hicks
-think　you　can　take　us　on?●[60]
-Don't　kid　yourself!
+#Upper Window; Size: 6; Бэннер
+■■■■■■■Зря тешите себя пустой надеждой!●[60]
+Вам, голоте подорожной, с нами
+вовек не совладать!
 -----------------------
 ■■
 ###### End ######
 
 #### File 14: 14 ####
-#Upper Window; Size: 6; Benner
-■■■■■■■Sorry...●[30]
-Commander　Ritchens...
+#Upper Window; Size: 6; Бэннер
+■■■■■■■Оплошал я...●[30]
+Капитан Риченс...
 -----------------------
 ■■
 ###### End ######
 
 #### File 15: 101 ####
-#Upper Window; Size: 6; Priest
-■■■■■■■■А,　так　вы　пришли　по　призыву
-короля　к　оружию...●[60]
-Держите　путь　в　Наварон?
+#Upper Window; Size: 6; Пастырь
+■■■■■■■■А, стало быть, откликнулись на зов
+Его Величества, добрый рыцарь...●[60]
+Путь до Наварона держите, как погляжу?
 -----------------------
-#Lower Window; Size: 6; Reese
-■■■■■Да,●[30]　путь　сюда　был
-нелёгким.●[60]　Шесть　месяцев
-в　дороге,　день　и　ночь.
+#Lower Window; Size: 6; Риз
+■■■■■Истинно так, святой отец.●[30]　Нелёгкой
+выпала нам дорога.●[60] Шесть месяцев 
+в пути, без продыху, денно и нощно.
 -----------------------
-#Upper Window; Size: 6; Priest
-■■■■All　the　way　from　Sinon...●[60]
-Forgive　me,　sir　knight,●[20]　but　I'm
-rather　shocked　the　Margrave
-sent　someone　so...●[40]　inexperienced,
-shall　we　say?
+#Upper Window; Size: 6; Пастырь
+■■■■Из самого Синона...●[60]
+Не обессудьте, сударь,●[20] но дивлюсь я,
+что маркграф послал на поле брани
+не опытного мужа, а,●[15]　уж простите
+эту дерзость...●[40] ещё безусого юнца.
 -----------------------
-#Lower Window; Size: 6; Reese
-■■■I　am　the　Margrave's　own　son.●[60]
-You　needn't　worry　about　me.
+#Lower Window; Size: 6; Риз
+■■■Вам нет нужды тревожиться на мой счёт.●[60]
+Ибо маркграфу кровным сыном
+прихожусь я.
 -----------------------
-#Upper Window; Size: 6; Priest
-■■■O-Oh!●[60]　Please　forgive　my　ignorance!●[60]
-I　had　no　idea,　Lord　Reese!
+#Upper Window; Size: 6; Пастырь
+■■■Ох!..●[60]　Прошу простить моё невежество!●[60]
+Я знать не знал, что за человек 
+стоит передо мной, лорд Риз!
 -----------------------
-#Lower Window; Size: 6; Reese
-■■■Forget　about　it...●[60]
-Please,　tell　me,●[30]　what　has　everyone
-in　this　town　so　panicked?
+#Lower Window; Size: 6; Риз
+■■■Не стоит, святой отец...●[60]
+Поведайте мне лучше,●[30] чем так
+встревожены селяне?
 -----------------------
-#Upper Window; Size: 6; Priest
-■■■Ah,　you　noticed?●[60]
-Yes,　it's　rather　unfortunate.●[60]
-We're　in　a　bit　of　a　tight　spot.
+#Upper Window; Size: 6; Пастырь
+■■■А, так вы не знали?●[60]
+Дела наши прескверны.●[60]
+Беда пришла к нам на порог, милорд.
 -----------------------
-#Lower Window; Size: 6; Reese
-■■■A　tight　spot?●[60]
-Please　explain.
+#Lower Window; Size: 6; Риз
+■■■Что за беда?●[60]
+Прошу, поведайте мне всё как есть.
 -----------------------
-#Upper Window; Size: 6; Priest
-■■■The　truth　is,●[30]　some　soldiers　have
-taken　over　the　town　east　of　here.
+#Upper Window; Size: 6; Пастырь
+■■■Правда в том,●[30]　что солдатская ватага
+овладела селением на востоке.
 -----------------------
-#Lower Window; Size: 6; Reese
-■■■Soldiers?●[30]
-From　the　Empire?!
+#Lower Window; Size: 6; Риз
+■■■Солдатская ватага?●[30]
+Хотите ль вы сказать, что псы имперские
+добрались уже сюда?!
 -----------------------
-#Upper Window; Size: 6; Priest
-■■■Good　heavens,　no!●[60]
-They're　actually　soldiers　from　the
-League,●[10]　much　like　yourselves...
+#Upper Window; Size: 6; Пастырь
+■■■Пресвятая Богиня упаси, конечно нет!●[60]
+То не имперские захватчики, но воины
+Лиги,●[10]　под стать вам и вашим ратникам...
 -----------------------
-#Upper Window; Size: 6; Priest
-■Or　at　least　they　were,●[30]　until
-Duke　Roswick　barred　their　unit
-from　the　city　due　to　troublemakers.
+#Upper Window; Size: 6; Пастырь
+■Вернее, были бы таковыми,●[30]
+кабы Его Милость герцог Розвик 
+не повелел чинящих лиходейства
+гнать за городские стены прочь.
 -----------------------
-#Upper Window; Size: 6; Priest
-■A　great　number　of　the　soldiers　were
-furious,　and　they　deserted　the　army.●[60]
-It　all　went　downhill　from　there.
+#Upper Window; Size: 6; Пастырь
+■Буяны же, обиду затаив, ударились
+в бега, забыв о совести и чести.●[60]
+С того часа всё и покатилось в пропасть.
 -----------------------
-#Upper Window; Size: 6; Priest
-■Now　they're　just　bandits,●[30]
-raiding　and　looting　the　countryside.
+#Upper Window; Size: 6; Пастырь
+■Теперь они не более чем лихой сброд,●[30]
+что рыщет по округе да грабит честной
+народ.
 -----------------------
-#Lower Window; Size: 6; Reese
-■■■Despicable...●[60]
-What　about　the　city's　knights?●[50]
-Why　haven't　they　taken　action?
+#Lower Window; Size: 6; Риз
+■■■Презренные вероломцы...●[60]
+А отчего молчит градская стража?●[50]
+Чего же медлят рыцари?
 -----------------------
-#Upper Window; Size: 6; Priest
-■■■I　petitioned　the　city　for　aid,●[30]
-but　my　request　was　denied.●[60]
-They've　already　got　their　hands　full.
+#Upper Window; Size: 6; Пастырь
+■■■Просил я о заступничестве у городских
+чинов,●[30] в ответ лишь получил отказ.●[60]
+У них и без того забот невпроворот.
 -----------------------
-#Upper Window; Size: 6; Priest
-■With　the　war　going　on,●[20]　they　can't
-spare　any　troops　just　to　help　out
-backwater　towns　like　ours.
+#Upper Window; Size: 6; Пастырь
+■Покуда на дворе война,●[20]　кто же станет
+отряжать войска токмо ради
+вспомоществования нашей глухомани?
 -----------------------
 ■■
 ###### End ######
 
 #### File 16: 102 ####
-#Lower Window; Size: 6; Villager
-■■■■■■■■Father,●[30]　we　must　flee!●[60]
-The　deserters　are　headed
-straight　for　us!
+#Lower Window; Size: 6; Селянин
+■■■■■■■■Святой отец,●[30]　уносить нам ноги надобно!●[60]
+Отступники,●[10] того,●[20] сюда прямиком идут!
 -----------------------
-#Upper Window; Size: 6; Priest
-■■■■■So,　it's　come　to　this...
+#Upper Window; Size: 6; Пастырь
+■■■■■Стало быть, вот и настал сей час...
 -----------------------
-#Upper Window; Size: 6; Priest
-■We'll　have　to　evacuate...●[30]
-Tell　the　people　to　head　for　Navaron.●[60]
-And　do　call　Sister　Izerna　for　me.
+#Upper Window; Size: 6; Пастырь
+■Нам надлежит оставить эти земли...●[30]
+Ступай,●[20] да пастве возвести, чтобы
+направлялась в Наварон.●[60]
+И призови ко мне сестру Изерну.
 -----------------------
-#Lower Window; Size: 6; Villager
-■■■■But　she's　not　here,　Father!●[60]
-She　already　left　earlier　today
-for　the　eastern　village...
+#Lower Window; Size: 6; Селянин
+■■■■Так нет её здесь, отче!●[60]
+Сестра ещё спозаранку 
+ушла к восточной веси...
 -----------------------
-#Upper Window; Size: 6; Priest
-■■■■W-●[20]What?!●[30]
-Why　would　she　go　there?
+#Upper Window; Size: 6; Пастырь
+■■■■Ч-●[20]Что?!●[30]
+Какая нужда направила её в тот край?
 -----------------------
-#Lower Window; Size: 6; Villager
-■■■Earlier　today,●[30]　she　received　news
-of　a　sudden　disease　outbreak　there.
+#Lower Window; Size: 6; Селянин
+■■■Так давеча пришло известие,●[30]　что
+тамошний люд внезапно хворь свалила.
 -----------------------
-#Lower Window; Size: 6; Villager
-■We　told　her　it　was　too　dangerous
-to　go,●[30]　but　she　refused　to　listen...
+#Lower Window; Size: 6; Селянин
+■Уж мы твердили ей, что дело гиблое.●[30]
+Но она и слушать нас не стала...
 -----------------------
-#Lower Window; Size: 6; Villager
+#Lower Window; Size: 6; Селянин
 
-She　set　out　on　her　own　when
-no　one　was　watching.
+Ушла одна-одинёшенька, покамест
+никто не видел.
 -----------------------
-#Upper Window; Size: 6; Priest
-■■■■■No...!●[60]
+#Upper Window; Size: 6; Пастырь
+■■■■■Верия Всемилостивая, нет...!●[60]
 -----------------------
-#Upper Window; Size: 6; Priest
+#Upper Window; Size: 6; Пастырь
 
-If　anything　happened　to　Sister　Izerna,●[30]
-I　couldn't　bear　to　show　my　face　to
-Mother　Quescria　ever　again...
+Коли с сестрой Изерной стрясётся лихо,●[30]
+вовек не посмею я взглянуть в глаза 
+матроне Квескрии...
 -----------------------
-#Lower Window; Size: 6; Reese
-■■■■Father,●[30]　please　leave　this　to　me.●[60]
+#Lower Window; Size: 6; Риз
+■■■■Святой отец,●[30]　дозвольте мне принять
+ваше бремя.●[60]
 -----------------------
-#Lower Window; Size: 6; Reese
+#Lower Window; Size: 6; Риз
 
-My　knights　and　I　will　take　care
-of　these　cowardly　traitors,●[30]　and
-we'll　search　for　Sister　Izerna.
+Даю слово,●[30]　синонские рыцари покарают
+малодушных клятвопреступников
+и отыщут сестру Изерну.
 -----------------------
-#Upper Window; Size: 6; Priest
-■■●[60]■■■D-●[30]Do　you　really　mean　it?●[60]
-Veria's　blessings　upon　you,　Lord　Reese!
+#Upper Window; Size: 6; Пастырь
+■■●[60]■■■Н-●[30]Неужто вы всерьёз?●[60]
+Да осенит вас благодать Верии, милорд!
 -----------------------
-#Upper Window; Size: 6; Priest
-■I　beg　of　you,●[30]　please　do
-whatever　you　can　to　help　her!
+#Upper Window; Size: 6; Пастырь
+■Заклинаю,●[30]　уберегите сестру Изерну
+от напасти!
 -----------------------
 ■■
 ###### End ######
 
 #### File 17: 103 ####
-#Lower Window; Size: 6; Reese
-■■■■■■■■Ward,●[30]　alert　the　troops
-and　prepare　them　for　battle.
+#Lower Window; Size: 6; Риз
+■■■■■■■■Уорд,●[30]　поднимай войско, мы выступаем.
 -----------------------
-#Lower Window; Size: 6; Reese
-■If　we　can　capture　the　center　of
-town　from　these　deserters,●[30]　they
-should　disperse　easily　enough.
+#Lower Window; Size: 6; Риз
+■Выбьем главарей изменников из ратуши–●[30]
+и прочий сброд в бегство пустится,
+поджав хвосты.
 -----------------------
-#Upper Window; Size: 6; Ward
-■■■■Are　you　sure　about　this,　milord?●[30]
-The　rear　guard　has　yet　to　arrive
-here　in　the　village.
+#Upper Window; Size: 6; Уорд
+■■■■Вы твёрдо уверены, милорд?●[30]
+Не будет ли разумней выждать 
+до прибытия арьергарда?
 -----------------------
-#Lower Window; Size: 6; Reese
-■■■We'll　be　fine　without　them.●[60]
-The　only　difficult　part　should　be
-locating　this　priestess.
+#Lower Window; Size: 6; Риз
+■■■Управимся и без них.●[60]
+Одно непросто будет —
+сыскать девицу среди сечи.
 -----------------------
-#Upper Window; Size: 6; Ward
-■■■Understood,　Lord　Reese.●[60]
-By　your　command.
+#Upper Window; Size: 6; Уорд
+■■■Как прикажете, милорд.
 -----------------------
 ■■
 ###### End ######
 
 #### File 18: 104 ####
-#Upper Window; Size: 6; Priest
-■■■■■■■■Lord　Reese,●[20]　if　you　do　find　her,●[30]
-please　tell　her　to　meet　up　with
-us　as　soon　as　possible.
+#Upper Window; Size: 6; Пастырь
+■■■■■■■■Милорд,●[20]　коль посчастливится вам
+найти сестру Изерну,●[30]
+ради всего святого, накажите ей
+без промедления воротиться к нам.
 -----------------------
-#Upper Window; Size: 6; Priest
-■We'll　all　be　anxiously　awaiting
-news　from　you　in　Navaron.
+#Upper Window; Size: 6; Пастырь
+■Мы станем с трепетом уповать на благие
+вести от вас уже в Навароне.
 -----------------------
-#Upper Window; Size: 6; Reese
-■■■■Naturally,　Father.●[30]
-Take　care　of　yourself.
+#Upper Window; Size: 6; Риз
+■■■■Разумеется, святой отец.●[30]
+Да хранит вас Матерь Верия.
 -----------------------
 ■■
 ###### End ######
 
 #### File 19: 201 ####
-#Upper Window; Size: 6; Deserter
-■■■■■■■You're　Izerna,　right?
+#Upper Window; Size: 6; Дезертир
+■■■■■■■А ты у нас Изерна, значит?
 -----------------------
-#Lower Window; Size: 6; Izerna
-■■■■Yes,　I　am...●[50]
-Is　there　something　you　need
-from　me,　sir?
+#Lower Window; Size: 6; Изерна
+■■■■Да, так и есть...●[50]
+Вам что-то от меня надобно, сударь?
 -----------------------
-#Upper Window; Size: 6; Deserter
-■■■■We've　been　waiting　for　you.●[60]
-We　were　told　you'd　come　running
-if　we　spread　rumors　of　a　disease...
+#Upper Window; Size: 6; Дезертир
+■■■■А мы тебя уж заждались.●[60] Нам донесли,
+что явишься как миленькая, как только 
+о поветрии распустим слух...
 -----------------------
-#Lower Window; Size: 6; Izerna
-■■■What?!●[30]
-Then　the　terrible　news　I　heard
-this　morning　wasn't　true...?
+#Lower Window; Size: 6; Изерна
+■■■Как?!●[30]
+Стало быть, весть страшная, 
+что слышала я нынче поутру, 
+была лишь вымыслом?..
 -----------------------
-#Upper Window; Size: 6; Deserter
-■■■■When　we　heard　there　was　a
-beautiful　cleric　in　the　western　town,●[30]
-we　just　had　to　see　for　ourselves!
+#Upper Window; Size: 6; Дезертир
+■■■■Прознали мы о том, что в западном селе
+живёт да здравствует пригожая деваха,●[30]
+вот порешили сами на неё поглазеть!
 -----------------------
-#Upper Window; Size: 6; Deserter
-■And　boy,●[20]　you　are　a　beauty...
+#Upper Window; Size: 6; Дезертир
+■И не солгали ж ведь,●[20]　ты и впрямь
+дивно как хороша...
 -----------------------
-#Lower Window; Size: 6; Izerna
-■■■■Enough!●[60]
-I　have　no　time　for　this　nonsense.●[60]
-I　must　return　to　the　abbey.
+#Lower Window; Size: 6; Изерна
+■■■■Довольно!●[60]
+Наслушалась я вздора вволю.●[60]
+В обитель воротиться мне пора.
 -----------------------
 ###### End ######
 
 #### File 20: 202 ####
-#Upper Window; Size: 6; Deserter
-■■■■■■■What's　the　hurry,　sweet　thing?●[60]
-You　came　all　this　way　for　us,●[30]
-why　not　have　a　drink　or　two?
+#Upper Window; Size: 6; Дезертир
+■■■■■■■Куда же ты так торопишься, касатка?●[60]
+В такую даль примчалась к нам,●[30]
+так отчего не пропустить за это 
+по чарочке-другой?
 -----------------------
 ###### End ######
 
 #### File 21: 203 ####
-#Lower Window; Size: 5; Izerna
-■■■■■■■N-No...●[30]　Get　away...!
+#Lower Window; Size: 5; Изерна
+■■■■■■■Н-Нет...●[30]　Уйдите прочь...!
 -----------------------
 ###### End ######
 
 #### File 22: 204 ####
-#Upper Window; Size: 4; Dean
+#Upper Window; Size: 4; Дин
 ■■■■■■■...●[10]...
 -----------------------
 ■■
 ###### End ######
 
 #### File 23: 205 ####
-#Upper Window; Size: 4; Deserter
-■■■■■■■■What　the...●[60]
-Who　are　you,●[15]　boy?!
+#Upper Window; Size: 4; Дезертир
+■■■■■■■■А это что за...●[60]
+Ты кто таков,●[15]　щегол?!
 -----------------------
-#Lower Window; Size: 6; Dean
-■■■■■Truly　astonishing...●[60]
-I　had　no　idea　this　part　of　the
-country　had　talking　beasts...
+#Lower Window; Size: 6; Дин
+■■■■■Вот диво дивное...●[60]
+Я знать не знал, что в здешней
+глухомани завёлся говорящий боров...
 -----------------------
-#Upper Window; Size: 4; Deserter
-■■■How　dare　you!
+#Upper Window; Size: 4; Дезертир
+■■■Смеяться надо мной удумал, вымесок?
+Да я тебя!
 -----------------------
-#Lower Window; Size: 6; Dean
-■■■Sister!●[60]
-You　wait　outside!
+#Lower Window; Size: 6; Дин
+■■■Сестра!●[60]
+Оставь нас!
 -----------------------
 ###### End ######
 
 #### File 24: 206 ####
-#Lower Window; Size: 4; Izerna
-■■■■■■■But...
+#Lower Window; Size: 4; Изерна
+■■■■■■■Но...
 -----------------------
-#Upper Window; Size: 4; Dean
-■■■■■Do　it!●[60]　Now!
+#Upper Window; Size: 4; Дин
+■■■■■Ступай!●[60]　Немедленно!
 -----------------------
-#Lower Window; Size: 4; Izerna
-■■■■A-All　right...
+#Lower Window; Size: 4; Изерна
+■■■■Я... Х-Хорошо...
 -----------------------
 ###### End ######
 
 #### File 25: 207 ####
-#Upper Window; Size: 5; Deserter
-■■■■■■■Now　you've　gone　and
-ruined　all　the　fun!
+#Upper Window; Size: 5; Дезертир
+■■■■■■■Тьфу, пришёл и всю забаву
+нам попортил, паскуда!
 -----------------------
-#Upper Window; Size: 5; Deserter
-■Hope　you're　ready　for　a
-shallow　grave,●[15]　boy!
+#Upper Window; Size: 5; Дезертир
+■Ну что ж, молокосос,●[15]　готовься
+сгнить в канаве!
 -----------------------
-#Lower Window; Size: 6; Dean
-■■■■■■And　here　I've　been　trying　not　to
-kill　random　strangers,●[20]　but　I　guess
-it　just　wasn't　to　be...
+#Lower Window; Size: 6; Дин
+■■■■■■Вот незадача — зарёкся я рубить
+встречных-поперечных,●[20]　да, видно,
+не судьба...
 -----------------------
 ###### End ######
 
 #### File 26: 208 ####
-#Upper Window; Size: 4; Deserter
-■■■■■■■Gwah...!
+#Upper Window; Size: 4; Дезертир
+■■■■■■■Ааагх...!
 -----------------------
 ###### End ######
 
 #### File 27: 301 ####
-#Upper Window; Size: 6; Deserter
-■■■■■■■Enough　with　your　blubbering!●[60]
-Hand　over　your　denarii　and　whatever
-else　you　have　that's　valuable!
+#Upper Window; Size: 6; Дезертир
+■■■■■■■Давай уж, сопли подотри!●[60]
+Гони сюда свои денарии да всё ценное,
+что у тебя припрятано!
 -----------------------
-#Upper Window; Size: 6; Lazlo
-■■■■I　beg　of　you,　please!●[60]
-You've　already　taken　so　much,
-we　won't　be　able　to　feed　ourselves!
+#Upper Window; Size: 6; Лазло
+■■■■Я умоляю, сжальтесь!●[60]
+Вы забираете у нас последнее!
 -----------------------
-#Lower Window; Size: 4; Deserter
-■■■■Shut　your　yap!●[60]
-If　you　don't　want　to　die,●[25]
-you'll　do　as　you're　told!
+#Lower Window; Size: 4; Дезертир
+■■■■Пасть завали!●[60]
+И делай, что велят,●[25]
+жить не надоело!
 -----------------------
-#Upper Window; Size: 6; Lazlo
+#Upper Window; Size: 6; Лазло
 ■■■■■...●[10]...
 -----------------------
 ■■
 ###### End ######
 
 #### File 28: 302 ####
-#Upper Window; Size: 4; Katya
-■■■■■■■Father...
+#Upper Window; Size: 4; Катя
+■■■■■■■Отец...
 -----------------------
-#Upper Window; Size: 5; Deserter
-■■■■■■I　see,●[15]　the　rest　is　scattered
-all　around　the　house,●[15]　eh?●[60]
-Fine,●[15]　I'm　feeling　generous.
+#Upper Window; Size: 5; Дезертир
+■■■■■■Понятно,●[15]　добро-то своё, небось,●[15]
+по всем углам расховали?●[60]
+Но ваше счастье,●[15]　я снисходителен.
 -----------------------
-#Lower Window; Size: 6; Deserter
-■■■■■■Go　grab　it●[15]　and　put　it　in　a
-nice　little　pile　for　us.●[60]
-We'll　be　back　soon.　<[0,0,80](Turn　15)>
+#Lower Window; Size: 6; Дезертир
+■■■■■■Тащите всё сюда●[15]　да свалите в кучу,●[20]
+чтоб к нашему приходу оно лежало тут.●[60]
+Мы скоро воротимся.　<[0,0,80](15-й ход)>
 -----------------------
 ■■
 ###### End ######
 
 #### File 29: 401 ####
-#Lower Window; Size: 5; Deserter
-■■■■■■■We're　back　to　collect!●[60]
-You　done　yet,●[20]　whelps?
+#Lower Window; Size: 5; Дезертир
+■■■■■■■Мы воротились за добычей!●[60]
+Ну что, управились,●[20]　выродки?
 -----------------------
-#Upper Window; Size: 6; Lazlo
-■■■■■■I　told　you　before,●[30]　we　don't　have
-any　more　to　give　you!●[60]
-You've　already　taken　it　all!
+#Upper Window; Size: 6; Лазло
+■■■■■■Я же твердил,●[30]　нам нечего вам отдать!●[60]
+Вы уже забрали всё до последней нитки!
 -----------------------
-#Lower Window; Size: 6; Deserter
-■■■■■■No,●[20]　you've　still　got　something
-worth　a　lot　of　money　here...
+#Lower Window; Size: 6; Дезертир
+■■■■■■Врёшь, мужик,●[20]　есть у тебя тут кое-что,
+за что монет отвалят славно...
 -----------------------
-#Lower Window; Size: 6; Deserter
+#Lower Window; Size: 6; Дезертир
 
-I　know　some　friends　who'll　pay　a
-pretty　penny　for　this　lovely　lady!
+Имею я знакомцев, что кругленькую
+сумму выложат за эту кралю!
 -----------------------
 ■■
 ###### End ######
 
 #### File 30: 402 ####
-#Upper Window; Size: 5; Lazlo
-■■■■■■■Get　your　hands　off　my　daughter!
+#Upper Window; Size: 5; Лазло
+■■■■■■■Руки прочь от моей доченьки, душегуб!
 -----------------------
-#Upper Window; Size: 4; Katya
-■■■■■■Father,　help　me!
+#Upper Window; Size: 4; Катя
+■■■■■■Отец, спаси!
 -----------------------
 ■■
 ###### End ######
 
 #### File 31: 406 ####
-#Lower Window; Size: 4; Deserter
-■■■■■■■Get　moving,●[15]　girl!
+#Lower Window; Size: 4; Дезертир
+■■■■■■■Шевелись,●[15]　девка!
 -----------------------
-#Upper Window; Size: 5; Katya
-■■■■■■Somebody,●[20]　please―!
+#Upper Window; Size: 5; Катя
+■■■■■■Кто-нибудь,●[20]　на помощь!..
 -----------------------
 ■■
 ###### End ######
 
 #### File 32: 407 ####
-#Upper Window; Size: 4; Lazlo
-■■■■■■■W●[20]-What...?
+#Upper Window; Size: 4; Лазло
+■■■■■■■К●[20]-Кто?..
 -----------------------
 ■■
 ###### End ######
 
 #### File 33: 501 ####
-#Upper Window; Size: 5; Lazlo
-■■■■■■■You　saved　my　daughter!●[60]
-I　can't　thank　you　enough!
+#Upper Window; Size: 5; Лазло
+■■■■■■■Вы сберегли мою кровиночку!●[60]
+Не сыскать слов, дабы выказать
+вам нашу благодарность!
 -----------------------
-#Upper Window; Size: 5; Katya
-■■■■■■Thank　you　so　very　much
-for　stopping　those　men.
+#Upper Window; Size: 5; Катя
+■■■■■■Благодарю, благодарю, 
+что остановили лиходеев.
 -----------------------
-#Upper Window; Size: 6; Lazlo
-■■■■■■Those　rotten　deserters
-are　all　the　same...
+#Upper Window; Size: 6; Лазло
+■■■■■■Поганые изменники —
+все они одним миром мазаны...
 -----------------------
-#Upper Window; Size: 6; Lazlo
-■I'm　just　a　poor　logger,●[15]　you　see,●[30]
-so　I　can't　offer　much　as　a　reward
-to　you　kind　people...
+#Upper Window; Size: 6; Лазло
+■Человек я небогатый,●[15]　лесоруб простой,●[30]
+и посему не в силах одарить вас 
+щедрою наградой...
 -----------------------
-#Upper Window; Size: 6; Lazlo
-■But　if　you　have　room　for　it,●[30]
-this　is　the　highest-quality　lumber
-that　I　have　in　stock.●[60]
+#Upper Window; Size: 6; Лазло
+■Но коль не оскорбит вас сей скромный дар —●[30] первосортная древесина,
+лучше коей не найти во всей округе.●[60]
 -----------------------
-#Upper Window; Size: 6; Lazlo
+#Upper Window; Size: 6; Лазло
 
-Please,●[15]　take　it　with　my　thanks!
+Прошу,●[15]　примите в знак моей признательности!
 -----------------------
 ■■
 ###### End ######
 
 #### File 34: 601 ####
-#Lower Window; Size: 5; Deserter
-■■■■■■■We're　back　to　collect!●[60]
-You　done　yet,●[20]　whelps?
+#Lower Window; Size: 5; Дезертир
+■■■■■■■Мы воротились за добычей!●[60]
+Ну что, управились,●[20]　выродки?
 -----------------------
-#Upper Window; Size: 6; Lazlo
-■■■■■■I　told　you　before,●[30]　we　don't　have
-any　more　to　give　you!●[60]
-You've　already　taken　it　all!
+#Upper Window; Size: 6; Лазло
+■■■■■■Я же твердил,●[30]　нам нечего вам отдать!●[60]
+Вы уже забрали всё до последней нитки!
 -----------------------
-#Lower Window; Size: 6; Deserter
-■■■■■■No,●[20]　you've　still　got　something
-worth　a　lot　of　money　here...
+#Lower Window; Size: 6; Дезертир
+■■■■■■Врёшь, мужик,●[20]　есть у тебя тут кое-что,
+за что монет отвалят славно...
 -----------------------
-#Lower Window; Size: 6; Deserter
-■I　know　some　friends　who'll　pay　a
-pretty　penny　for　this　lovely　lady!
+#Lower Window; Size: 6; Дезертир
+■Имею я знакомцев, что кругленькую
+сумму выложат за эту кралю!
 -----------------------
 ■■
 ###### End ######
 
 #### File 35: 602 ####
-#Upper Window; Size: 5; Lazlo
-■■■■■■■Get　your　hands　off　my　daughter!
+#Upper Window; Size: 5; Лазло
+■■■■■■■Руки прочь от моей доченьки, душегуб!
 -----------------------
-#Upper Window; Size: 4; Katya
-■■■■■■Father,●[15]　help　me!
+#Upper Window; Size: 4; Катя
+■■■■■■Отец,●[15]　спаси!
 -----------------------
 ■■
 ###### End ######
 
 #### File 36: 603 ####
-#Lower Window; Size: 4; Deserter
-■■■■■■■Shut　that　girl's　trap!
+#Lower Window; Size: 4; Дезертир
+■■■■■■■Заткни ей глотку, чтобы не орала!
 -----------------------
 ■■
 ###### End ######
 
 #### File 37: 604 ####
-#Upper Window; Size: 4; Lazlo
-■■■■■■■K-●[10]Katya...
+#Upper Window; Size: 4; Лазло
+■■■■■■■К-●[10]Катя...
 -----------------------
 ■■
 ###### End ######
 
 #### File 38: 605 ####
-#Upper Window; Size: 6; Katya
-■■■■■■■■No...!●[60]　Father!!
+#Upper Window; Size: 6; Катя
+■■■■■■■■Отец?..●[60]　Отец!!
 -----------------------
-#Lower Window; Size: 4; Deserter
-■■■■■■■Get　her　out　of　here!
+#Lower Window; Size: 4; Дезертир
+■■■■■■■Тащите её прочь!
 -----------------------
 ■■
 ###### End ######
 
 #### File 39: 606 ####
-#Lower Window; Size: 4; Deserter
-■■■■■■■Get　moving,　girl!
+#Lower Window; Size: 4; Дезертир
+■■■■■■■Шевелись, кобыла!
 -----------------------
-#Upper Window; Size: 5; Katya
-■■■■■■Somebody,●[20]　please―!
+#Upper Window; Size: 5; Катя
+■■■■■■Кто-нибудь,●[20]　на помощь!..
 -----------------------
 ■■
 ###### End ######
 
 #### File 40: 1001 ####
-#Upper Window; Size: 6; Reese
-■■■■■■■It　seems　most　of　the　deserters
-have　been　cleared　out.
+#Upper Window; Size: 6; Риз
+■■■■■■■Полагаю, главные силы изменников
+разбиты.
 -----------------------
-#Lower Window; Size: 6; Ward
-■■■■With　their　leader　dead,●[15]
-the　remnants　should　scatter.●[60]
-The　villagers　will　be　safe　now.
+#Lower Window; Size: 6; Уорд
+■■■■Да, милорд.●[15] Лишившись предводителя,
+уцелевшие смутьяны живо разбегутся
+кто куда.●[60] Селянам они больше не угроза.
 -----------------------
-#Upper Window; Size: 5; Reese
-■■■The　Father　should　be　able　to
-take　care　of　the　rest,●[15]　then.●[60]
-Come,●[15]　let's　hurry　onward.
+#Upper Window; Size: 5; Риз
+■■■С остальным святой отец
+управится и сам.●[60]
+Не будем медлить.●[15]　В путь.
 -----------------------
-#Lower Window; Size: 4; Ward
-■■■As　you　command,●[15]　milord.
+#Lower Window; Size: 4; Уорд
+■■■Воля ваша,●[15]　лорд Риз.
 -----------------------
-#Lower Window; Size: 6; Reese
-■■■■■■■■■As　for　you,●[15]　Sister　Izerna,●[30]
-I　am　relieved　that　we　were　able
-to　reach　you　safely　in　time.
+#Lower Window; Size: 6; Риз
+■■■■■■■■■Что же до вас,●[15]　сестра Изерна,●[30]
+тревога отпустила душу оттого, что 
+вовремя поспели вам на выручку.
 -----------------------
-#Upper Window; Size: 6; Izerna
-■■■■I'm　terribly　sorry　to　have
-inconvenienced　you　so...
+#Upper Window; Size: 6; Изерна
+■■■■Прошу простить великодушно, что
+обременила вас заботами...
 -----------------------
-#Upper Window; Size: 6; Izerna
-■You　and　all　the　Sinon　Knights
-have　done　a　great　deed　this　day.
+#Upper Window; Size: 6; Изерна
+■Вы и всё славное воинство Синона
+свершили нынче великий подвиг.
 -----------------------
-#Lower Window; Size: 6; Reese
-■■■You　flatter　me,●[15]　Sister.●[60]
-Now　then,●[30]　I　trust　you'll　let　us
-escort　you　as　far　as　Navaron?
+#Lower Window; Size: 6; Риз
+■■■Вы льстите мне,●[15]　сестра.●[60]
+Что ж, полагаю,●[30]　вы позволите нам
+сопроводить вас до самого Наварона?
 -----------------------
-#Upper Window; Size: 6; Izerna
-■■■That　would　be　very　kind　of　you.●[60]
-I　am　anxious　to　rejoin　the　Father
-and　the　rest　of　my　order...
+#Upper Window; Size: 6; Изерна
+■■■Премного благодарствую, милорд.●[60]
+Мне не терпится вновь воссоединиться
+со святым отцом и сёстрами по вере...
 -----------------------
-#Lower Window; Size: 6; Reese
-■■■I'll　see　to　it　that　you　do.
+#Lower Window; Size: 6; Риз
+■■■Если таково ваше желание, то так
+тому и быть. Даю слово рыцаря.
 -----------------------
-#Lower Window; Size: 6; Reese
+#Lower Window; Size: 6; Риз
 
-We'll　be　stationed　in　Navaron　for
-some　time,　I　imagine,●[30]　so　we　may　be
-seeing　more　of　you　in　the　future.
+Мы остановимся в Навароне на долгий
+срок. Смею надеяться,●[30]　что мы впредь
+ещё не раз свидимся с вами, сестра.
 -----------------------
-#Upper Window; Size: 6; Izerna
-■■■I　see...●[60]
-I　pray　that　is　the　case.
+#Upper Window; Size: 6; Изерна
+■■■Неужто!●[60]
+Буду молиться, дабы так и случилось.
 -----------------------
 ###### End ######
 
 #### File 41: 607 ####
-#Upper Window; Size: 4; Lazlo
-■■■■■■■S●[20]-Stop　this...!
+#Upper Window; Size: 4; Лазло
+■■■■■■■О●[20]-остановитесь!..
 -----------------------
 ■■
 ###### End ######
 
 #### File 42: 1002 ####
-#Upper Window; Size: 6; Reese
-■■■■■■■It　seems　most　of　the　deserters
-have　been　cleared　out.
+#Upper Window; Size: 6; Риз
+■■■■■■■Полагаю, главные силы изменников
+разбиты.
 -----------------------
-#Lower Window; Size: 6; Ward
-■■■■With　their　leader　captured,●[15]
-the　remnants　should　scatter.●[60]
-The　villagers　will　be　safe　now.
+#Lower Window; Size: 6; Уорд
+■■■■Да, милорд.●[15]
+Коль скоро их вожак пленён, уцелевшие
+смутьяны живо разбегутся кто куда.●[60]
+Селянам они больше не угроза.
 -----------------------
-#Upper Window; Size: 5; Reese
-■■■The　Father　should　be　able　to
-take　care　of　the　rest,●[15]　then.●[60]
-Come,●[15]　let's　hurry　onward.
+#Upper Window; Size: 5; Риз
+■■■С остальным святой отец
+управится и сам.●[60]
+Не будем медлить.●[15]　В путь.
 -----------------------
-#Lower Window; Size: 4; Ward
-■■■As　you　command,●[15]　milord.
+#Lower Window; Size: 4; Уорд
+■■■Воля ваша,●[15]　милорд.
 -----------------------
-#Lower Window; Size: 6; Reese
-■■■■■■■■■As　for　you,●[15]　Sister　Izerna,●[30]
-I　am　relieved　that　we　were　able
-to　reach　you　safely　in　time.
+#Lower Window; Size: 6; Риз
+■■■■■■■■■Что же до вас,●[15]　сестра Изерна,●[30]
+тревога отпустила душу оттого, что 
+вовремя поспели вам на выручку.
 -----------------------
-#Upper Window; Size: 6; Izerna
-■■■■I'm　terribly　sorry　to　have
-inconvenienced　you　so...
+#Upper Window; Size: 6; Изерна
+■■■■Прошу простить великодушно, что
+обременила вас заботами...
 -----------------------
-#Upper Window; Size: 6; Izerna
-■You　and　all　the　Sinon　Knights
-have　done　a　great　deed　this　day.
+#Upper Window; Size: 6; Изерна
+■Вы и всё славное воинство Синона
+свершили нынче великий подвиг.
 -----------------------
-#Lower Window; Size: 6; Reese
-■■■You　flatter　me,●[15]　Sister.●[60]
-Now　then,●[30]　I　trust　you'll　let　us
-escort　you　as　far　as　Navaron?
+#Lower Window; Size: 6; Риз
+■■■Вы льстите мне,●[15]　сестра.●[60]
+Что ж, полагаю,●[30]　вы позволите нам
+сопроводить вас до самого Наварона?
 -----------------------
-#Upper Window; Size: 6; Izerna
-■■■That　would　be　very　kind　of　you.●[60]
-I　am　anxious　to　rejoin　the　Father
-and　the　rest　of　my　order...
+#Upper Window; Size: 6; Изерна
+■■■Премного благодарствую, милорд.●[60]
+Мне не терпится вновь воссоединиться
+со святым отцом и сёстрами по вере...
 -----------------------
-#Lower Window; Size: 6; Reese
-■■■I'll　see　to　it　that　you　do.
+#Lower Window; Size: 6; Риз
+■■■Если таково ваше желание, то так
+тому и быть. Даю слово рыцаря.
 -----------------------
-#Lower Window; Size: 6; Reese
+#Lower Window; Size: 6; Риз
 
-We'll　be　stationed　in　Navaron　for
-some　time,　I　imagine,●[30]　so　we　may　be
-seeing　more　of　you　in　the　future.
+Мы остановимся в Навароне на долгий
+срок. Смею надеяться,●[30]　что мы впредь
+ещё не раз свидимся с вами, сестра.
 -----------------------
-#Upper Window; Size: 6; Izerna
-■■■I　see...●[60]
-I　pray　that　is　the　case.
+#Upper Window; Size: 6; Изерна
+■■■Неужто!●[60]
+Буду молиться, дабы так и случилось.
 -----------------------
 ###### End ######
 
 #### File 43: 1101 ####
-#Upper Window; Size: 6; Reese
-■■■■■■■It　seems　most　of　the　deserters
-have　been　cleared　out.
+#Upper Window; Size: 6; Риз
+■■■■■■■Полагаю, главные силы изменников
+разбиты.
 -----------------------
-#Lower Window; Size: 6; Ward
-■■■■With　their　leader　dead,●[15]
-the　remnants　should　scatter.●[60]
-The　villagers　will　be　safe　now.
+#Lower Window; Size: 6; Уорд
+■■■■Да, милорд.●[15] Лишившись предводителя,
+уцелевшие смутьяны живо разбегутся
+кто куда.●[60] Селянам они больше не угроза.
 -----------------------
-#Upper Window; Size: 5; Reese
-■■■The　Father　should　be　able　to
-take　care　of　the　rest,●[15]　then.●[60]
-Come,●[15]　let's　hurry　onward.
+#Upper Window; Size: 5; Риз
+■■■С остальным святой отец
+управится и сам.●[60]
+Не будем медлить.●[15]　В путь.
 -----------------------
-#Lower Window; Size: 4; Ward
-■■■As　you　command,●[15]　milord.
+#Lower Window; Size: 4; Уорд
+■■■Воля ваша,●[15]　милорд.
 -----------------------
 ###### End ######
 
 #### File 44: 1102 ####
-#Upper Window; Size: 6; Reese
-■■■■■■■It　seems　most　of　the　deserters
-have　been　cleared　out.
+#Upper Window; Size: 6; Риз
+■■■■■■■Полагаю, главные силы изменников
+разбиты.
 -----------------------
-#Lower Window; Size: 6; Ward
-■■■■With　their　leader　captured,
-the　remnants　should　scatter.●[60]
-The　villagers　will　be　safe　now.
+#Lower Window; Size: 6; Уорд
+■■■■Да, милорд.●[15]
+Коль скоро их вожак пленён, уцелевшие
+смутьяны живо разбегутся кто куда.●[60]
+Селянам они больше не угроза.
 -----------------------
-#Upper Window; Size: 5; Reese
-■■■The　Father　should　be　able　to
-take　care　of　the　rest,●[15]　then.●[60]
-Come,●[15]　let's　hurry　onward.
+#Upper Window; Size: 5; Риз
+■■■С остальным святой отец
+управится и сам.●[60]
+Не будем медлить.●[15]　В путь.
 -----------------------
-#Lower Window; Size: 4; Ward
-■■■As　you　command,　milord.
+#Lower Window; Size: 4; Уорд
+■■■Воля ваша,●[15]　милорд.
 -----------------------
 ###### End ######
 
 #### File 45: 1201 ####
-#Lower Window; Size: 6; Reese
-■■■■■■■Are　you　Sister　Izerna?
+#Lower Window; Size: 6; Риз
+■■■■■■■Вы, стало быть, сестра Изерна?
 -----------------------
-#Upper Window; Size: 6; Izerna
-■■■■Yes,●[30]　I　am...
+#Upper Window; Size: 6; Изерна
+■■■■Да,●[30]　я самая, о добрый рыцарь...
 -----------------------
-#Lower Window; Size: 6; Reese
-■■■The　Father　is　worried　about　you.●[60]
-I　will　have　one　of　my　knights
-escort　you　back　to　the　abbey.
+#Lower Window; Size: 6; Риз
+■■■Святой отец тревожился о вас.●[60]
+Я повелю одному из своих рыцарей
+препроводить вас обратно до обители.
 -----------------------
-#Upper Window; Size: 4; Izerna
-■■■The　Father...?●[60]
-Has　something　happened?
+#Upper Window; Size: 4; Изерна
+■■■Святой отец...?●[60]
+Неужто что-то стряслось?
 -----------------------
-#Lower Window; Size: 6; Reese
-■■■I'll　let　him　explain　the　situation,●[60]
-as　I　must　attend　to　the　battle.●[60]
-Do　excuse　me,　Sister.
+#Lower Window; Size: 6; Риз
+■■■Святой отец вам сам всё растолкует.●[60]
+Не обессудьте, сестра,●[60] но долг зовёт
+меня на поле брани.
 -----------------------
-#Upper Window; Size: 6; Izerna
-■■■Wait,●[15]　sir!●[60]
-If　you're　here　to　help　the　town,●[30]
-then　let　me　accompany　you!
+#Upper Window; Size: 6; Изерна
+■■■Постойте,●[15]　сударь!●[60] Коль явились вы
+избавить нас от злосчастья,●[30] дозвольте
+мне отправиться за вами вслед!
 -----------------------
-#Upper Window; Size: 6; Izerna
-■I　can　help　heal　your　soldiers
-and　any　wounded　villagers.
+#Upper Window; Size: 6; Изерна
+■Пусть не воительница я, в моих силах
+сохранить жизни селян и ваших воинов.
 -----------------------
-#Lower Window; Size: 6; Reese
-■■■I　appreciate　the　offer,●[30]　but　you
-really　should　return　to　your　abbey.
+#Lower Window; Size: 6; Риз
+■■■Похвально ваше рвение, сестра,●[30]
+но сейчас вам надлежит вернуться 
+к воротам родной обители.
 -----------------------
-#Upper Window; Size: 6; Izerna
-■■■If　I　am　to　live　in　accordance　with
-the　teachings　of　Veria,●[30]　I　can't　simply
-run　away　from　this!
+#Upper Window; Size: 6; Изерна
+■■■Покуда следую заветам Верии,●[30]
+не вправе я бежать из малодушья 
+прочь, подальше от чужой беды!
 -----------------------
-#Upper Window; Size: 6; Izerna
-■Or　are　you　telling　me
-to　give　up　my　faith?
+#Upper Window; Size: 6; Изерна
+■Подобными словами вы словно
+понуждаете меня грех 
+вероотступничества на душу принять.
 -----------------------
-#Lower Window; Size: 6; Reese
-■■■I'm　telling　you　to　be　reasonable.●[60]
-Is　self-protection　not　also
-one　of　your　precepts,　Sister?
+#Lower Window; Size: 6; Риз
+■■■Я лишь взываю к вашему благоразумию.
+Вы губите себя понапрасну.●[60]
+Или же святость жизни уже не числится
+средь заповедей Верии, сестра?
 -----------------------
-#Upper Window; Size: 6; Izerna
-■■■We　must　always　be　willing　to
-sacrifice　ourselves　in　service　of
-our　fellow　man.●[90]
+#Upper Window; Size: 6; Изерна
+■■■Жертвовать собой во имя ближнего —●[60] 
+таким был мой обет, когда ступила я
+на путь веры.●[90]
 -----------------------
-#Upper Window; Size: 6; Izerna
+#Upper Window; Size: 6; Изерна
 
-Do　you　not　feel　the　same,●[15]　sir,●[25]
-as　a　knight?
+Разве не к этому взывает и ваш долг
+рыцаря,●[15] сударь?
 -----------------------
-#Lower Window; Size: 6; Reese
-■■■...Fine.●[60]
-I　can　tell　you　won't　be　convinced
-by　the　likes　of　me.
+#Lower Window; Size: 6; Риз
+■■■...Да будет так.●[60]
+Вижу, мне вас не переубедить.
 -----------------------
-#Lower Window; Size: 6; Reese
-■You　may　accompany　us,●[30]　but
-please　stay　close　to　one　of　my
-soldiers　at　all　times.
+#Lower Window; Size: 6; Риз
+■Вы можете сопровождать нас в битве,●[25]
+взамен лишь прошу —●[30] держаться
+непрестанно подле моих воинов.
 -----------------------
-#Upper Window; Size: 6; Izerna
-■■■Thank　you,●[15]　good　sir.●[60]
-And　I'm　sorry　for　speaking
-so　sternly　to　you...
+#Upper Window; Size: 6; Изерна
+■■■Благодарствую от всей души,●[15]　добрый
+сударь.●[60] И простите великодушно,
+если была с вами строга...
 -----------------------
-#Upper Window; Size: 6; Izerna
-■May　I　have　your　name?
+#Upper Window; Size: 6; Изерна
+■Дозвольте узнать, как вас величать?
 -----------------------
-#Lower Window; Size: 6; Reese
-■■■I'm　Reese,●[30]　heir　to　the　March　of　Sinon.
+#Lower Window; Size: 6; Риз
+■■■Имя моё — Риз.●[30]　Я сын маркграфа
+Бернстола Синонского.
 -----------------------
-#Upper Window; Size: 6; Izerna
-■■■Sinon...
-Well　met,　then,●[30]　Lord　Reese.●[60]
+#Upper Window; Size: 6; Изерна
+■■■Маркграфа Синонского...
+Отрадно познакомиться,●[30]　лорд Риз.●[60]
 -----------------------
 ###### End ######
 
 #### File 46: 1301 ####
-#Lower Window; Size: 6; Reese
-■■■■■■■It　seems　most　of　the　deserters
-have　been　cleared　out.
+#Lower Window; Size: 6; Риз
+■■■■■■■Полагаю, главные силы изменников
+разбиты.
 -----------------------
-#Upper Window; Size: 6; Ward
-■■■■■■With　their　leader　dead,●[15]
-the　remnants　should　scatter.●[60]
-The　villagers　will　be　safe　now.
+#Upper Window; Size: 6; Уорд
+■■■■■■Да, милорд.●[15] Лишившись предводителя,
+уцелевшие смутьяны живо разбегутся
+кто куда.●[60] Селянам они больше не угроза.
 -----------------------
-#Upper Window; Size: 6; Ward
-■Speaking　of　which,●[15]　we　haven't
-spoken　to　that　priestess　yet...
+#Upper Window; Size: 6; Уорд
+■К слову, милорд,●[15]　мы ведь так ещё не
+обмолвились словом с той монахиней...
 -----------------------
-#Upper Window; Size: 6; Ward
-■■■■■■■Sister　Izerna,●[30]　this　way,●[15]　please...
+#Upper Window; Size: 6; Уорд
+■■■■■■■Сестра Изерна,●[30]　прошу вас,●[15]　сюда...
 -----------------------
 ###### End ######
 
 #### File 47: 1302 ####
-#Upper Window; Size: 6; Izerna
-■■■■■■■It's　an　honor　to　meet　you,●[30]
-Lord　Reese.
+#Upper Window; Size: 6; Изерна
+■■■■■■■Для меня великая честь познакомиться
+с вами,●[30] лорд Риз.
 -----------------------
-#Lower Window; Size: 6; Reese
-■■■■You　are　Sister　Izerna,●[15]　indeed?
+#Lower Window; Size: 6; Риз
+■■■■Вы,●[15]　стало быть, сестра Изерна?
 -----------------------
-#Upper Window; Size: 6; Izerna
-■■■I　am,●[15]　yes.●[60]
-I'm　terribly　sorry　to　have
-inconvenienced　you　so...
+#Upper Window; Size: 6; Изерна
+■■■Да,●[15]　я самая, о добрый рыцарь...●[60]
+И я прошу прошу простить великодушно,
+что обременила вас заботами...
 -----------------------
-#Upper Window; Size: 6; Izerna
-■You　and　all　the　Sinon　Knights
-have　done　a　great　deed　this　day.
+#Upper Window; Size: 6; Изерна
+■Вы и всё славное воинство Синона
+свершили нынче великий подвиг.
 -----------------------
-#Lower Window; Size: 6; Reese
-■■■You　flatter　me,●[15]　Sister.●[60]
-Now　then,●[30]　I　trust　you'll　let　us
-escort　you　as　far　as　Navaron?●[60]
-The　Father　is　waiting　for　you.
+#Lower Window; Size: 6; Риз
+■■■Вы льстите мне,●[15]　сестра.●[60]
+Что ж, полагаю,●[30]　вы позволите нам
+сопроводить вас до самого Наварона?
 -----------------------
-#Upper Window; Size: 6; Izerna
-■■■The　Father　is?●[60]
-I　see...●[45]　That　would　be　very　kind
-of　you,　Lord　Reese.
+#Upper Window; Size: 6; Изерна
+■■■Святой отец?●[60]
+Вот оно как...●[45]
+Премного благодарствую, милорд.
 -----------------------
-#Lower Window; Size: 6; Reese
-■■■Think　nothing　of　it.●[60]
-We'll　be　stationed　in　Navaron　for
-some　time,●[15]　I　imagine,●[30]　so　we　may　
-see　you　again　in　the　future,●[15]　too.
+#Lower Window; Size: 6; Риз
+■■■Не берите в голову, сестра.●[60]
+Мы остановимся в Навароне на долгий
+срок. Смею надеяться,●[30]　что мы впредь
+ещё не раз свидимся с вами.
 -----------------------
-#Upper Window; Size: 6; Izerna
-■■■I　see...●[60]
-I　pray　that　is　the　case.
+#Upper Window; Size: 6; Изерна
+■■■Неужто!●[60]
+Буду молиться, дабы так и случилось.
 -----------------------
 ###### End ######
 
 #### File 48: 1303 ####
-#Lower Window; Size: 6; Reese
-■■■■■■■It　seems　most　of　the　deserters
-have　been　cleared　out.
+#Lower Window; Size: 6; Риз
+■■■■■■■Полагаю, главные силы изменников
+разбиты.
 -----------------------
-#Upper Window; Size: 6; Ward
-■■■■■■With　their　leader　captured,●[15]
-the　remnants　should　scatter.●[60]
-The　villagers　will　be　safe　now.
+#Upper Window; Size: 6; Уорд
+■■■■■■Да, милорд.●[15]
+Коль скоро их вожак пленён, уцелевшие
+смутьяны живо разбегутся кто куда.●[60]
+Селянам они больше не угроза.
 -----------------------
-#Upper Window; Size: 6; Ward
-■Speaking　of　which,●[15]　we　haven't
-spoken　to　that　priestess　yet...
+#Upper Window; Size: 6; Уорд
+■К слову, милорд,●[15]　мы ведь так ещё не
+обмолвились словом с той монахиней...
 -----------------------
-#Upper Window; Size: 6; Ward
-■■■■■■■Sister　Izerna,●[30]　this　way,　please...
+#Upper Window; Size: 6; Уорд
+■■■■■■■Сестра Изерна,●[30]　прошу вас,●[15]　сюда...
 -----------------------
 ###### End ######
 
