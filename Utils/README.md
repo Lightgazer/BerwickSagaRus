@@ -2,6 +2,12 @@
 
 To run `CLIBSTool.exe`, install [.NET 8 Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/8.0) (choose **.NET Runtime → Windows → x64**). Run the tool from the repository root.
 
+On Windows, right-click a launcher in the repository root and choose **Run with PowerShell**, or invoke it from a PowerShell prompt (for example, `.\Command-Pack.ps1`). Each launcher runs the tool in its own checkout and waits for Enter when run interactively.
+
+- `Command-Unpack.ps1` runs `Unpack`.
+- `Command-ApplySourceFont.ps1` runs `ApplySourceFont` with the `OutputLang` from `config.txt`.
+- `Command-Pack.ps1` runs `Pack`.
+
 To rebuild, install Git and the .NET 8 SDK or newer, then run from the repository root:
 
 ```powershell

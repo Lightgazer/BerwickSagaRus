@@ -12,7 +12,7 @@ The observed examples include `13Ch. Main: Silent City` and `11Ch. Main: Bloodst
 
 The visible ellipsis is literal text in a separate abbreviated resource entry. The traced save-list selection paths do not calculate an abbreviation from the rendered title width or enable ellipsis through a flag.
 
-The entries are present in `Script/14/sysfont.ar.txt`, with corresponding entries in `Script/549.msg.txt`:
+The entries below are present in `Script/14/sysfont.ar.txt`.
 
 | Resource key | Text | Role |
 | --- | --- | --- |
@@ -63,7 +63,7 @@ Shortening `mission011` directly is not a list-specific fix: it can affect other
 
 ## TARC filename hashes
 
-Each TARC entry is three little-endian 32-bit words: the encoded payload offset, the stored payload size, and a 27-bit hash of the filename bytes. The hash depends only on the filename, so a new entry with the same name has the same hash in `549` and `14/sysfont.ar`.
+Each TARC entry stores three little-endian 32-bit words for the encoded payload offset, the stored payload size, and a 27-bit hash of the filename bytes. The hash depends only on the filename.
 
 The hash routine starts at ELF file offset `0x0001C200`. For up to four bytes, it packs the bytes in big-endian order. For longer names, it starts with the byte length, XORs each byte shifted left by eight, and performs eight rounds of shifting left by one and XORing `0x1201` when bit 26 of the shifted word is set. It returns the low 27 bits. The filename's null terminator is excluded.
 
@@ -97,7 +97,7 @@ static uint TarcNameHash(ReadOnlySpan<byte> name)
 
 The lookup at ELF file offsets `0x00000674–0x000006DC` calls the hash routine, reads the archive count at header offset `+4`, and scans 12-byte entries starting at `+16`. It compares the word at entry offset `+8` and stops on the first match, so new entries can be appended in existing table order. Reject a new hash that duplicates another entry in the same archive.
 
-The routine reproduced all 35,621 entries across 477 local TARC archives in `pDATA3`, `cDATA3`, and `lDATA3`. All 15 proposed `mission_sNNN` hashes are distinct and none conflicts with an existing entry in `pDATA3/549` or `cDATA3/14/sysfont.ar`. Example hashes are `mission_s001 = 0x006D043C`, `mission_s011 = 0x016D043C`, and `mission_s013 = 0x016F043C`.
+The routine reproduced all 35,621 entries across 477 local TARC archives in `pDATA3`, `cDATA3`, and `lDATA3`. All 15 proposed `mission_sNNN` hashes are distinct and none conflicts with an existing entry in `cDATA3/14/sysfont.ar`. Example hashes are `mission_s001 = 0x006D043C`, `mission_s011 = 0x016D043C`, and `mission_s013 = 0x016F043C`.
 
 ## Migration and packing workflow
 
@@ -122,16 +122,16 @@ With this location, the existing `lui` instructions can remain unchanged. The pr
 
 Instruction words are stored little-endian. Only the low byte of each instruction differs for this address (`30` becomes `F4`). The migration applies these writes to the working ELF and preserves the original `mission` prefix.
 
-`ShortChapterName` runs after unpack and before pack. It grows each archive from 4,168 to 4,183 entries and seeds the new entries with copies of the full-title payloads. It checks the expected names and hashes when the archive already has 4,183 entries. Migrating an archive marks its script pending so the next pack generates the initial short titles.
+`ShortChapterName` runs after unpack and before pack. It grows `cDATA3/14/sysfont.ar` from 4,168 to 4,183 entries and seeds the new entries with copies of the full-title payloads. It checks the expected names and hashes when the archive already has 4,183 entries. Migrating the archive marks its script pending so the next pack generates the initial short titles.
 
 ### Archive alignment
 
-The 15 new table rows take 180 bytes. The first implementation moved all existing payloads by 180 bytes, which kept their offsets divisible by four and changed their alignment within larger boundaries. In both archives, `font.ttx` moved from `50,032` to `50,212`. An English comparison ISO reproduced the broken glyphs with the stock font bytes. An otherwise identical test restored the original placement modulo 64 and the glyphs rendered correctly.
+The 15 new table rows take 180 bytes. The first implementation moved all existing payloads by 180 bytes, which kept their offsets divisible by four and changed their alignment within larger boundaries. In `sysfont.ar`, `font.ttx` moved from `50,032` to `50,212`. An English comparison ISO reproduced the broken glyphs with the stock font bytes. An otherwise identical test restored the original placement modulo 64 and the glyphs rendered correctly.
 
-The migration now inserts 12 bytes of padding after the enlarged table, so existing payloads move by 192 bytes. It also repairs already migrated archives with the old layout. Repacking preserves each entry's offset modulo 64 in `549`, `sysfont.ar`, and its containing archive `14`, including when the new `sysfont.ar` grows. This keeps the stock alignment of existing payloads without requiring every entry to start on a 64-byte boundary.
+The migration now inserts 12 bytes of padding after the enlarged table, so existing payloads move by 192 bytes. It also repairs an already migrated archive with the old layout. Repacking preserves each entry's offset modulo 64 in `sysfont.ar` and its containing archive `14`, including when `sysfont.ar` grows. This keeps the stock alignment of existing payloads without requiring every entry to start on a 64-byte boundary.
 
-During pack, the tool regenerates titles only for an affected `549` or `sysfont.ar`. It reads the full titles after script import and measures glyph advances from the applied 549 font. The estimated budget is 70 pixels including any ellipsis. The tool queues the generated loose files for that pack and writes the corresponding sections to the normal scripts with `# Do not edit. Generated automatically.` Script export follows the archive contents, so unpacking a patched ISO exports the short titles without that comment.
+During pack, the tool regenerates titles only when `Script/14/sysfont.ar.txt` is queued for import. It reads the full titles from that script and measures glyph advances from `DATA3/14/sysfont.ar/fontsize.dat`. The estimated budget is 70 pixels including any ellipsis. It updates the short-title sections with `# Do not edit. Generated automatically.` before script import. The normal importer writes the loose files, which are tracked and packed with the other entries. Script export follows the archive contents, so unpacking a patched ISO exports the short titles without that comment.
 
-An isolated unpack and pack verified the 30 entries, hashes, payloads, and ELF bytes in the packed ISO. An unchanged pack skipped generation. Editing only the 549 script regenerated just its titles, and a misspelled entry failed packing. Unpacking the resulting ISO exported both sets of short titles without the generated comment.
+An isolated unpack and pack verified the generated entries, hashes, payloads, and ELF bytes in the packed ISO. An unchanged pack skipped generation, and a misspelled entry failed packing. Unpacking the resulting ISO exported the short titles without the generated comment.
 
 In-game verification should cover both save lists, long main-mission titles with turn counters and completed saves, unchanged side-mission abbreviations, and full titles in the detail panel. Adjust the 70-pixel estimate if the rendered titles approach the turn or time column too closely.

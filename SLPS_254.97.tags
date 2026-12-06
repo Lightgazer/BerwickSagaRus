@@ -2690,46 +2690,123 @@
       <note_colour>#FFE0B3</note_colour>
     </TAG>
     <TAG id="384">
+      <start_offset>2346040</start_offset>
+      <end_offset>2346043</end_offset>
+      <tag_text>Save-list path 1 | lui v1, 0x004B | mission prefix address upper half | pair 0x0023CC40</tag_text>
+      <font_colour>#000000</font_colour>
+      <note_colour>#B3D9FF</note_colour>
+    </TAG>
+    <TAG id="385">
+      <start_offset>2346048</start_offset>
+      <end_offset>2346051</end_offset>
+      <tag_text>Save-list path 1 | addiu v1, v1, 0x0A30 | mission prefix at file 0x003B0B30 | redirect to separate mission_s prefix for short main titles | pair 0x0023CC38</tag_text>
+      <font_colour>#000000</font_colour>
+      <note_colour>#FFE0B3</note_colour>
+    </TAG>
+    <TAG id="386">
+      <start_offset>2346128</start_offset>
+      <end_offset>2346131</end_offset>
+      <tag_text>Save-list path 1 | lui v1, 0x004B | quest_s prefix address upper half | pair 0x0023CC98</tag_text>
+      <font_colour>#000000</font_colour>
+      <note_colour>#B3D9FF</note_colour>
+    </TAG>
+    <TAG id="387">
+      <start_offset>2346136</start_offset>
+      <end_offset>2346139</end_offset>
+      <tag_text>Save-list path 1 | addiu v1, v1, 0x0AA0 | quest_s prefix at file 0x003B0BA0 | pair 0x0023CC90</tag_text>
+      <font_colour>#000000</font_colour>
+      <note_colour>#FFE0B3</note_colour>
+    </TAG>
+    <TAG id="388">
+      <start_offset>2347104</start_offset>
+      <end_offset>2347107</end_offset>
+      <tag_text>Save-list path 2 | lui t0, 0x004B | mission prefix address upper half | pair 0x0023D06C</tag_text>
+      <font_colour>#000000</font_colour>
+      <note_colour>#B3D9FF</note_colour>
+    </TAG>
+    <TAG id="389">
+      <start_offset>2347116</start_offset>
+      <end_offset>2347119</end_offset>
+      <tag_text>Save-list path 2 | addiu t0, t0, 0x0A30 | mission prefix at file 0x003B0B30 | redirect to separate mission_s prefix for short main titles | pair 0x0023D060</tag_text>
+      <font_colour>#000000</font_colour>
+      <note_colour>#FFE0B3</note_colour>
+    </TAG>
+    <TAG id="390">
+      <start_offset>2347152</start_offset>
+      <end_offset>2347155</end_offset>
+      <tag_text>Save-list path 2 | lui t0, 0x004B | quest_s prefix address upper half | pair 0x0023D098</tag_text>
+      <font_colour>#000000</font_colour>
+      <note_colour>#B3D9FF</note_colour>
+    </TAG>
+    <TAG id="391">
+      <start_offset>2347160</start_offset>
+      <end_offset>2347163</end_offset>
+      <tag_text>Save-list path 2 | addiu t0, t0, 0x0AA0 | quest_s prefix at file 0x003B0BA0 | pair 0x0023D090</tag_text>
+      <font_colour>#000000</font_colour>
+      <note_colour>#FFE0B3</note_colour>
+    </TAG>
+    <TAG id="392">
       <start_offset>3250996</start_offset>
       <end_offset>3250996</end_offset>
       <tag_text></tag_text>
       <font_colour>#000000</font_colour>
       <note_colour>#7D0B00</note_colour>
     </TAG>
-    <TAG id="385">
+    <TAG id="393">
       <start_offset>3482527</start_offset>
       <end_offset>3482527</end_offset>
       <tag_text></tag_text>
       <font_colour>#000000</font_colour>
       <note_colour>#C06900</note_colour>
     </TAG>
-    <TAG id="386">
+    <TAG id="394">
       <start_offset>3482528</start_offset>
       <end_offset>3482528</end_offset>
       <tag_text></tag_text>
       <font_colour>#000000</font_colour>
       <note_colour>#F16900</note_colour>
     </TAG>
-    <TAG id="387">
+    <TAG id="395">
       <start_offset>3786682</start_offset>
       <end_offset>3786682</end_offset>
       <tag_text></tag_text>
       <font_colour>#000000</font_colour>
       <note_colour>#DA5C00</note_colour>
     </TAG>
-    <TAG id="388">
+    <TAG id="396">
       <start_offset>3786690</start_offset>
       <end_offset>3786690</end_offset>
       <tag_text></tag_text>
       <font_colour>#000000</font_colour>
       <note_colour>#D96500</note_colour>
     </TAG>
-    <TAG id="389">
+    <TAG id="397">
       <start_offset>3786692</start_offset>
       <end_offset>3786692</end_offset>
       <tag_text></tag_text>
       <font_colour>#000000</font_colour>
       <note_colour>#F96500</note_colour>
+    </TAG>
+    <TAG id="398">
+      <start_offset>3869488</start_offset>
+      <end_offset>3869495</end_offset>
+      <tag_text>Save-list prefix | mission (full main-mission titles) | runtime 0x004B0A30 | preserve existing string; mission_s needs separate storage</tag_text>
+      <font_colour>#000000</font_colour>
+      <note_colour>#CCFFCC</note_colour>
+    </TAG>
+    <TAG id="399">
+      <start_offset>3869496</start_offset>
+      <end_offset>3869502</end_offset>
+      <tag_text>Save-list resource-name format | %s%03d | immediately follows mission; do not overwrite</tag_text>
+      <font_colour>#000000</font_colour>
+      <note_colour>#CCFFCC</note_colour>
+    </TAG>
+    <TAG id="400">
+      <start_offset>3869600</start_offset>
+      <end_offset>3869607</end_offset>
+      <tag_text>Save-list prefix | quest_s (abbreviated side-mission titles) | runtime 0x004B0AA0 | ellipsis is literal resource text</tag_text>
+      <font_colour>#000000</font_colour>
+      <note_colour>#CCFFCC</note_colour>
     </TAG>
   </filename>
 </wxHexEditor_XML_TAG>

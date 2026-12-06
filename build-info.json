@@ -1,10 +1,10 @@
 ﻿{
     "schemaVersion":  1,
-    "commit":  "de337d97f87fe9904db1f03e1bbf88679e5bc97d",
-    "sha256":  "E27046DF5BE04125B86DF39B0B64363FF0500ED55DFD6DDB8838A30274658537",
+    "commit":  "b79aab8f9ba0cf642952b85c3aa0e356b17e5865",
+    "sha256":  "D0C9885E3F4861259C257E61B846B41D5D1AF46D924789FCF3301999869CD55C",
     "sdk":  "10.0.401",
     "runtime":  "win-x64",
     "configuration":  "Release",
     "selfContained":  false,
-    "builtAtUtc":  "2026-11-30T05:32:44.7514659Z"
+    "builtAtUtc":  "2026-12-06T13:20:22.9487328Z"
 }
