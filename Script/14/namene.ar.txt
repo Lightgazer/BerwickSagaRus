@@ -1,5 +1,5 @@
-﻿#### File 5: un001 ####
-Gladiator
+#### File 5: un001 ####
+Гладиатор
 ###### End ######
 
 #### File 6: un002 ####
@@ -163,123 +163,123 @@ A40
 ###### End ######
 
 #### File 46: un042 ####
-Gate
+Врата
 ###### End ######
 
 #### File 47: un043 ####
-Gate
+Врата
 ###### End ######
 
 #### File 48: un044 ####
-Gate
+Врата
 ###### End ######
 
 #### File 49: un045 ####
-Gate
+Врата
 ###### End ######
 
 #### File 50: un046 ####
-Gate
+Врата
 ###### End ######
 
 #### File 51: un047 ####
-Gate
+Врата
 ###### End ######
 
 #### File 52: un048 ####
-Gate
+Врата
 ###### End ######
 
 #### File 53: un049 ####
-Gate
+Врата
 ###### End ######
 
 #### File 54: un050 ####
-Gate
+Врата
 ###### End ######
 
 #### File 55: un051 ####
-Gate
+Врата
 ###### End ######
 
 #### File 56: un052 ####
-Castle Wall
+Крепостная стена
 ###### End ######
 
 #### File 57: un053 ####
-Castle Wall
+Крепостная стена
 ###### End ######
 
 #### File 58: un054 ####
-Castle Wall
+Крепостная стена
 ###### End ######
 
 #### File 59: un055 ####
-Castle Wall
+Крепостная стена
 ###### End ######
 
 #### File 60: un056 ####
-Castle Wall
+Крепостная стена
 ###### End ######
 
 #### File 61: un057 ####
-Castle Wall
+Крепостная стена
 ###### End ######
 
 #### File 62: un058 ####
-Castle Wall
+Крепостная стена
 ###### End ######
 
 #### File 63: un059 ####
-Castle Wall
+Крепостная стена
 ###### End ######
 
 #### File 64: un060 ####
-Castle Wall
+Крепостная стена
 ###### End ######
 
 #### File 65: un061 ####
-Castle Wall
+Крепостная стена
 ###### End ######
 
 #### File 66: un062 ####
-Door
+Дверь
 ###### End ######
 
 #### File 67: un063 ####
-Door
+Дверь
 ###### End ######
 
 #### File 68: un064 ####
-Door
+Дверь
 ###### End ######
 
 #### File 69: un065 ####
-Door
+Дверь
 ###### End ######
 
 #### File 70: un066 ####
-Door
+Дверь
 ###### End ######
 
 #### File 71: un067 ####
-Door
+Дверь
 ###### End ######
 
 #### File 72: un068 ####
-Door
+Дверь
 ###### End ######
 
 #### File 73: un069 ####
-Door
+Дверь
 ###### End ######
 
 #### File 74: un070 ####
-Door
+Дверь
 ###### End ######
 
 #### File 75: un071 ####
-Door
+Дверь
 ###### End ######
 
 #### File 76: un072 ####
@@ -327,35 +327,35 @@ EX
 ###### End ######
 
 #### File 87: un083 ####
-Reese
+Риз
 ###### End ######
 
 #### File 88: un084 ####
-Ward
+Уорд
 ###### End ######
 
 #### File 89: un085 ####
-Elbert
+Элберт
 ###### End ######
 
 #### File 90: un086 ####
-Marcel
+Марсель
 ###### End ######
 
 #### File 91: un087 ####
-Adel
+Адель
 ###### End ######
 
 #### File 92: un088 ####
-Leon
+Леон
 ###### End ######
 
 #### File 93: un089 ####
-Sherlock
+Шерлок
 ###### End ######
 
 #### File 94: un090 ####
-Esteban
+Эстебан
 ###### End ######
 
 #### File 95: un091 ####
@@ -379,19 +379,19 @@ EX
 ###### End ######
 
 #### File 100: un096 ####
-Arthur
+Артур
 ###### End ######
 
 #### File 101: un097 ####
-Daoud
+Дауд
 ###### End ######
 
 #### File 102: un098 ####
-Burroughs
+Берроуз
 ###### End ######
 
 #### File 103: un099 ####
-Paramythis
+Парамифия
 ###### End ######
 
 #### File 104: un100 ####
@@ -431,15 +431,15 @@ EX
 ###### End ######
 
 #### File 113: un109 ####
-Dean
+Дин
 ###### End ######
 
 #### File 114: un110 ####
-Sherpa
+Шерпа
 ###### End ######
 
 #### File 115: un111 ####
-Faramir
+Фарамир
 ###### End ######
 
 #### File 116: un112 ####
@@ -447,7 +447,7 @@ EX
 ###### End ######
 
 #### File 117: un113 ####
-Perceval
+Персиваль
 ###### End ######
 
 #### File 118: un114 ####
@@ -459,7 +459,7 @@ EX
 ###### End ######
 
 #### File 120: un116 ####
-Derrick
+Деррик
 ###### End ######
 
 #### File 121: un117 ####
@@ -491,59 +491,59 @@ EX
 ###### End ######
 
 #### File 128: un124 ####
-Christine
+Кристина
 ###### End ######
 
 #### File 129: un125 ####
-Lynette
+Линетт
 ###### End ######
 
 #### File 130: un126 ####
-Sylvis
+Сильвис
 ###### End ######
 
 #### File 131: un127 ####
-Aegina
+Эгина
 ###### End ######
 
 #### File 132: un128 ####
-Alvina
+Альвина
 ###### End ######
 
 #### File 133: un129 ####
-Faye
+Фэй
 ###### End ######
 
 #### File 134: un130 ####
-Czene
+Цейни
 ###### End ######
 
 #### File 135: un131 ####
-Izerna
+Изерна
 ###### End ######
 
 #### File 136: un132 ####
-Enid
+Энид
 ###### End ######
 
 #### File 137: un133 ####
-Larentia
+Ларентия
 ###### End ######
 
 #### File 138: un134 ####
-Ruby
+Руби
 ###### End ######
 
 #### File 139: un135 ####
-Saphira
+Сафира
 ###### End ######
 
 #### File 140: un136 ####
-May
+Мэй
 ###### End ######
 
 #### File 141: un137 ####
-Sienna
+Сиенна
 ###### End ######
 
 #### File 142: un138 ####
@@ -571,7 +571,7 @@ EX
 ###### End ######
 
 #### File 148: un144 ####
-Volo
+Воло
 ###### End ######
 
 #### File 149: un145 ####
@@ -583,7 +583,7 @@ EX
 ###### End ######
 
 #### File 151: un147 ####
-Axel
+Аксель
 ###### End ######
 
 #### File 152: un148 ####
@@ -591,11 +591,11 @@ EX
 ###### End ######
 
 #### File 153: un149 ####
-Kramer
+Крамер
 ###### End ######
 
 #### File 154: un150 ####
-Owen
+Оуэн
 ###### End ######
 
 #### File 155: un151 ####
@@ -603,11 +603,11 @@ EX
 ###### End ######
 
 #### File 156: un152 ####
-Clifford
+Клиффорд
 ###### End ######
 
 #### File 157: un153 ####
-Thaddy
+Тедди
 ###### End ######
 
 #### File 158: un154 ####
@@ -1219,131 +1219,131 @@ EX
 ###### End ######
 
 #### File 310: un306 ####
-Tianna
+Тианна
 ###### End ######
 
 #### File 311: un307 ####
-Item Convoy
+Обоз
 ###### End ######
 
 #### File 312: un308 ####
-Toss
+Выбросить
 ###### End ######
 
 #### File 313: un309 ####
-Bag Storage
+Кладовая
 ###### End ######
 
 #### File 314: un310 ####
-Bag Storage
+Кладовая
 ###### End ######
 
 #### File 315: un311 ####
-Bag Storage
+Кладовая
 ###### End ######
 
 #### File 316: un312 ####
-Bag Storage
+Кладовая
 ###### End ######
 
 #### File 317: un313 ####
-Bag Storage
+Кладовая
 ###### End ######
 
 #### File 318: un314 ####
-Bag Storage
+Кладовая
 ###### End ######
 
 #### File 319: un315 ####
-Bag Storage
+Кладовая
 ###### End ######
 
 #### File 320: un316 ####
-Bag Storage
+Кладовая
 ###### End ######
 
 #### File 321: un317 ####
-Bag Storage
+Кладовая
 ###### End ######
 
 #### File 322: un318 ####
-Bag Storage
+Кладовая
 ###### End ######
 
 #### File 323: un319 ####
-Bag Storage
+Кладовая
 ###### End ######
 
 #### File 324: un320 ####
-Bag Storage
+Кладовая
 ###### End ######
 
 #### File 325: un321 ####
-Bag Storage
+Кладовая
 ###### End ######
 
 #### File 326: un322 ####
-Bag Storage
+Кладовая
 ###### End ######
 
 #### File 327: un323 ####
-Bag Storage
+Кладовая
 ###### End ######
 
 #### File 328: un324 ####
-Bag Storage
+Кладовая
 ###### End ######
 
 #### File 329: un325 ####
-Horse
+Лошадь
 ###### End ######
 
 #### File 330: un326 ####
-Horse
+Лошадь
 ###### End ######
 
 #### File 331: un327 ####
-Horse
+Лошадь
 ###### End ######
 
 #### File 332: un328 ####
-Horse
+Лошадь
 ###### End ######
 
 #### File 333: un329 ####
-Horse
+Лошадь
 ###### End ######
 
 #### File 334: un330 ####
-Horse
+Лошадь
 ###### End ######
 
 #### File 335: un331 ####
-Ziore
+Зиор
 ###### End ######
 
 #### File 336: un332 ####
-Lowe
+Лоу
 ###### End ######
 
 #### File 337: un333 ####
-Jimusa
+Джимухан
 ###### End ######
 
 #### File 338: un334 ####
-Qliphoth
+Клипот
 ###### End ######
 
 #### File 339: un335 ####
-Vear
+Вир
 ###### End ######
 
 #### File 340: un336 ####
-Luciana
+Люциана
 ###### End ######
 
 #### File 341: un337 ####
-Maria
+Мария
 ###### End ######
 
 #### File 342: un338 ####
@@ -1359,43 +1359,43 @@ EX
 ###### End ######
 
 #### File 345: un341 ####
-Meia
+Майа
 ###### End ######
 
 #### File 346: un342 ####
-Lumiere
+Люмье
 ###### End ######
 
 #### File 347: un343 ####
-Marybelle
+Марибель
 ###### End ######
 
 #### File 348: un344 ####
-Arina
+Арина
 ###### End ######
 
 #### File 349: un345 ####
-Alex
+Алекс
 ###### End ######
 
 #### File 350: un346 ####
-Routh
+Рут
 ###### End ######
 
 #### File 351: un347 ####
-Quescria
+Квескрия
 ###### End ######
 
 #### File 352: un348 ####
-Orlando
+Орландо
 ###### End ######
 
 #### File 353: un349 ####
-Danton
+Дантон
 ###### End ######
 
 #### File 354: un350 ####
-Meister
+Майстер
 ###### End ######
 
 #### File 355: un351 ####
@@ -1407,15 +1407,15 @@ EX
 ###### End ######
 
 #### File 357: un353 ####
-Halfmann
+Хальфманн
 ###### End ######
 
 #### File 358: un354 ####
-Clara
+Клара
 ###### End ######
 
 #### File 359: un355 ####
-Carlotta
+Карлотта
 ###### End ######
 
 #### File 360: un356 ####
@@ -1487,19 +1487,19 @@ QuestDebug
 ###### End ######
 
 #### File 377: un373 ####
-Ritchens
+Риченс
 ###### End ######
 
 #### File 378: un374 ####
-Salonian
+Салониан
 ###### End ######
 
 #### File 379: un375 ####
-Deserter
+Дезертир
 ###### End ######
 
 #### File 380: un376 ####
-Benner
+Бэннер
 ###### End ######
 
 #### File 381: un377 ####
@@ -1531,27 +1531,27 @@ EX
 ###### End ######
 
 #### File 388: un384 ####
-Gariad
+Гариад
 ###### End ######
 
 #### File 389: un385 ####
-Neam Bandit
+Нимский Бандит
 ###### End ######
 
 #### File 390: un386 ####
-Neam Bandit
+Нимский Бандит
 ###### End ######
 
 #### File 391: un387 ####
-Mendels
+Мендель
 ###### End ######
 
 #### File 392: un388 ####
-Forest-Folk
+Партизан
 ###### End ######
 
 #### File 393: un389 ####
-Rezenstein
+Рейценштейн
 ###### End ######
 
 #### File 394: un390 ####
@@ -1559,23 +1559,23 @@ Badonia-hei
 ###### End ######
 
 #### File 395: un391 ####
-Neam Bandit
+Нимский Бандит
 ###### End ######
 
 #### File 396: un392 ####
-Neam Bandit
+Нимский Бандит
 ###### End ######
 
 #### File 397: un393 ####
-Neam Bandit
+Нимский Бандит
 ###### End ######
 
 #### File 398: un394 ####
-Neam Bandit
+Нимский Бандит
 ###### End ######
 
 #### File 399: un395 ####
-Neam Bandit
+Нимский Бандит
 ###### End ######
 
 #### File 400: un396 ####
@@ -1583,83 +1583,83 @@ EX
 ###### End ######
 
 #### File 401: un397 ####
-Pisaro
+Писсарро
 ###### End ######
 
 #### File 402: un398 ####
-Pedro
+Педро
 ###### End ######
 
 #### File 403: un399 ####
-Imperial 4th
+Имперец　4-th
 ###### End ######
 
 #### File 404: un400 ####
-Goran Bandit
+Горанский Бандит
 ###### End ######
 
 #### File 405: un401 ####
-Allied Soldier
+Солдат Лиги
 ###### End ######
 
 #### File 406: un402 ####
-Allied Soldier
+Солдат Лиги
 ###### End ######
 
 #### File 407: un403 ####
-Ali Baba
+Али-Баба
 ###### End ######
 
 #### File 408: un404 ####
-Razite
+Разит
 ###### End ######
 
 #### File 409: un405 ####
-Sund
+Сундар
 ###### End ######
 
 #### File 410: un406 ####
-Garud
+Гаруд
 ###### End ######
 
 #### File 411: un407 ####
-Dominic
+Доминик
 ###### End ######
 
 #### File 412: un408 ####
-Troia
+Трой
 ###### End ######
 
 #### File 413: un409 ####
-Laurus
+Лаврий
 ###### End ######
 
 #### File 414: un410 ####
-Razenclaw
+Длань Раза
 ###### End ######
 
 #### File 415: un411 ####
-Bornian
+Борниец
 ###### End ######
 
 #### File 416: un412 ####
-Qadi
+Кади
 ###### End ######
 
 #### File 417: un413 ####
-Lebrus
+Лебрус
 ###### End ######
 
 #### File 418: un414 ####
-Gilgamesh
+Гильгамеш
 ###### End ######
 
 #### File 419: un415 ####
-Nielsen
+Нильсен
 ###### End ######
 
 #### File 420: un416 ####
-Martin
+Мартин
 ###### End ######
 
 #### File 421: un417 ####
@@ -1671,7 +1671,7 @@ EX
 ###### End ######
 
 #### File 423: un419 ####
-Trespasser
+Домушник
 ###### End ######
 
 #### File 424: un420 ####
@@ -1687,19 +1687,19 @@ EX
 ###### End ######
 
 #### File 427: un423 ####
-Gordoba
+Гордова
 ###### End ######
 
 #### File 428: un424 ####
-Goar
+Гохар
 ###### End ######
 
 #### File 429: un425 ####
-Kamul
+Камул
 ###### End ######
 
 #### File 430: un426 ####
-Saibat
+Саибат
 ###### End ######
 
 #### File 431: un427 ####
@@ -1707,11 +1707,11 @@ Cavotte
 ###### End ######
 
 #### File 432: un428 ####
-Gibson
+Гибсон
 ###### End ######
 
 #### File 433: un429 ####
-Ryan
+Райан
 ###### End ######
 
 #### File 434: un430 ####
@@ -1763,7 +1763,7 @@ Dorren
 ###### End ######
 
 #### File 446: un442 ####
-Garia Pirate
+Garia　Pirate
 ###### End ######
 
 #### File 447: un443 ####
@@ -1911,7 +1911,7 @@ Euredzin
 ###### End ######
 
 #### File 483: un479 ####
-Von Ruquy
+Von　Ruquy
 ###### End ######
 
 #### File 484: un480 ####
@@ -1987,7 +1987,7 @@ Zanonus
 ###### End ######
 
 #### File 502: un498 ####
-Von Lin
+Von　Lin
 ###### End ######
 
 #### File 503: un499 ####
@@ -2015,55 +2015,55 @@ Rota
 ###### End ######
 
 #### File 509: un505 ####
-Lebron Citizen
+Житель Леброна
 ###### End ######
 
 #### File 510: un506 ####
-Lebron Citizen
+Житель Леброна
 ###### End ######
 
 #### File 511: un507 ####
-Gonzij
+Гонзий
 ###### End ######
 
 #### File 512: un508 ####
-Lebron Citizen
+Житель Леброна
 ###### End ######
 
 #### File 513: un509 ####
-Lebron Citizen
+Житель Леброна
 ###### End ######
 
 #### File 514: un510 ####
-Imperial
+Имперец
 ###### End ######
 
 #### File 515: un511 ####
-Ortmann
+Ортман
 ###### End ######
 
 #### File 516: un512 ####
-Minas
+Минас
 ###### End ######
 
 #### File 517: un513 ####
-Theodore
+Теодор
 ###### End ######
 
 #### File 518: un514 ####
-Razite
+Разит
 ###### End ######
 
 #### File 519: un515 ####
-Fagnal
+Фагнал
 ###### End ######
 
 #### File 520: un516 ####
-Balmer
+Балмер
 ###### End ######
 
 #### File 521: un517 ####
-Duchess
+Герцогиня
 ###### End ######
 
 #### File 522: un518 ####
@@ -2071,251 +2071,251 @@ EX
 ###### End ######
 
 #### File 523: un519 ####
-Kay
+Кэй
 ###### End ######
 
 #### File 524: un520 ####
-Imperial
+Имперец
 ###### End ######
 
 #### File 525: un521 ####
-Allied Soldier
+Солдат Лиги
 ###### End ######
 
 #### File 526: un522 ####
-Razite
+Разит
 ###### End ######
 
 #### File 527: un523 ####
-Razite
+Разит
 ###### End ######
 
 #### File 528: un524 ####
-Villager
+Житель
 ###### End ######
 
 #### File 529: un525 ####
-Meryl
+Мэрил
 ###### End ######
 
 #### File 530: un526 ####
-Von Beck
+Фон Бек
 ###### End ######
 
 #### File 531: un527 ####
-Vasquez
+Васкес
 ###### End ######
 
 #### File 532: un528 ####
-Simas
+Симас
 ###### End ######
 
 #### File 533: un529 ####
-Grauve
+Граув
 ###### End ######
 
 #### File 534: un530 ####
-Imperial Reserve
+Имперский　резерв
 ###### End ######
 
 #### File 535: un531 ####
-Razenclaw
+Длань Раза
 ###### End ######
 
 #### File 536: un532 ####
-Courier
+Гонец
 ###### End ######
 
 #### File 537: un533 ####
-Engineer
+Инженер
 ###### End ######
 
 #### File 538: un534 ####
-Head Engineer
+Главный инженер
 ###### End ######
 
 #### File 539: un535 ####
-Imperial Reserve
+Имперский　резерв
 ###### End ######
 
 #### File 540: un536 ####
-Simon
+Симеон
 ###### End ######
 
 #### File 541: un537 ####
-Gardy
+Гарди
 ###### End ######
 
 #### File 542: un538 ####
-Border Guard
+Страж границы
 ###### End ######
 
 #### File 543: un539 ####
-Ozama
+Озма
 ###### End ######
 
 #### File 544: un540 ####
-Marvell
+Марвел
 ###### End ######
 
 #### File 545: un541 ####
-Border Guard
+Страж границы
 ###### End ######
 
 #### File 546: un542 ####
-Davis
+Дэвис
 ###### End ######
 
 #### File 547: un543 ####
-Engineer
+Инженер
 ###### End ######
 
 #### File 548: un544 ####
-Engineer
+Инженер
 ###### End ######
 
 #### File 549: un545 ####
-Engineer
+Инженер
 ###### End ######
 
 #### File 550: un546 ####
-Border Guard
+Страж границы
 ###### End ######
 
 #### File 551: un547 ####
-Border Guard
+Страж границы
 ###### End ######
 
 #### File 552: un548 ####
-Border Guard
+Страж границы
 ###### End ######
 
 #### File 553: un549 ####
-Bornian
+Борниец
 ###### End ######
 
 #### File 554: un550 ####
-Lester
+Лестер
 ###### End ######
 
 #### File 555: un551 ####
-Almachus
+Альмахус
 ###### End ######
 
 #### File 556: un552 ####
-Vester
+Вестер
 ###### End ######
 
 #### File 557: un553 ####
-Vester's Unit
+Отряд Вестера
 ###### End ######
 
 #### File 558: un554 ####
-Razite
+Разит
 ###### End ######
 
 #### File 559: un555 ####
-Barnhardt
+Бернхард
 ###### End ######
 
 #### File 560: un556 ####
-Vester's Unit
+Отряд Вестера
 ###### End ######
 
 #### File 561: un557 ####
-Pratton
+Преттон
 ###### End ######
 
 #### File 562: un558 ####
-Cerras
+Церрас
 ###### End ######
 
 #### File 563: un559 ####
-Village Elder
+Староста
 ###### End ######
 
 #### File 564: un560 ####
-Imperial
+Имперец
 ###### End ######
 
 #### File 565: un561 ####
-Villager
+Житель
 ###### End ######
 
 #### File 566: un562 ####
-Scarro
+Скарро
 ###### End ######
 
 #### File 567: un563 ####
-Bornian
+Борниец
 ###### End ######
 
 #### File 568: un564 ####
-Pentland
+Пентланд
 ###### End ######
 
 #### File 569: un565 ####
-Vandal
+Вандал
 ###### End ######
 
 #### File 570: un566 ####
-Rudolph
+Рудольф
 ###### End ######
 
 #### File 571: un567 ####
-Trador
+Традор
 ###### End ######
 
 #### File 572: un568 ####
-Erec
+Эрек
 ###### End ######
 
 #### File 573: un569 ####
-Michel
+Михель
 ###### End ######
 
 #### File 574: un570 ####
-Lyarc
+Лиарк
 ###### End ######
 
 #### File 575: un571 ####
-Bornian
+Борниец
 ###### End ######
 
 #### File 576: un572 ####
-Arnold
+Арнольд
 ###### End ######
 
 #### File 577: un573 ####
-Aryuza Citizen
+Житель Арюзы
 ###### End ######
 
 #### File 578: un574 ####
-Aryuza Citizen
+Житель Арюзы
 ###### End ######
 
 #### File 579: un575 ####
-Gasch
+Гаш
 ###### End ######
 
 #### File 580: un576 ####
-Aryuza Citizen
+Житель Арюзы
 ###### End ######
 
 #### File 581: un577 ####
-Vanmilion
+Ванмилион
 ###### End ######
 
 #### File 582: un578 ####
-Narvian
+Житель Нарвии
 ###### End ######
 
 #### File 583: un579 ####
-Goebbels
+Геббельс
 ###### End ######
 
 #### File 584: un580 ####
-Munver
+Манвир
 ###### End ######
 
 #### File 585: un581 ####
@@ -2331,47 +2331,47 @@ EX
 ###### End ######
 
 #### File 588: un584 ####
-Guard
+Стражник
 ###### End ######
 
 #### File 589: un585 ####
-Transporter
+Обоз
 ###### End ######
 
 #### File 590: un586 ####
-Sentinel
+Дозорный
 ###### End ######
 
 #### File 591: un587 ####
-Faria
+Фария
 ###### End ######
 
 #### File 592: un588 ####
-Laguiole
+Лайоль
 ###### End ######
 
 #### File 593: un589 ####
-Imperial
+Имперец
 ###### End ######
 
 #### File 594: un590 ####
-Razite
+Разит
 ###### End ######
 
 #### File 595: un591 ####
-Camlann
+Камланн
 ###### End ######
 
 #### File 596: un592 ####
-Transporter
+Обоз
 ###### End ######
 
 #### File 597: un593 ####
-Coen
+Коэн
 ###### End ######
 
 #### File 598: un594 ####
-Aisha
+Айша
 ###### End ######
 
 #### File 599: un595 ####
@@ -2379,19 +2379,19 @@ Ex-Ishs
 ###### End ######
 
 #### File 600: un596 ####
-Gavin
+Гэвин
 ###### End ######
 
 #### File 601: un597 ####
-Welran
+Велран
 ###### End ######
 
 #### File 602: un598 ####
-Volunteer
+Доброволец
 ###### End ######
 
 #### File 603: un599 ####
-Auxiliary Corps
+Резервный корпус
 ###### End ######
 
 #### File 604: un600 ####
@@ -2407,11 +2407,11 @@ EX
 ###### End ######
 
 #### File 607: un603 ####
-Erickson
+Эриксон
 ###### End ######
 
 #### File 608: un604 ####
-York
+Йорк
 ###### End ######
 
 #### File 609: un605 ####
@@ -2419,35 +2419,35 @@ Ex-Quan
 ###### End ######
 
 #### File 610: un606 ####
-Convoy
+Конвой
 ###### End ######
 
 #### File 611: un607 ####
-Besieger
+Захватчик
 ###### End ######
 
 #### File 612: un608 ####
-Sentinel
+Дозорный
 ###### End ######
 
 #### File 613: un609 ####
-Ballistician
+Баллистарий
 ###### End ######
 
 #### File 614: un610 ####
-Marksman
+Стрелок
 ###### End ######
 
 #### File 615: un611 ####
-Allied Soldier
+Солдат Лиги
 ###### End ######
 
 #### File 616: un612 ####
-Calfors
+Кальфорс
 ###### End ######
 
 #### File 617: un613 ####
-Verian Knight
+Рыцарь Лиги
 ###### End ######
 
 #### File 618: un614 ####
@@ -2459,7 +2459,7 @@ Ex-Paramythis
 ###### End ######
 
 #### File 620: un616 ####
-Chaos
+Хаос
 ###### End ######
 
 #### File 621: un617 ####
@@ -2467,7 +2467,7 @@ EX
 ###### End ######
 
 #### File 622: un618 ####
-Razenclaw
+Длань Раза
 ###### End ######
 
 #### File 623: un619 ####
@@ -2483,91 +2483,91 @@ EX
 ###### End ######
 
 #### File 626: un622 ####
-Imperial
+Имперец
 ###### End ######
 
 #### File 627: un623 ####
-Andersen
+Андерсен
 ###### End ######
 
 #### File 628: un624 ####
-Jimukha
+Джимухан
 ###### End ######
 
 #### File 629: un625 ####
-Wallenstein
+Валленштейн
 ###### End ######
 
 #### File 630: un626 ####
-Mercenary
+Наёмник
 ###### End ######
 
 #### File 631: un627 ####
-Aleck
+Алек
 ###### End ######
 
 #### File 632: un628 ####
-Morton
+Мортон
 ###### End ######
 
 #### File 633: un629 ####
-Zephyrus
+Зефирос
 ###### End ######
 
 #### File 634: un630 ####
-Arcturus
+Арктур
 ###### End ######
 
 #### File 635: un631 ####
-Zephyrus's Unit
+Отряд Зефироса
 ###### End ######
 
 #### File 636: un632 ####
-Trimier
+Тримье
 ###### End ######
 
 #### File 637: un633 ####
-Piers
+Пьер
 ###### End ######
 
 #### File 638: un634 ####
-Fort Guard
+Стража форта
 ###### End ######
 
 #### File 639: un635 ####
-Road Guard
+Дорожная стража
 ###### End ######
 
 #### File 640: un636 ####
-Abram
+Абрам
 ###### End ######
 
 #### File 641: un637 ####
-Bornian
+Борниец
 ###### End ######
 
 #### File 642: un638 ####
-Reserve Corps
+Резервный корпус
 ###### End ######
 
 #### File 643: un639 ####
-Narvian
+Житель Нарвии
 ###### End ######
 
 #### File 644: un640 ####
-Gordova
+Гордова
 ###### End ######
 
 #### File 645: un641 ####
-Vanmilion
+Ванмилион
 ###### End ######
 
 #### File 646: un642 ####
-Vester
+Вестер
 ###### End ######
 
 #### File 647: un643 ####
-Leticia
+Летисия
 ###### End ######
 
 #### File 648: un644 ####
@@ -2587,35 +2587,35 @@ EX
 ###### End ######
 
 #### File 652: un648 ####
-Conan
+Конан
 ###### End ######
 
 #### File 653: un649 ####
-Imperial
+Имперец
 ###### End ######
 
 #### File 654: un650 ####
-Amoy
+Амой
 ###### End ######
 
 #### File 655: un651 ####
-Guard
+Страж
 ###### End ######
 
 #### File 656: un652 ####
-Nazgul
+Назгул
 ###### End ######
 
 #### File 657: un653 ####
-Pesil Army
+Войско Песила
 ###### End ######
 
 #### File 658: un654 ####
-Richthofen
+Рихтгофен
 ###### End ######
 
 #### File 659: un655 ####
-Razite
+Разит
 ###### End ######
 
 #### File 660: un656 ####
@@ -2631,51 +2631,51 @@ EX
 ###### End ######
 
 #### File 663: un659 ####
-1st Ballistician
+1-й　Баллистарий
 ###### End ######
 
 #### File 664: un660 ####
-2nd Ballistician
+2-й　Баллистарий
 ###### End ######
 
 #### File 665: un661 ####
-3rd Ballistician
+3-й　Баллистарий
 ###### End ######
 
 #### File 666: un662 ####
-Imperial
+Имперец
 ###### End ######
 
 #### File 667: un663 ####
-Dark Priest
+Тёмный жрец
 ###### End ######
 
 #### File 668: un664 ####
-Toll Guard
+Toll　Стража
 ###### End ######
 
 #### File 669: un665 ####
-Veirton
+Вейртон
 ###### End ######
 
 #### File 670: un666 ####
-Gasch
+Гаш
 ###### End ######
 
 #### File 671: un667 ####
-Ishmat
+Ишмат
 ###### End ######
 
 #### File 672: un668 ####
-Danfar
+Данфар
 ###### End ######
 
 #### File 673: un669 ####
-Murin
+Мурин
 ###### End ######
 
 #### File 674: un670 ####
-Yalong
+Ярон
 ###### End ######
 
 #### File 675: un671 ####
@@ -2687,23 +2687,23 @@ EX
 ###### End ######
 
 #### File 677: un673 ####
-Gandeldyne
+Гандельдайн
 ###### End ######
 
 #### File 678: un674 ####
-Razenclaw
+Длань Раза
 ###### End ######
 
 #### File 679: un675 ####
-Imperial
+Имперец
 ###### End ######
 
 #### File 680: un676 ####
-Veda Bandit
+Ведский Бандит
 ###### End ######
 
 #### File 681: un677 ####
-Pesil Knight
+Рыцарь Песила
 ###### End ######
 
 #### File 682: un678 ####
@@ -2719,68 +2719,67 @@ EX
 ###### End ######
 
 #### File 685: un681 ####
-Zephyrus's Unit
+Отряд Зефироса
 ###### End ######
 
 #### File 686: un682 ####
-Zephyrus's Unit
+Отряд Зефироса
 ###### End ######
 
 #### File 687: un683 ####
-Zephyrus's Unit
+Отряд Зефироса
 ###### End ######
 
 #### File 688: un684 ####
-Zephyrus's Unit
+Отряд Зефироса
 ###### End ######
 
 #### File 689: un685 ####
-Zephyrus's Unit
+Отряд Зефироса
 ###### End ######
 
 #### File 690: un686 ####
-Zephyrus's Unit
+Отряд Зефироса
 ###### End ######
 
 #### File 691: un687 ####
-Sophia
+София
 ###### End ######
 
 #### File 692: un688 ####
-Julian
+Джулиан
 ###### End ######
 
 #### File 693: un689 ####
-Imperial Archer
+Имперский лучник
 ###### End ######
 
 #### File 694: un690 ####
-Allied Scientist
+Allied　Scientist
 ###### End ######
 
 #### File 695: un691 ####
-Allied Officer
+Офицер Лиги
 ###### End ######
 
 #### File 696: un692 ####
-Luveil
+Лювель
 ###### End ######
 
 #### File 697: un693 ####
-Imperial Archer
+Имперский лучник
 ###### End ######
 
 #### File 698: un694 ####
-Courier
+Гонец
 ###### End ######
 
 #### File 699: un695 ####
-#黒騎士
-Black Rider
+Чёрный Всадник
 ###### End ######
 
 #### File 700: un696 ####
-Allied Soldier
+Солдат Лиги
 ###### End ######
 
 #### File 701: un697 ####
@@ -2808,19 +2807,19 @@ EX
 ###### End ######
 
 #### File 707: un703 ####
-Rasputin
+Распутин
 ###### End ######
 
 #### File 708: un704 ####
-Alfons
+Альфонс
 ###### End ######
 
 #### File 709: un705 ####
-Semdallion
+Семдаллион
 ###### End ######
 
 #### File 710: un706 ####
-Yumil
+Юмилия
 ###### End ######
 
 #### File 711: un707 ####
@@ -2828,15 +2827,15 @@ EX
 ###### End ######
 
 #### File 712: un708 ####
-Luciana
+Люциана
 ###### End ######
 
 #### File 713: un709 ####
-Maria
+Мария
 ###### End ######
 
 #### File 714: un710 ####
-Quescria
+Квескрия
 ###### End ######
 
 #### File 715: un711 ####
@@ -2844,23 +2843,23 @@ EX
 ###### End ######
 
 #### File 716: un712 ####
-Razite
+Разит
 ###### End ######
 
 #### File 717: un713 ####
-Imperial
+Имперец
 ###### End ######
 
 #### File 718: un714 ####
-Danae Bandit
+Данайский Бандит
 ###### End ######
 
 #### File 719: un715 ####
-Razenclaw
+Длань Раза
 ###### End ######
 
 #### File 720: un716 ####
-Sophia's Captor
+Sophia's　Captor
 ###### End ######
 
 #### File 721: un717 ####
@@ -2868,55 +2867,55 @@ EX
 ###### End ######
 
 #### File 722: un718 ####
-Etoir's Captor
+Этуаль's　Captor
 ###### End ######
 
 #### File 723: un719 ####
-Janet's Captor
+Janet's　Captor
 ###### End ######
 
 #### File 724: un720 ####
-Resfina's Captor
+Resfina's　Captor
 ###### End ######
 
 #### File 725: un721 ####
-Izerna's Captor
+Izerna's　Captor
 ###### End ######
 
 #### File 726: un722 ####
-Soldier
+Солдат
 ###### End ######
 
 #### File 727: un723 ####
-Conrad
+Конрад
 ###### End ######
 
 #### File 728: un724 ####
-Rezenstein
+Рейценштейн
 ###### End ######
 
 #### File 729: un725 ####
-Elrenne
+Эльренн
 ###### End ######
 
 #### File 730: un726 ####
-Roxanne
+Роксана
 ###### End ######
 
 #### File 731: un727 ####
-Razenclaw
+Длань Раза
 ###### End ######
 
 #### File 732: un728 ####
-Lebeck Soldier
+Солдат Лебека
 ###### End ######
 
 #### File 733: un729 ####
-Lebeck Soldier
+Солдат Лебека
 ###### End ######
 
 #### File 734: un730 ####
-Lebeck Bandit
+Лебекский бнадит
 ###### End ######
 
 #### File 735: un731 ####
@@ -2944,51 +2943,51 @@ EX
 ###### End ######
 
 #### File 741: un737 ####
-Bernald
+Бернард
 ###### End ######
 
 #### File 742: un738 ####
-Cyas
+Саяс
 ###### End ######
 
 #### File 743: un739 ####
-Etoir
+Этуаль
 ###### End ######
 
 #### File 744: un740 ####
-Izmork
+Изморак
 ###### End ######
 
 #### File 745: un741 ####
-Ordo
+Ордо
 ###### End ######
 
 #### File 746: un742 ####
-Keimos
+Кеймос
 ###### End ######
 
 #### File 747: un743 ####
-Mahatma
+Махатма
 ###### End ######
 
 #### File 748: un744 ####
-Titheau
+Тибо
 ###### End ######
 
 #### File 749: un745 ####
-Wagner
+Вагнер
 ###### End ######
 
 #### File 750: un746 ####
-Warren
+Уоррен
 ###### End ######
 
 #### File 751: un747 ####
-Chivat
+Чиват
 ###### End ######
 
 #### File 752: un748 ####
-Kennel
+Кеннел
 ###### End ######
 
 #### File 753: un749 ####
@@ -2996,27 +2995,27 @@ Ex-Sara
 ###### End ######
 
 #### File 754: un750 ####
-Zecht
+Зект
 ###### End ######
 
 #### File 755: un751 ####
-Shivas
+Шива
 ###### End ######
 
 #### File 756: un752 ####
-Rondy
+Рэнди
 ###### End ######
 
 #### File 757: un753 ####
-Julius
+Юлий
 ###### End ######
 
 #### File 758: un754 ####
-Edwin
+Эдвин
 ###### End ######
 
 #### File 759: un755 ####
-Gilias
+Жиль
 ###### End ######
 
 #### File 760: un756 ####
@@ -3024,31 +3023,31 @@ Ex-Aries
 ###### End ######
 
 #### File 761: un757 ####
-Windsor
+Виндзор
 ###### End ######
 
 #### File 762: un758 ####
-Sharon
+Шерон
 ###### End ######
 
 #### File 763: un759 ####
-Lionheart
+Леонхард
 ###### End ######
 
 #### File 764: un760 ####
-Morra
+Морра
 ###### End ######
 
 #### File 765: un761 ####
-Wallenschtein
+Валленштейн
 ###### End ######
 
 #### File 766: un762 ####
-Cromwell
+Кромвель 
 ###### End ######
 
 #### File 767: un763 ####
-Vigbea
+Викбей
 ###### End ######
 
 #### File 768: un764 ####
@@ -3056,11 +3055,11 @@ ha-Yadh
 ###### End ######
 
 #### File 769: un765 ####
-Ginger
+Вирджиния
 ###### End ######
 
 #### File 770: un766 ####
-Lindberg
+Линдберг
 ###### End ######
 
 #### File 771: un767 ####
@@ -3068,7 +3067,7 @@ Ex-Shyan
 ###### End ######
 
 #### File 772: un768 ####
-Moirai
+Морис
 ###### End ######
 
 #### File 773: un769 ####
@@ -3200,199 +3199,199 @@ EX
 ###### End ######
 
 #### File 805: un801 ####
-Reese
+Риз
 ###### End ######
 
 #### File 806: un802 ####
-Wort
+Уорд
 ###### End ######
 
 #### File 807: un803 ####
-Faris
+Фарис
 ###### End ######
 
 #### File 808: un804 ####
-Elbert
+Элберт
 ###### End ######
 
 #### File 809: un805 ####
-Daoud
+Дауд
 ###### End ######
 
 #### File 810: un806 ####
-Farius
+Фариус
 ###### End ######
 
 #### File 811: un807 ####
-Marroy
+Маррой
 ###### End ######
 
 #### File 812: un808 ####
-Shayde
+Шади
 ###### End ######
 
 #### File 813: un809 ####
-Rufus
+Руфус
 ###### End ######
 
 #### File 814: un810 ####
-Buroze
+Берроуз
 ###### End ######
 
 #### File 815: un811 ####
-Bernald
+Бернард
 ###### End ######
 
 #### File 816: un812 ####
-Luke
+Люк
 ###### End ######
 
 #### File 817: un813 ####
-Galuf
+Галуф
 ###### End ######
 
 #### File 818: un814 ####
-Borodin
+Бородин
 ###### End ######
 
 #### File 819: un815 ####
-Sarji
+Сарджи
 ###### End ######
 
 #### File 820: un816 ####
-Swift
+Свифт
 ###### End ######
 
 #### File 821: un817 ####
-Michael
+Михаил
 ###### End ######
 
 #### File 822: un818 ####
-Beck
+Бек
 ###### End ######
 
 #### File 823: un819 ####
-Lyndon
+Линдон
 ###### End ######
 
 #### File 824: un820 ####
-Vys
+Вайс
 ###### End ######
 
 #### File 825: un821 ####
-Viez
+Виз
 ###### End ######
 
 #### File 826: un822 ####
-Tito
+Тито
 ###### End ######
 
 #### File 827: un823 ####
-Laon
+Лаон
 ###### End ######
 
 #### File 828: un824 ####
-Selphon
+Сельфон
 ###### End ######
 
 #### File 829: un825 ####
-Vector
+Виктор
 ###### End ######
 
 #### File 830: un826 ####
-Jigsaw
+Джигсо
 ###### End ######
 
 #### File 831: un827 ####
-Mughal
+Мугаль
 ###### End ######
 
 #### File 832: un828 ####
-Heinkel
+Хейнкель
 ###### End ######
 
 #### File 833: un829 ####
-Samwell
+Самуил
 ###### End ######
 
 #### File 834: un830 ####
-Volson
+Волсон
 ###### End ######
 
 #### File 835: un831 ####
-Fuva
+Фува
 ###### End ######
 
 #### File 836: un832 ####
-Rosin
+Розин
 ###### End ######
 
 #### File 837: un833 ####
-Elton
+Элтон
 ###### End ######
 
 #### File 838: un834 ####
-Camlann
+Камланн
 ###### End ######
 
 #### File 839: un835 ####
-Tomas
+Томас
 ###### End ######
 
 #### File 840: un836 ####
-Lydon
+Лайдон
 ###### End ######
 
 #### File 841: un837 ####
-Lilia
+Лилия
 ###### End ######
 
 #### File 842: un838 ####
-Bengriton
+Бенгритон
 ###### End ######
 
 #### File 843: un839 ####
-Valentin
+Валентин
 ###### End ######
 
 #### File 844: un840 ####
-Zacharro
+Захар
 ###### End ######
 
 #### File 845: un841 ####
-Ortega
+Ортега
 ###### End ######
 
 #### File 846: un842 ####
-Pizarro
+Писарро
 ###### End ######
 
 #### File 847: un843 ####
-Keltzar
+Кельцар
 ###### End ######
 
 #### File 848: un844 ####
-Zalius
+Залий
 ###### End ######
 
 #### File 849: un845 ####
-Fuva
+Фува
 ###### End ######
 
 #### File 850: un846 ####
-Tarrevan
+Тарреван
 ###### End ######
 
 #### File 851: un847 ####
-Neam Bandit
+Нимский Бандит
 ###### End ######
 
 #### File 852: un848 ####
-Maham
+Махам
 ###### End ######
 
 #### File 853: un849 ####
-Maham
+Махам
 ###### End ######
 
 #### File 854: un850 ####
@@ -3460,7 +3459,7 @@ EX
 ###### End ######
 
 #### File 870: un866 ####
-Gomez
+Гомез
 ###### End ######
 
 #### File 871: un867 ####
@@ -3540,15 +3539,15 @@ EX
 ###### End ######
 
 #### File 890: un886 ####
-Volcens
+Волкенс
 ###### End ######
 
 #### File 891: un887 ####
-Herman
+Герман
 ###### End ######
 
 #### File 892: un888 ####
-Jacharam
+Яхарам
 ###### End ######
 
 #### File 893: un889 ####
@@ -3556,51 +3555,51 @@ EX
 ###### End ######
 
 #### File 894: un890 ####
-Razenhorn
+Око Раза
 ###### End ######
 
 #### File 895: un891 ####
-Razenfang
+Глас Раза
 ###### End ######
 
 #### File 896: un892 ####
-Imperial
+Имперец
 ###### End ######
 
 #### File 897: un893 ####
-Mercenary
+Наёмник
 ###### End ######
 
 #### File 898: un894 ####
-Padolf
+Падольф
 ###### End ######
 
 #### File 899: un895 ####
-Executioner
+Палач
 ###### End ######
 
 #### File 900: un896 ####
-Reserve Corps
+Резервный корпус
 ###### End ######
 
 #### File 901: un897 ####
-Roswick
+Розвик
 ###### End ######
 
 #### File 902: un898 ####
-Reed
+Рид
 ###### End ######
 
 #### File 903: un899 ####
-Sienna
+Сиенна
 ###### End ######
 
 #### File 904: un900 ####
-Theodore
+Теодор
 ###### End ######
 
 #### File 905: un901 ####
-Minas
+Минас
 ###### End ######
 
 #### File 906: un902 ####
@@ -3768,75 +3767,75 @@ EX
 ###### End ######
 
 #### File 947: un943 ####
-Demias Bandit
+Demias　Bandit
 ###### End ######
 
 #### File 948: un944 ####
-Agvan
+Агван
 ###### End ######
 
 #### File 949: un945 ####
-Meriah
+Мириам
 ###### End ######
 
 #### File 950: un946 ####
-Sheikh
+Шейх
 ###### End ######
 
 #### File 951: un947 ####
-Garos
+Гарос
 ###### End ######
 
 #### File 952: un948 ####
-Orbel
+Орбель
 ###### End ######
 
 #### File 953: un949 ####
-Sakhalin
+Сахалин
 ###### End ######
 
 #### File 954: un950 ####
-Grimm
+Гримм
 ###### End ######
 
 #### File 955: un951 ####
-Selim
+Салим
 ###### End ######
 
 #### File 956: un952 ####
-Rodin
+Родин
 ###### End ######
 
 #### File 957: un953 ####
-Razite
+Разит
 ###### End ######
 
 #### File 958: un954 ####
-Demias Bandit
+Demias　Bandit
 ###### End ######
 
 #### File 959: un955 ####
-Demias Bandit
+Demias　Bandit
 ###### End ######
 
 #### File 960: un956 ####
-Fermat
+Ферма
 ###### End ######
 
 #### File 961: un957 ####
-Igos
+Игос
 ###### End ######
 
 #### File 962: un958 ####
-Doros
+Дорос
 ###### End ######
 
 #### File 963: un959 ####
-Sophie
+Софи
 ###### End ######
 
 #### File 964: un960 ####
-Josef
+Иосиф
 ###### End ######
 
 #### File 965: un961 ####
@@ -3884,111 +3883,111 @@ EX
 ###### End ######
 
 #### File 976: un972 ####
-Corad
+Корад
 ###### End ######
 
 #### File 977: un973 ####
-Salle
+Салле
 ###### End ######
 
 #### File 978: un974 ####
-Suiven
+Сиван
 ###### End ######
 
 #### File 979: un975 ####
-Tengel
+Тенгель
 ###### End ######
 
 #### File 980: un976 ####
-Iress
+Айрис
 ###### End ######
 
 #### File 981: un977 ####
-Donhau
+Донахью
 ###### End ######
 
 #### File 982: un978 ####
-Lagarto
+Лагарто
 ###### End ######
 
 #### File 983: un979 ####
-Weissman
+Вайсман
 ###### End ######
 
 #### File 984: un980 ####
-James
+Джеймс
 ###### End ######
 
 #### File 985: un981 ####
-Beldou
+Вельд
 ###### End ######
 
 #### File 986: un982 ####
-Caiman
+Кайман
 ###### End ######
 
 #### File 987: un983 ####
-Starvell
+Старвелл
 ###### End ######
 
 #### File 988: un984 ####
-Kurt
+Курт
 ###### End ######
 
 #### File 989: un985 ####
-Joselle
+Жозель
 ###### End ######
 
 #### File 990: un986 ####
-Heinz
+Хайнц
 ###### End ######
 
 #### File 991: un987 ####
-Paulus
+Паулюс
 ###### End ######
 
 #### File 992: un988 ####
-Mannstein
+Манштейн
 ###### End ######
 
 #### File 993: un989 ####
-Henschel
+Хеншель
 ###### End ######
 
 #### File 994: un990 ####
-Porsche
+Порше
 ###### End ######
 
 #### File 995: un991 ####
-Bottoms
+Ботомс
 ###### End ######
 
 #### File 996: un992 ####
-Kracher
+Кархер
 ###### End ######
 
 #### File 997: un993 ####
-Nerman
+Нерман
 ###### End ######
 
 #### File 998: un994 ####
-Sleau
+Слоу
 ###### End ######
 
 #### File 999: un995 ####
-Aban Sud
+Абан ибн Сауд
 ###### End ######
 
 #### File 1000: un996 ####
-Ilea
+Илия
 ###### End ######
 
 #### File 1001: un997 ####
-Eisenhower
+Эйзенхауэр
 ###### End ######
 
 #### File 1002: un998 ####
-Elvis
+Элвис
 ###### End ######
 
 #### File 1003: un999 ####
@@ -3996,155 +3995,155 @@ Ex-Conan
 ###### End ######
 
 #### File 1004: un1000 ####
-Hasma
+Хасма
 ###### End ######
 
 #### File 1005: un1001 ####
-Ytol
+Йитоль
 ###### End ######
 
 #### File 1006: un1002 ####
-Bauer
+Бауэр
 ###### End ######
 
 #### File 1007: un1003 ####
-Storoz
+Сторос
 ###### End ######
 
 #### File 1008: un1004 ####
-Carma
+Карма
 ###### End ######
 
 #### File 1009: un1005 ####
-Eritz
+Эриц
 ###### End ######
 
 #### File 1010: un1006 ####
-Praschi
+Прасчи
 ###### End ######
 
 #### File 1011: un1007 ####
-Bobo
+Бобо
 ###### End ######
 
 #### File 1012: un1008 ####
-Creann
+Крин
 ###### End ######
 
 #### File 1013: un1009 ####
-Antony
+Антоний
 ###### End ######
 
 #### File 1014: un1010 ####
-Ervo
+Эвро
 ###### End ######
 
 #### File 1015: un1011 ####
-Masch
+Маш
 ###### End ######
 
 #### File 1016: un1012 ####
-Maracus
+Маркус
 ###### End ######
 
 #### File 1017: un1013 ####
-Palrovin
+Балробин
 ###### End ######
 
 #### File 1018: un1014 ####
-Baldur
+Бальдр
 ###### End ######
 
 #### File 1019: un1015 ####
-Gort Bandit
+Gort　Bandit
 ###### End ######
 
 #### File 1020: un1016 ####
-Shagaal
+Шагал
 ###### End ######
 
 #### File 1021: un1017 ####
-Ent Bandit
+Ent　Bandit
 ###### End ######
 
 #### File 1022: un1018 ####
-Murtagh
+Муртаг
 ###### End ######
 
 #### File 1023: un1019 ####
-Adria Bandit
+Adria　Bandit
 ###### End ######
 
 #### File 1024: un1020 ####
-Dorunne Bandit
+Dorunne　Bandit
 ###### End ######
 
 #### File 1025: un1021 ####
-Yam Bandit
+Yam　Bandit
 ###### End ######
 
 #### File 1026: un1022 ####
-Imperial Garrison
+Имперский гарнизон
 ###### End ######
 
 #### File 1027: un1023 ####
-Griff
+Грифф
 ###### End ######
 
 #### File 1028: un1024 ####
-Graff
+Графф
 ###### End ######
 
 #### File 1029: un1025 ####
-Muthay Gang
+Muthay　Gang
 ###### End ######
 
 #### File 1030: un1026 ####
-Paletta
+Полетта
 ###### End ######
 
 #### File 1031: un1027 ####
-Shamrock
+Шемрок
 ###### End ######
 
 #### File 1032: un1028 ####
-Hyde
+Хайд
 ###### End ######
 
 #### File 1033: un1029 ####
-Gaza Bandit
+Gaza　Bandit
 ###### End ######
 
 #### File 1034: un1030 ####
-Arzovy
+Арзув
 ###### End ######
 
 #### File 1035: un1031 ####
-Razenclaw
+Длань Раза
 ###### End ######
 
 #### File 1036: un1032 ####
-Razite
+Разит
 ###### End ######
 
 #### File 1037: un1033 ####
-William
+Уильям
 ###### End ######
 
 #### File 1038: un1034 ####
-Imperial 13th
+Имперец　13th
 ###### End ######
 
 #### File 1039: un1035 ####
-Razite
+Разит
 ###### End ######
 
 #### File 1040: un1036 ####
-Tina's Dad
+Отец Тины
 ###### End ######
 
 #### File 1041: un1037 ####
-Tina's Mom
+Мать Тины
 ###### End ######
 
 #### File 1042: un1038 ####
@@ -4152,51 +4151,51 @@ EX
 ###### End ######
 
 #### File 1043: un1039 ####
-Imperial Guard
+Имперский　стражник
 ###### End ######
 
 #### File 1044: un1040 ####
-Allied Officer
+Офицер Лиги
 ###### End ######
 
 #### File 1045: un1041 ####
-Allied 1st
+Allied　1st
 ###### End ######
 
 #### File 1046: un1042 ####
-Allied 2nd
+Allied　2nd
 ###### End ######
 
 #### File 1047: un1043 ####
-Allied 3rd
+Allied　3rd
 ###### End ######
 
 #### File 1048: un1044 ####
-Allied 4th
+Allied　4th
 ###### End ######
 
 #### File 1049: un1045 ####
-Allied 5th
+Allied　5th
 ###### End ######
 
 #### File 1050: un1046 ####
-Allied 6th
+Allied　6th
 ###### End ######
 
 #### File 1051: un1047 ####
-Imperial
+Имперец
 ###### End ######
 
 #### File 1052: un1048 ####
-Anatore
+Анатор
 ###### End ######
 
 #### File 1053: un1049 ####
-Snow Bandit
+Snow　Bandit
 ###### End ######
 
 #### File 1054: un1050 ####
-Tatiana
+Татьяна
 ###### End ######
 
 #### File 1055: un1051 ####
@@ -4204,123 +4203,123 @@ Icewyrm
 ###### End ######
 
 #### File 1056: un1052 ####
-Zaiath
+Зайцев
 ###### End ######
 
 #### File 1057: un1053 ####
-Vall Pirate
+Vall　Pirate
 ###### End ######
 
 #### File 1058: un1054 ####
-Hamilton
+Гамильтон
 ###### End ######
 
 #### File 1059: un1055 ####
-Imperial Recruit
+Имперский　рекрут
 ###### End ######
 
 #### File 1060: un1056 ####
-Dark Obelisk
+Обелиск Тьмы
 ###### End ######
 
 #### File 1061: un1057 ####
-Dark Obelisk
+Обелиск Тьмы
 ###### End ######
 
 #### File 1062: un1058 ####
-Dark Obelisk
+Обелиск Тьмы
 ###### End ######
 
 #### File 1063: un1059 ####
-Dark Obelisk
+Обелиск Тьмы
 ###### End ######
 
 #### File 1064: un1060 ####
-Dark Obelisk
+Обелиск Тьмы
 ###### End ######
 
 #### File 1065: un1061 ####
-Blue Killer
+Blue　Killer
 ###### End ######
 
 #### File 1066: un1062 ####
-Red Killer
+Red　Killer
 ###### End ######
 
 #### File 1067: un1063 ####
-Zambus
+Замбус
 ###### End ######
 
 #### File 1068: un1064 ####
-Baphuzel
+Бафузель
 ###### End ######
 
 #### File 1069: un1065 ####
-Gaius
+Гай
 ###### End ######
 
 #### File 1070: un1066 ####
-Seamus
+Шеймус
 ###### End ######
 
 #### File 1071: un1067 ####
-Seamus's Goon
+Банда Шеймуса
 ###### End ######
 
 #### File 1072: un1068 ####
-Lennox
+Леннокс
 ###### End ######
 
 #### File 1073: un1069 ####
-3rd Supply Corps
+3rd　Supply　Corps
 ###### End ######
 
 #### File 1074: un1070 ####
-Rosalie
+Розали
 ###### End ######
 
 #### File 1075: un1071 ####
-Nima
+Нима
 ###### End ######
 
 #### File 1076: un1072 ####
-Guardian
+Гвардеец
 ###### End ######
 
 #### File 1077: un1073 ####
-Doria Pirate
+Doria　Pirate
 ###### End ######
 
 #### File 1078: un1074 ####
-Raquel
+Ракель
 ###### End ######
 
 #### File 1079: un1075 ####
-Narvian
+Житель Нарвии
 ###### End ######
 
 #### File 1080: un1076 ####
-Narvian
+Житель Нарвии
 ###### End ######
 
 #### File 1081: un1077 ####
-Narvian
+Житель Нарвии
 ###### End ######
 
 #### File 1082: un1078 ####
-Weiss
+Вайс
 ###### End ######
 
 #### File 1083: un1079 ####
-Sea Mouse
+Sea　Mouse
 ###### End ######
 
 #### File 1084: un1080 ####
-Desert Clan
+Desert　Clan
 ###### End ######
 
 #### File 1085: un1081 ####
-Riddle
+Риддл
 ###### End ######
 
 #### File 1086: un1082 ####
@@ -4328,27 +4327,27 @@ Flamewyrm
 ###### End ######
 
 #### File 1087: un1083 ####
-Nagra
+Награ
 ###### End ######
 
 #### File 1088: un1084 ####
-Pilgrim
+Пилигрим
 ###### End ######
 
 #### File 1089: un1085 ####
-Gorras
+Горрас
 ###### End ######
 
 #### File 1090: un1086 ####
-Imperial
+Имперец
 ###### End ######
 
 #### File 1091: un1087 ####
-Allied Ballistician
+Allied　Баллистарий
 ###### End ######
 
 #### File 1092: un1088 ####
-Allied Porter
+Allied　Porter
 ###### End ######
 
 #### File 1093: un1089 ####
@@ -4356,151 +4355,151 @@ Fugitive
 ###### End ######
 
 #### File 1094: un1090 ####
-Rescue Corps
+Rescue　Corps
 ###### End ######
 
 #### File 1095: un1091 ####
-Morque Bandit
+Morque　Bandit
 ###### End ######
 
 #### File 1096: un1092 ####
-Feruz
+Феруз
 ###### End ######
 
 #### File 1097: un1093 ####
-Rick
+Рик
 ###### End ######
 
 #### File 1098: un1094 ####
-Bosch
+Бош
 ###### End ######
 
 #### File 1099: un1095 ####
-Gassieu
+Гассье
 ###### End ######
 
 #### File 1100: un1096 ####
-Dosh
+Дош
 ###### End ######
 
 #### File 1101: un1097 ####
-Rick Bandit
+Банда Рика
 ###### End ######
 
 #### File 1102: un1098 ####
-Narcissus
+Нарцисс
 ###### End ######
 
 #### File 1103: un1099 ####
-Stefano
+Штефан
 ###### End ######
 
 #### File 1104: un1100 ####
-Lazarus
+Лазарь
 ###### End ######
 
 #### File 1105: un1101 ####
-Matthai
+Матвей
 ###### End ######
 
 #### File 1106: un1102 ####
-Balava
+Балава
 ###### End ######
 
 #### File 1107: un1103 ####
-Red Brother
+Red　Brother
 ###### End ######
 
 #### File 1108: un1104 ####
-Imperial Scout
+Имперский　разведчик
 ###### End ######
 
 #### File 1109: un1105 ####
-Dangust
+Дангаст
 ###### End ######
 
 #### File 1110: un1106 ####
-Zalem Bandit
+Zalem　Bandit
 ###### End ######
 
 #### File 1111: un1107 ####
-Imperial Porter
+Имперец　Porter
 ###### End ######
 
 #### File 1112: un1108 ####
-Imperial Seaman
+Имперец　Seaman
 ###### End ######
 
 #### File 1113: un1109 ####
-Helcut
+Хэлькат
 ###### End ######
 
 #### File 1114: un1110 ####
-Imperial Ranger
+Имперский егерь
 ###### End ######
 
 #### File 1115: un1111 ####
-Funca
+Функа
 ###### End ######
 
 #### File 1116: un1112 ####
-Dudley
+Дадли
 ###### End ######
 
 #### File 1117: un1113 ####
-Gibbs
+Гиббс
 ###### End ######
 
 #### File 1118: un1114 ####
-Chebyshev
+Чебышёв
 ###### End ######
 
 #### File 1119: un1115 ####
-Webber
+Вебер
 ###### End ######
 
 #### File 1120: un1116 ####
-Heim Villager
+Heim　Житель
 ###### End ######
 
 #### File 1121: un1117 ####
-Heim Villager
+Heim　Житель
 ###### End ######
 
 #### File 1122: un1118 ####
-Wyvern
+Виверна
 ###### End ######
 
 #### File 1123: un1119 ####
-Desert Clan
+Desert　Clan
 ###### End ######
 
 #### File 1124: un1120 ####
-Vadrius
+Вадарий
 ###### End ######
 
 #### File 1125: un1121 ####
-Jail Guard
+Jail　Стража
 ###### End ######
 
 #### File 1126: un1122 ####
-Lyle
+Лейл
 ###### End ######
 
 #### File 1127: un1123 ####
-Hessler
+Хесслер
 ###### End ######
 
 #### File 1128: un1124 ####
-Kerberos
+Кербер
 ###### End ######
 
 #### File 1129: un1125 ####
-Jail Guard
+Jail　Стража
 ###### End ######
 
 #### File 1130: un1126 ####
-7th Wyvern Knight
+7th　Виверна　Knight
 ###### End ######
 
 #### File 1131: un1127 ####
@@ -4508,27 +4507,27 @@ Prisoner
 ###### End ######
 
 #### File 1132: un1128 ####
-Razite
+Разит
 ###### End ######
 
 #### File 1133: un1129 ####
-Razite
+Разит
 ###### End ######
 
 #### File 1134: un1130 ####
-Camp Guard
+Camp　Стража
 ###### End ######
 
 #### File 1135: un1131 ####
-Soldier
+Солдат
 ###### End ######
 
 #### File 1136: un1132 ####
-Soldier
+Солдат
 ###### End ######
 
 #### File 1137: un1133 ####
-Abus
+Абус
 ###### End ######
 
 #### File 1138: un1134 ####
@@ -4536,39 +4535,39 @@ Warden
 ###### End ######
 
 #### File 1139: un1135 ####
-Gievas
+Гевас
 ###### End ######
 
 #### File 1140: un1136 ####
-Laon
+Лаон
 ###### End ######
 
 #### File 1141: un1137 ####
-Volpoz Bandit
+Volpoz　Bandit
 ###### End ######
 
 #### File 1142: un1138 ####
-Corrupt Priest
+Corrupt　Пастырь
 ###### End ######
 
 #### File 1143: un1139 ####
-Morrow
+Морроу
 ###### End ######
 
 #### File 1144: un1140 ####
-Allison
+Элисон
 ###### End ######
 
 #### File 1145: un1141 ####
-Razite
+Разит
 ###### End ######
 
 #### File 1146: un1142 ####
-Morrow Bandit
+Банда Морроу
 ###### End ######
 
 #### File 1147: un1143 ####
-Wyvern
+Виверна
 ###### End ######
 
 #### File 1148: un1144 ####
@@ -4576,23 +4575,23 @@ Flamewyrm
 ###### End ######
 
 #### File 1149: un1145 ####
-Thor
+Тор
 ###### End ######
 
 #### File 1150: un1146 ####
-Meckel
+Меккель
 ###### End ######
 
 #### File 1151: un1147 ####
-Aminov
+Аминов
 ###### End ######
 
 #### File 1152: un1148 ####
-Castren
+Кастрен
 ###### End ######
 
 #### File 1153: un1149 ####
-Dalm
+Дарм
 ###### End ######
 
 #### File 1154: un1150 ####
@@ -4600,75 +4599,75 @@ Escapee
 ###### End ######
 
 #### File 1155: un1151 ####
-Aris Villager
+Aris　Житель
 ###### End ######
 
 #### File 1156: un1152 ####
-Golua Villager
+Golua　Житель
 ###### End ######
 
 #### File 1157: un1153 ####
-Marua Villager
+Marua　Житель
 ###### End ######
 
 #### File 1158: un1154 ####
-Hert Villager
+Hert　Житель
 ###### End ######
 
 #### File 1159: un1155 ####
-Allied Soldier
+Солдат Лиги
 ###### End ######
 
 #### File 1160: un1156 ####
-Gort Bandit
+Gort　Bandit
 ###### End ######
 
 #### File 1161: un1157 ####
-Gort Bandit
+Gort　Bandit
 ###### End ######
 
 #### File 1162: un1158 ####
-Gort Bandit
+Gort　Bandit
 ###### End ######
 
 #### File 1163: un1159 ####
-Imperial 15th
+Имперец　15th
 ###### End ######
 
 #### File 1164: un1160 ####
-Imperial 16th
+Имперец　16th
 ###### End ######
 
 #### File 1165: un1161 ####
-Gort Bandit
+Gort　Bandit
 ###### End ######
 
 #### File 1166: un1162 ####
-Lodeon
+Лодеон
 ###### End ######
 
 #### File 1167: un1163 ####
-Scourge
+Скордж
 ###### End ######
 
 #### File 1168: un1164 ####
-Holun
+Оэлун
 ###### End ######
 
 #### File 1169: un1165 ####
-Logis
+Логис
 ###### End ######
 
 #### File 1170: un1166 ####
-Friz
+Фриц
 ###### End ######
 
 #### File 1171: un1167 ####
-Wyrmspeaker
+Змиеуст
 ###### End ######
 
 #### File 1172: un1168 ####
-Sandrov
+Сандров
 ###### End ######
 
 #### File 1173: un1169 ####
@@ -4680,23 +4679,23 @@ EX
 ###### End ######
 
 #### File 1175: un1171 ####
-Verda
+Верда
 ###### End ######
 
 #### File 1176: un1172 ####
-Uriad
+Уриад
 ###### End ######
 
 #### File 1177: un1173 ####
-Morax
+Моракс
 ###### End ######
 
 #### File 1178: un1174 ####
-Muerthen
+Мерсенн
 ###### End ######
 
 #### File 1179: un1175 ####
-Gorzevalus
+Горзевалус
 ###### End ######
 
 #### File 1180: un1176 ####
@@ -4704,15 +4703,15 @@ Associate
 ###### End ######
 
 #### File 1181: un1177 ####
-Guard
+Стража
 ###### End ######
 
 #### File 1182: un1178 ####
-Varosius
+Варосий
 ###### End ######
 
 #### File 1183: un1179 ####
-Belgica Bandit
+Belgica　Bandit
 ###### End ######
 
 #### File 1184: un1180 ####
@@ -4724,111 +4723,111 @@ Headquarters
 ###### End ######
 
 #### File 1186: un1182 ####
-Storehouse
+Склад
 ###### End ######
 
 #### File 1187: un1183 ####
-Barracks
+Барак
 ###### End ######
 
 #### File 1188: un1184 ####
-Barracks
+Барак
 ###### End ######
 
 #### File 1189: un1185 ####
-Barracks
+Барак
 ###### End ######
 
 #### File 1190: un1186 ####
-Barracks
+Барак
 ###### End ######
 
 #### File 1191: un1187 ####
-Barracks
+Барак
 ###### End ######
 
 #### File 1192: un1188 ####
-Reserve Officer
+Reserve　Officer
 ###### End ######
 
 #### File 1193: un1189 ####
-Guard
+Стража
 ###### End ######
 
 #### File 1194: un1190 ####
-Guard
+Стража
 ###### End ######
 
 #### File 1195: un1191 ####
-Guard
+Стража
 ###### End ######
 
 #### File 1196: un1192 ####
-Volunteer
+Доброволец
 ###### End ######
 
 #### File 1197: un1193 ####
-Volunteer
+Доброволец
 ###### End ######
 
 #### File 1198: un1194 ####
-Volunteer
+Доброволец
 ###### End ######
 
 #### File 1199: un1195 ####
-Bolt
+Болт
 ###### End ######
 
 #### File 1200: un1196 ####
-Boltz
+Больц
 ###### End ######
 
 #### File 1201: un1197 ####
-Horus
+Хорус
 ###### End ######
 
 #### File 1202: un1198 ####
-Krishna
+Кришна
 ###### End ######
 
 #### File 1203: un1199 ####
-Dallas
+Даллас
 ###### End ######
 
 #### File 1204: un1200 ####
-Overseer
+Надзиратель
 ###### End ######
 
 #### File 1205: un1201 ####
-Fyodor
+Фёдор
 ###### End ######
 
 #### File 1206: un1202 ####
-Hazrij
+Хазрий
 ###### End ######
 
 #### File 1207: un1203 ####
-Hazrij's Unit
+Отряд Хазрия
 ###### End ######
 
 #### File 1208: un1204 ####
-Razite
+Разит
 ###### End ######
 
 #### File 1209: un1205 ####
-Imperial Officer
+Имперский офицер
 ###### End ######
 
 #### File 1210: un1206 ####
-Imperial Garrison
+Имперский гарнизон
 ###### End ######
 
 #### File 1211: un1207 ####
-Klamp
+Клэмп
 ###### End ######
 
 #### File 1212: un1208 ####
-Bianca
+Бьянка
 ###### End ######
 
 #### File 1213: un1209 ####
@@ -4836,15 +4835,15 @@ Bonfire
 ###### End ######
 
 #### File 1214: un1210 ####
-Razite
+Разит
 ###### End ######
 
 #### File 1215: un1211 ####
-Razite
+Разит
 ###### End ######
 
 #### File 1216: un1212 ####
-Razite
+Разит
 ###### End ######
 
 #### File 1217: un1213 ####
@@ -4856,7 +4855,7 @@ Stormtrooper
 ###### End ######
 
 #### File 1219: un1215 ####
-Zeiz
+Цейс
 ###### End ######
 
 #### File 1220: un1216 ####
@@ -4868,15 +4867,15 @@ Bowman
 ###### End ######
 
 #### File 1222: un1218 ####
-Artia
+Артия 
 ###### End ######
 
 #### File 1223: un1219 ####
-Patrol Wyvern
+Patrol　Виверна
 ###### End ######
 
 #### File 1224: un1220 ####
-Degnar
+Дегнар
 ###### End ######
 
 #### File 1225: un1221 ####
@@ -4884,19 +4883,19 @@ Bailiff
 ###### End ######
 
 #### File 1226: un1222 ####
-Oftar
+Офтар
 ###### End ######
 
 #### File 1227: un1223 ####
-Disaad
+Дисаад
 ###### End ######
 
 #### File 1228: un1224 ####
-Razite
+Разит
 ###### End ######
 
 #### File 1229: un1225 ####
-Penelo
+Пенело
 ###### End ######
 
 #### File 1230: un1226 ####
@@ -4908,167 +4907,167 @@ Fugitive
 ###### End ######
 
 #### File 1232: un1228 ####
-Rescue Officer
+Rescue　Кабинетr
 ###### End ######
 
 #### File 1233: un1229 ####
-Rescue Corps
+Rescue　Corps
 ###### End ######
 
 #### File 1234: un1230 ####
-Soldier
+Солдат
 ###### End ######
 
 #### File 1235: un1231 ####
-Soldier
+Солдат
 ###### End ######
 
 #### File 1236: un1232 ####
-Camp Guard
+Camp　Стража
 ###### End ######
 
 #### File 1237: un1233 ####
-Camp Guard
+Camp　Стража
 ###### End ######
 
 #### File 1238: un1234 ####
-Camp Guard
+Camp　Стража
 ###### End ######
 
 #### File 1239: un1235 ####
-Camp Guard
+Camp　Стража
 ###### End ######
 
 #### File 1240: un1236 ####
-Camp Guard
+Camp　Стража
 ###### End ######
 
 #### File 1241: un1237 ####
-Camp Guard
+Camp　Стража
 ###### End ######
 
 #### File 1242: un1238 ####
-Soldier
+Солдат
 ###### End ######
 
 #### File 1243: un1239 ####
-Soldier
+Солдат
 ###### End ######
 
 #### File 1244: un1240 ####
-Soldier
+Солдат
 ###### End ######
 
 #### File 1245: un1241 ####
-Soldier
+Солдат
 ###### End ######
 
 #### File 1246: un1242 ####
-Lawson
+Лоусон
 ###### End ######
 
 #### File 1247: un1243 ####
-Nizal
+Низал
 ###### End ######
 
 #### File 1248: un1244 ####
-Razite
+Разит
 ###### End ######
 
 #### File 1249: un1245 ####
-Razite
+Разит
 ###### End ######
 
 #### File 1250: un1246 ####
-Reiss
+Рейс
 ###### End ######
 
 #### File 1251: un1247 ####
-Mauro
+Мауро
 ###### End ######
 
 #### File 1252: un1248 ####
-Cleric
+Клирик
 ###### End ######
 
 #### File 1253: un1249 ####
-Alicia
+Алисия
 ###### End ######
 
 #### File 1254: un1250 ####
-Savat
+Сават
 ###### End ######
 
 #### File 1255: un1251 ####
-Teresa
+Тереза
 ###### End ######
 
 #### File 1256: un1252 ####
-Pejj
+Педж
 ###### End ######
 
 #### File 1257: un1253 ####
-Zachs
+Зак
 ###### End ######
 
 #### File 1258: un1254 ####
-Lewis
+Льюис
 ###### End ######
 
 #### File 1259: un1255 ####
-Bluck
+Блак
 ###### End ######
 
 #### File 1260: un1256 ####
-Cecily
+Сесилия
 ###### End ######
 
 #### File 1261: un1257 ####
-Carmal
+Кармел
 ###### End ######
 
 #### File 1262: un1258 ####
-Lendel
+Лендел
 ###### End ######
 
 #### File 1263: un1259 ####
-Jonathan
+Джонатан
 ###### End ######
 
 #### File 1264: un1260 ####
-Yumil
+Юмилия
 ###### End ######
 
 #### File 1265: un1261 ####
-Blacksmith
+Кузнец
 ###### End ######
 
 #### File 1266: un1262 ####
-Set
+Сет
 ###### End ######
 
 #### File 1267: un1263 ####
-Hermott
+Хермотт
 ###### End ######
 
 #### File 1268: un1264 ####
-Weyl
+Вейль
 ###### End ######
 
 #### File 1269: un1265 ####
-Euclid
+Евклид
 ###### End ######
 
 #### File 1270: un1266 ####
-Jailor
+Тюремщик
 ###### End ######
 
 #### File 1271: un1267 ####
-Jung
+Юнг
 ###### End ######
 
 #### File 1272: un1268 ####
-Store Clerk
+Store　Clerk
 ###### End ######
 
 #### File 1273: un1269 ####
@@ -5076,7 +5075,7 @@ Mayor
 ###### End ######
 
 #### File 1274: un1270 ####
-Villager
+Житель
 ###### End ######
 
 #### File 1275: un1271 ####
@@ -5096,143 +5095,143 @@ Defender
 ###### End ######
 
 #### File 1279: un1275 ####
-Zeoselm
+Йосель
 ###### End ######
 
 #### File 1280: un1276 ####
-Zerrau
+Зеррау
 ###### End ######
 
 #### File 1281: un1277 ####
-Ferres
+Феррес
 ###### End ######
 
 #### File 1282: un1278 ####
-Leanne
+Лиана
 ###### End ######
 
 #### File 1283: un1279 ####
-Head Guard
+Head　Стража
 ###### End ######
 
 #### File 1284: un1280 ####
-Guardsman
+Стражаsman
 ###### End ######
 
 #### File 1285: un1281 ####
-Favre
+Фавр
 ###### End ######
 
 #### File 1286: un1282 ####
-Roswick
+Розвик
 ###### End ######
 
 #### File 1287: un1283 ####
-Vanmilion
+Ванмилион
 ###### End ######
 
 #### File 1288: un1284 ####
-Bharat
+Бхарат
 ###### End ######
 
 #### File 1289: un1285 ####
-Esteban
+Эстебан
 ###### End ######
 
 #### File 1290: un1286 ####
-Padolf
+Падольф
 ###### End ######
 
 #### File 1291: un1287 ####
-Borman
+Борман
 ###### End ######
 
 #### File 1292: un1288 ####
-Roswick
+Розвик
 ###### End ######
 
 #### File 1293: un1289 ####
-Volcens
+Волкенс
 ###### End ######
 
 #### File 1294: un1290 ####
-Herman
+Герман
 ###### End ######
 
 #### File 1295: un1291 ####
-Lebough
+Лебо
 ###### End ######
 
 #### File 1296: un1292 ####
-Padolf
+Падольф
 ###### End ######
 
 #### File 1297: un1293 ####
-Reed
+Рид
 ###### End ######
 
 #### File 1298: un1294 ####
-Bernard
+Бернард
 ###### End ######
 
 #### File 1299: un1295 ####
-Zephyrus
+Зефирос
 ###### End ######
 
 #### File 1300: un1296 ####
-Anatol
+Анатолий
 ###### End ######
 
 #### File 1301: un1297 ####
-Kleiman
+Клейман
 ###### End ######
 
 #### File 1302: un1298 ####
-Faisal
+Фейсал
 ###### End ######
 
 #### File 1303: un1299 ####
-Anastasia
+Анастасия
 ###### End ######
 
 #### File 1304: un1300 ####
-Cordova
+Гордова
 ###### End ######
 
 #### File 1305: un1301 ####
-Bernstol
+Бернстол
 ###### End ######
 
 #### File 1306: un1302 ####
-Ciel
+Сиэль
 ###### End ######
 
 #### File 1307: un1303 ####
-Ciel
+Сиэль
 ###### End ######
 
 #### File 1308: un1304 ####
-Eleanor
+Элеонора
 ###### End ######
 
 #### File 1309: un1305 ####
-Beck
+Бек
 ###### End ######
 
 #### File 1310: un1306 ####
-Fowlkes
+Фулькс
 ###### End ######
 
 #### File 1311: un1307 ####
-Arik
+Арик
 ###### End ######
 
 #### File 1312: un1308 ####
-Valery
+Валерий
 ###### End ######
 
 #### File 1313: un1309 ####
-Heirva
+Хаврон
 ###### End ######
 
 #### File 1314: un1310 ####
@@ -5240,55 +5239,55 @@ Heirva
 ###### End ######
 
 #### File 1315: un1311 ####
-Clerk
+Интендант
 ###### End ######
 
 #### File 1316: un1312 ####
-Clerk
+Интендант
 ###### End ######
 
 #### File 1317: un1313 ####
-Clerk
+Интендант
 ###### End ######
 
 #### File 1318: un1314 ####
-Priest
+Пастырь
 ###### End ######
 
 #### File 1319: un1315 ####
-Villager
+Житель
 ###### End ######
 
 #### File 1320: un1316 ####
-Deserter
+Дезертир
 ###### End ######
 
 #### File 1321: un1317 ####
-Deserter
+Дезертир
 ###### End ######
 
 #### File 1322: un1318 ####
-Deserter
+Дезертир
 ###### End ######
 
 #### File 1323: un1319 ####
-Laszlo
+Лазло
 ###### End ######
 
 #### File 1324: un1320 ####
-Katya
+Катя
 ###### End ######
 
 #### File 1325: un1321 ####
-Leonard
+Леонард
 ###### End ######
 
 #### File 1326: un1322 ####
-Halvan
+Халван
 ###### End ######
 
 #### File 1327: un1323 ####
-Nieves
+Ньевес
 ###### End ######
 
 #### File 1328: un1324 ####
@@ -5312,19 +5311,19 @@ Girl
 ###### End ######
 
 #### File 1333: un1329 ####
-Mercenary
+Наёмник
 ###### End ######
 
 #### File 1334: un1330 ####
-Mercenary
+Наёмник
 ###### End ######
 
 #### File 1335: un1331 ####
-Mercenary
+Наёмник
 ###### End ######
 
 #### File 1336: un1332 ####
-Adenau
+Аденау
 ###### End ######
 
 #### File 1337: un1333 ####
@@ -5332,39 +5331,39 @@ Ex-Cleim
 ###### End ######
 
 #### File 1338: un1334 ####
-Jirra
+Джирра
 ###### End ######
 
 #### File 1339: un1335 ####
-Bornian
+Борниец
 ###### End ######
 
 #### File 1340: un1336 ####
-Bowen
+Боуэн
 ###### End ######
 
 #### File 1341: un1337 ####
-Narvian Knight
+Рыцарь Нарвии
 ###### End ######
 
 #### File 1342: un1338 ####
-Markos
+Маркос
 ###### End ######
 
 #### File 1343: un1339 ####
-Eliza
+Элиза
 ###### End ######
 
 #### File 1344: un1340 ####
-Eliza
+Элиза
 ###### End ######
 
 #### File 1345: un1341 ####
-Eliza
+Элиза
 ###### End ######
 
 #### File 1346: un1342 ####
-Ellis
+Элис
 ###### End ######
 
 #### File 1347: un1343 ####
@@ -5372,51 +5371,51 @@ Trespasser
 ###### End ######
 
 #### File 1348: un1344 ####
-Columban
+Колумбан
 ###### End ######
 
 #### File 1349: un1345 ####
-Raquel
+Ракель
 ###### End ######
 
 #### File 1350: un1346 ####
-Gomorrah
+Гоморра
 ###### End ######
 
 #### File 1351: un1347 ####
-Erzheimer
+Эрцхаймер
 ###### End ######
 
 #### File 1352: un1348 ####
-Barselphon
+Балцефон
 ###### End ######
 
 #### File 1353: un1349 ####
-Moniz
+Мониз
 ###### End ######
 
 #### File 1354: un1350 ####
-Catherine
+Катрина
 ###### End ######
 
 #### File 1355: un1351 ####
-Maris
+Марис
 ###### End ######
 
 #### File 1356: un1352 ####
-Liz
+Лиз
 ###### End ######
 
 #### File 1357: un1353 ####
-City Kid
+City　Kid
 ###### End ######
 
 #### File 1358: un1354 ####
-City Kid
+City　Kid
 ###### End ######
 
 #### File 1359: un1355 ####
-Karmell
+Кармелль
 ###### End ######
 
 #### File 1360: un1356 ####
@@ -5444,147 +5443,147 @@ Townsperson
 ###### End ######
 
 #### File 1366: un1362 ####
-Morrison
+Моррисон
 ###### End ######
 
 #### File 1367: un1363 ####
-Marshe
+Марше
 ###### End ######
 
 #### File 1368: un1364 ####
-Russel
+Рассел
 ###### End ######
 
 #### File 1369: un1365 ####
-Martha
+Марфа
 ###### End ######
 
 #### File 1370: un1366 ####
-Western Army
+Western　Army
 ###### End ######
 
 #### File 1371: un1367 ####
-Vatolla
+Ватолла
 ###### End ######
 
 #### File 1372: un1368 ####
-Arcturus
+Арктур
 ###### End ######
 
 #### File 1373: un1369 ####
-Soldier
+Солдат
 ###### End ######
 
 #### File 1374: un1370 ####
-Rosecchar
+Розехар
 ###### End ######
 
 #### File 1375: un1371 ####
-Virgil
+Вергилий
 ###### End ######
 
 #### File 1376: un1372 ####
-Decker
+Деккер
 ###### End ######
 
 #### File 1377: un1373 ####
-Matthew
+Мэтью
 ###### End ######
 
 #### File 1378: un1374 ####
-Rippula
+Рипула
 ###### End ######
 
 #### File 1379: un1375 ####
-Gibry
+Джибри
 ###### End ######
 
 #### File 1380: un1376 ####
-Lazlow
+Лазло
 ###### End ######
 
 #### File 1381: un1377 ####
-Phyllis
+Филлис
 ###### End ######
 
 #### File 1382: un1378 ####
-Lark
+Ларк
 ###### End ######
 
 #### File 1383: un1379 ####
-Siglis
+Сиглис
 ###### End ######
 
 #### File 1384: un1380 ####
-Gina
+Джина
 ###### End ######
 
 #### File 1385: un1381 ####
-Ophelia
+Офелия
 ###### End ######
 
 #### File 1386: un1382 ####
-Narvian Knight
+Рыцарь Нарвии
 ###### End ######
 
 #### File 1387: un1383 ####
-Corona
+Крон
 ###### End ######
 
 #### File 1388: un1384 ####
-Thompson
+Томпсон
 ###### End ######
 
 #### File 1389: un1385 ####
-Genos
+Генос
 ###### End ######
 
 #### File 1390: un1386 ####
-Pierre
+Пьер
 ###### End ######
 
 #### File 1391: un1387 ####
-Lydia
+Лидия
 ###### End ######
 
 #### File 1392: un1388 ####
-Quescria
+Квескрия
 ###### End ######
 
 #### File 1393: un1389 ####
-Bharat
+Бхарат
 ###### End ######
 
 #### File 1394: un1390 ####
-Tavan
+Таван
 ###### End ######
 
 #### File 1395: un1391 ####
-Larsil
+Ларсил
 ###### End ######
 
 #### File 1396: un1392 ####
-Manaclir
+Манаклир
 ###### End ######
 
 #### File 1397: un1393 ####
-Raisel
+Райсель
 ###### End ######
 
 #### File 1398: un1394 ####
-Pamela
+Памела
 ###### End ######
 
 #### File 1399: un1395 ####
-Lecter
+Лехтер
 ###### End ######
 
 #### File 1400: un1396 ####
-Marx
+Маркс
 ###### End ######
 
 #### File 1401: un1397 ####
-Lena
+Лена
 ###### End ######
 
 #### File 1402: un1398 ####
@@ -5592,99 +5591,99 @@ Ex-Bianca
 ###### End ######
 
 #### File 1403: un1399 ####
-Remy
+Реми
 ###### End ######
 
 #### File 1404: un1400 ####
-Coney
+Кони
 ###### End ######
 
 #### File 1405: un1401 ####
-Marl
+Марл
 ###### End ######
 
 #### File 1406: un1402 ####
-Marinia
+Марина
 ###### End ######
 
 #### File 1407: un1403 ####
-Marolles
+Мароль
 ###### End ######
 
 #### File 1408: un1404 ####
-Leno
+Лено
 ###### End ######
 
 #### File 1409: un1405 ####
-Dwight
+Дуайт
 ###### End ######
 
 #### File 1410: un1406 ####
-Vectar
+Виктор
 ###### End ######
 
 #### File 1411: un1407 ####
-Graham
+Грэхем
 ###### End ######
 
 #### File 1412: un1408 ####
-Maia
+Мая
 ###### End ######
 
 #### File 1413: un1409 ####
-Marrow
+Мэрроу
 ###### End ######
 
 #### File 1414: un1410 ####
-Elmund
+Эльмунд
 ###### End ######
 
 #### File 1415: un1411 ####
-Shamrock
+Шемрок
 ###### End ######
 
 #### File 1416: un1412 ####
-Cleo
+Клео
 ###### End ######
 
 #### File 1417: un1413 ####
-Milia
+Милия
 ###### End ######
 
 #### File 1418: un1414 ####
-Tina
+Тина
 ###### End ######
 
 #### File 1419: un1415 ####
-Tina
+Тина
 ###### End ######
 
 #### File 1420: un1416 ####
-Razenclaw
+Длань Раза
 ###### End ######
 
 #### File 1421: un1417 ####
-Razenclaw
+Длань Раза
 ###### End ######
 
 #### File 1422: un1418 ####
-Snow Bandit
+Snow　Bandit
 ###### End ######
 
 #### File 1423: un1419 ####
-Snow Bandit
+Snow　Bandit
 ###### End ######
 
 #### File 1424: un1420 ####
-Snow Bandit
+Snow　Bandit
 ###### End ######
 
 #### File 1425: un1421 ####
-Snow Bandit
+Snow　Bandit
 ###### End ######
 
 #### File 1426: un1422 ####
-Sinon Knight
+Sinon　Knight
 ###### End ######
 
 #### File 1427: un1423 ####
@@ -5692,155 +5691,155 @@ Peddler
 ###### End ######
 
 #### File 1428: un1424 ####
-Serkis
+Сёркис
 ###### End ######
 
 #### File 1429: un1425 ####
-Mazela
+Мазела
 ###### End ######
 
 #### File 1430: un1426 ####
-Lane
+Лейн
 ###### End ######
 
 #### File 1431: un1427 ####
-Moria
+Мория
 ###### End ######
 
 #### File 1432: un1428 ####
-Citizen
+Житель
 ###### End ######
 
 #### File 1433: un1429 ####
-Citizen
+Житель
 ###### End ######
 
 #### File 1434: un1430 ####
-Citizen
+Житель
 ###### End ######
 
 #### File 1435: un1431 ####
-Vall Pirate
+Vall　Pirate
 ###### End ######
 
 #### File 1436: un1432 ####
-Vall Pirate
+Vall　Pirate
 ###### End ######
 
 #### File 1437: un1433 ####
-Vall Pirate
+Vall　Pirate
 ###### End ######
 
 #### File 1438: un1434 ####
-Vall Pirate
+Vall　Pirate
 ###### End ######
 
 #### File 1439: un1435 ####
-Vall Pirate
+Vall　Pirate
 ###### End ######
 
 #### File 1440: un1436 ####
-Vall Pirate
+Vall　Pirate
 ###### End ######
 
 #### File 1441: un1437 ####
-Norman
+Норман
 ###### End ######
 
 #### File 1442: un1438 ####
-Colette's Mom
+Мать Колетт
 ###### End ######
 
 #### File 1443: un1439 ####
-Colette
+Колетт
 ###### End ######
 
 #### File 1444: un1440 ####
-Allied Soldier
+Солдат Лиги
 ###### End ######
 
 #### File 1445: un1441 ####
-Marx
+Маркс
 ###### End ######
 
 #### File 1446: un1442 ####
-Folmer
+Фольмер
 ###### End ######
 
 #### File 1447: un1443 ####
-Bas
+Себастьян
 ###### End ######
 
 #### File 1448: un1444 ####
-Celina
+Селина
 ###### End ######
 
 #### File 1449: un1445 ####
-Seamus's Goon
+Банда Шеймуса
 ###### End ######
 
 #### File 1450: un1446 ####
-Seamus's Goon
+Банда Шеймуса
 ###### End ######
 
 #### File 1451: un1447 ####
-Seamus's Goon
+Банда Шеймуса
 ###### End ######
 
 #### File 1452: un1448 ####
-Seamus's Goon
+Банда Шеймуса
 ###### End ######
 
 #### File 1453: un1449 ####
-Ellis
+Элис
 ###### End ######
 
 #### File 1454: un1450 ####
-Freyr
+Фрейр
 ###### End ######
 
 #### File 1455: un1451 ####
-Rockefeller
+Рокфеллер
 ###### End ######
 
 #### File 1456: un1452 ####
-Marua Villager
+Marua　Житель
 ###### End ######
 
 #### File 1457: un1453 ####
-Marua Villager
+Marua　Житель
 ###### End ######
 
 #### File 1458: un1454 ####
-Marua Villager
+Marua　Житель
 ###### End ######
 
 #### File 1459: un1455 ####
-Golua Villager
+Golua　Житель
 ###### End ######
 
 #### File 1460: un1456 ####
-Golua Villager
+Golua　Житель
 ###### End ######
 
 #### File 1461: un1457 ####
-Aris Villager
+Aris　Житель
 ###### End ######
 
 #### File 1462: un1458 ####
-Hert Villager
+Hert　Житель
 ###### End ######
 
 #### File 1463: un1459 ####
-Palace Knight
+Palace　Knight
 ###### End ######
 
 #### File 1464: un1460 ####
-Royal Knight
+Королевский рыцарь
 ###### End ######
 
 #### File 1465: un1461 ####
-Grinid
+Гринид
 ###### End ######
 
 #### File 1466: un1462 ####
@@ -5852,75 +5851,75 @@ Elder
 ###### End ######
 
 #### File 1468: un1464 ####
-Lumberjack
+Лесоруб
 ###### End ######
 
 #### File 1469: un1465 ####
-Chaos
+Хаос
 ###### End ######
 
 #### File 1470: un1466 ####
-May
+Мэй
 ###### End ######
 
 #### File 1471: un1467 ####
-Lardil
+Лардил
 ###### End ######
 
 #### File 1472: un1468 ####
-Kappha
+Каппа
 ###### End ######
 
 #### File 1473: un1469 ####
-Marine
+Марина
 ###### End ######
 
 #### File 1474: un1470 ####
-Phelps
+Фелпс
 ###### End ######
 
 #### File 1475: un1471 ####
-Lilim
+Лилим
 ###### End ######
 
 #### File 1476: un1472 ####
-Blest
+Блез
 ###### End ######
 
 #### File 1477: un1473 ####
-Anita
+Анита
 ###### End ######
 
 #### File 1478: un1474 ####
-Velzen
+Велзен
 ###### End ######
 
 #### File 1479: un1475 ####
-Tinna
+Тинна
 ###### End ######
 
 #### File 1480: un1476 ####
-Foal
+Жеребёнок
 ###### End ######
 
 #### File 1481: un1477 ####
-Citizen
+Житель
 ###### End ######
 
 #### File 1482: un1478 ####
-Citizen
+Житель
 ###### End ######
 
 #### File 1483: un1479 ####
-Citizen
+Житель
 ###### End ######
 
 #### File 1484: un1480 ####
-Citizen
+Житель
 ###### End ######
 
 #### File 1485: un1481 ####
-Citizen
+Житель
 ###### End ######
 
 #### File 1486: un1482 ####
@@ -5940,7 +5939,7 @@ Guide
 ###### End ######
 
 #### File 1490: un1486 ####
-Fina
+Фина
 ###### End ######
 
 #### File 1491: un1487 ####
@@ -5948,31 +5947,31 @@ Gravekeeper
 ###### End ######
 
 #### File 1492: un1488 ####
-Soldier
+Солдат
 ###### End ######
 
 #### File 1493: un1489 ####
-Lidran
+Лидран
 ###### End ######
 
 #### File 1494: un1490 ####
-Lara
+Лара
 ###### End ######
 
 #### File 1495: un1491 ####
-Hassan
+Хасан
 ###### End ######
 
 #### File 1496: un1492 ####
-Imperial
+Имперец
 ###### End ######
 
 #### File 1497: un1493 ####
-Imperial
+Имперец
 ###### End ######
 
 #### File 1498: un1494 ####
-Imperial Knight
+Рыцарь империи
 ###### End ######
 
 #### File 1499: un1495 ####
@@ -5992,115 +5991,115 @@ Customer
 ###### End ######
 
 #### File 1503: un1499 ####
-Squad Leader
+Squad　Leader
 ###### End ######
 
 #### File 1504: un1500 ####
-Priest
+Пастырь
 ###### End ######
 
 #### File 1505: un1501 ####
-Cassandra
+Кассандра
 ###### End ######
 
 #### File 1506: un1502 ####
-Chosen One
+Chosen　One
 ###### End ######
 
 #### File 1507: un1503 ####
-Military Police
+Military　Police
 ###### End ######
 
 #### File 1508: un1504 ####
-Military Police
+Military　Police
 ###### End ######
 
 #### File 1509: un1505 ####
-Police Chief
+Police　Chief
 ###### End ######
 
 #### File 1510: un1506 ####
-Priest
+Пастырь
 ###### End ######
 
 #### File 1511: un1507 ####
-Sienna
+Сиенна
 ###### End ######
 
 #### File 1512: un1508 ####
-Sienna
+Сиенна
 ###### End ######
 
 #### File 1513: un1509 ####
-Sienna
+Сиенна
 ###### End ######
 
 #### File 1514: un1510 ####
-Bernard
+Бернард
 ###### End ######
 
 #### File 1515: un1511 ####
-Captain
+Капитан
 ###### End ######
 
 #### File 1516: un1512 ####
-Palitzsch
+Палич
 ###### End ######
 
 #### File 1517: un1513 ####
-Mark
+Марк
 ###### End ######
 
 #### File 1518: un1514 ####
-Harold
+Гарольд
 ###### End ######
 
 #### File 1519: un1515 ####
-Sabrina
+Сабрина
 ###### End ######
 
 #### File 1520: un1516 ####
-Claudia
+Клавдия
 ###### End ######
 
 #### File 1521: un1517 ####
-Chief Guardsman
+Chief　Стражаsman
 ###### End ######
 
 #### File 1522: un1518 ####
-Tensberger
+Тенсбергер
 ###### End ######
 
 #### File 1523: un1519 ####
-Dolce
+Дольче
 ###### End ######
 
 #### File 1524: un1520 ####
-Vergil
+Вергилий
 ###### End ######
 
 #### File 1525: un1521 ####
-Narvian Knight
+Рыцарь Нарвии
 ###### End ######
 
 #### File 1526: un1522 ####
-Masked Man
+Masked　Man
 ###### End ######
 
 #### File 1527: un1523 ####
-Leticia
+Летисия
 ###### End ######
 
 #### File 1528: un1524 ####
-Manaris
+Манарис
 ###### End ######
 
 #### File 1529: un1525 ####
-Fraus
+Фраус
 ###### End ######
 
 #### File 1530: un1526 ####
-Agnes
+Агнес
 ###### End ######
 
 #### File 1531: un1527 ####
@@ -6108,19 +6107,19 @@ Customer
 ###### End ######
 
 #### File 1532: un1528 ####
-Bornian
+Борниец
 ###### End ######
 
 #### File 1533: un1529 ####
-Anna
+Анна
 ###### End ######
 
 #### File 1534: un1530 ####
-Lynette
+Линетт
 ###### End ######
 
 #### File 1535: un1531 ####
-Priest
+Пастырь
 ###### End ######
 
 #### File 1536: un1532 ####
@@ -6132,35 +6131,35 @@ Customer
 ###### End ######
 
 #### File 1538: un1534 ####
-Jean
+Жан
 ###### End ######
 
 #### File 1539: un1535 ####
-Drunkard
+Пьяница
 ###### End ######
 
 #### File 1540: un1536 ####
-Drunkard
+Пьяница
 ###### End ######
 
 #### File 1541: un1537 ####
-Lynette
+Линетт
 ###### End ######
 
 #### File 1542: un1538 ####
-Almuth
+Альмут
 ###### End ######
 
 #### File 1543: un1539 ####
-Enoch
+Енох
 ###### End ######
 
 #### File 1544: un1540 ####
-Spy
+Лазутчик
 ###### End ######
 
 #### File 1545: un1541 ####
-Woman
+Женщина
 ###### End ######
 
 #### File 1546: un1542 ####
@@ -6168,39 +6167,39 @@ Messenger
 ###### End ######
 
 #### File 1547: un1543 ####
-Azrael
+Азраил
 ###### End ######
 
 #### File 1548: un1544 ####
-Pope Urbanus
+Урбан
 ###### End ######
 
 #### File 1549: un1545 ####
-Sarah
+Сара
 ###### End ######
 
 #### File 1550: un1546 ####
-Rumi
+Руми
 ###### End ######
 
 #### File 1551: un1547 ####
-Rumi's Mom
+Мать Руми
 ###### End ######
 
 #### File 1552: un1548 ####
-Shaiah
+Шайя
 ###### End ######
 
 #### File 1553: un1549 ####
-Magnard
+Магнард
 ###### End ######
 
 #### File 1554: un1550 ####
-Morai
+Морай
 ###### End ######
 
 #### File 1555: un1551 ####
-Marius
+Мариус
 ###### End ######
 
 #### File 1556: un1552 ####
@@ -6212,23 +6211,23 @@ Sentry
 ###### End ######
 
 #### File 1558: un1554 ####
-Witte
+Витте
 ###### End ######
 
 #### File 1559: un1555 ####
-Sherpa
+Шерпа
 ###### End ######
 
 #### File 1560: un1556 ####
-Sherpa
+Шерпа
 ###### End ######
 
 #### File 1561: un1557 ####
-Owen
+Оуэн
 ###### End ######
 
 #### File 1562: un1558 ####
-Reese
+Риз
 ###### End ######
 
 #### File 1563: un1559 ####
@@ -6240,19 +6239,19 @@ Dummy2
 ###### End ######
 
 #### File 1565: un1561 ####
-Cowen
+Коуэн
 ###### End ######
 
 #### File 1566: un1562 ####
-Allied Scientist
+Allied　Scientist
 ###### End ######
 
 #### File 1567: un1563 ####
-Ferianne
+Ферианна
 ###### End ######
 
 #### File 1568: un1564 ####
-Mordred
+Мордред
 ###### End ######
 
 #### File 1569: un1565 ####
@@ -6260,95 +6259,95 @@ Clerk
 ###### End ######
 
 #### File 1570: un1566 ####
-Brighton
+Брайтон
 ###### End ######
 
 #### File 1571: it001 ####
-Dagger
+Кинжал
 ###### End ######
 
 #### File 1572: it002 ####
-Poison Knife
+Отравленный нож
 ###### End ######
 
 #### File 1573: it003 ####
-Kris
+Крис
 ###### End ######
 
 #### File 1574: it004 ####
-Vespa
+Веспа
 ###### End ######
 
 #### File 1575: it005 ####
-Crotalus
+Кроталус
 ###### End ######
 
 #### File 1576: it006 ####
-Tempest Knife
+Кинжал бури
 ###### End ######
 
 #### File 1577: it007 ####
-Dart
+Дротик
 ###### End ######
 
 #### File 1578: it008 ####
-Seax
+Сакс
 ###### End ######
 
 #### File 1579: it009 ####
-Killer Knife
+Кинжал убийцы
 ###### End ######
 
 #### File 1580: it010 ####
-Shieldknife
+Рунический кинжал
 ###### End ######
 
 #### File 1581: it011 ####
-Thief's Knife
+Нож вора
 ###### End ######
 
 #### File 1582: it012 ####
-Main Gauche
+Мен-гош
 ###### End ######
 
 #### File 1583: it013 ####
-Swordbreaker
+Мечелом
 ###### End ######
 
 #### File 1584: it014 ####
-Stun Knife
+Зазубренный нож
 ###### End ######
 
 #### File 1585: it015 ####
-Throwing Knife
+Метательный нож
 ###### End ######
 
 #### File 1586: it016 ####
-Letter Opener
+Перочинный нож
 ###### End ######
 
 #### File 1587: it017 ####
-Air Knife
+Нож ветра
 ###### End ######
 
 #### File 1588: it018 ####
-Sleep Knife
+Нож сна
 ###### End ######
 
 #### File 1589: it019 ####
-Blood Knife
+Кровавый клинок
 ###### End ######
 
 #### File 1590: it020 ####
-Carnwenhau
+Карнвеннан
 ###### End ######
 
 #### File 1591: it021 ####
-Bolt Knife
+Нож молний
 ###### End ######
 
 #### File 1592: it022 ####
-Assassin's Knife
+Мизеркордия
 ###### End ######
 
 #### File 1593: it023 ####
@@ -6388,87 +6387,87 @@ KnfEX
 ###### End ######
 
 #### File 1602: it032 ####
-Broken Knife
+Сломанный нож
 ###### End ######
 
 #### File 1603: it033 ####
-Shortsword
+Короткий меч
 ###### End ######
 
 #### File 1604: it034 ####
-Bronze Sword
+Бронзовый меч
 ###### End ######
 
 #### File 1605: it035 ####
-Longsword
+Длинный меч
 ###### End ######
 
 #### File 1606: it036 ####
-Knight Sword
+Рыцарский меч
 ###### End ######
 
 #### File 1607: it037 ####
-Broadsword
+Палаш
 ###### End ######
 
 #### File 1608: it038 ####
-Holy Mace
+Святая булава
 ###### End ######
 
 #### File 1609: it039 ####
-Lady Sword
+Клинок девы
 ###### End ######
 
 #### File 1610: it040 ####
-Altium Sword
+Алтиевый меч
 ###### End ######
 
 #### File 1611: it041 ####
-Mithril Sword
+Мифриловый меч
 ###### End ######
 
 #### File 1612: it042 ####
-Rapier
+Эсток
 ###### End ######
 
 #### File 1613: it043 ####
-Estoc
+Рапира
 ###### End ######
 
 #### File 1614: it044 ####
-Flame Sword
+Клинок пламени
 ###### End ######
 
 #### File 1615: it045 ####
-Levin Sword
+Клинок молний
 ###### End ######
 
 #### File 1616: it046 ####
-Cutlass
+Ятаган
 ###### End ######
 
 #### File 1617: it047 ####
-Scimitar
+Скимитар
 ###### End ######
 
 #### File 1618: it048 ####
-Shamshir
+Шамшир
 ###### End ######
 
 #### File 1619: it049 ####
-Holy Sword
+Святой меч
 ###### End ######
 
 #### File 1620: it050 ####
-Bastard Sword
+Полуторный меч
 ###### End ######
 
 #### File 1621: it051 ####
-Zweihander
+Цвайхендер
 ###### End ######
 
 #### File 1622: it052 ####
-Greatsword
+Двуручный меч
 ###### End ######
 
 #### File 1623: it053 ####
@@ -6476,27 +6475,27 @@ Greatsword
 ###### End ######
 
 #### File 1624: it054 ####
-Killing Edge
+Клинок убийцы
 ###### End ######
 
 #### File 1625: it055 ####
-Brymranger
+Бримрангер
 ###### End ######
 
 #### File 1626: it056 ####
-Vajra
+Ваджра
 ###### End ######
 
 #### File 1627: it057 ####
-Gram
+Грам
 ###### End ######
 
 #### File 1628: it058 ####
-Vritra
+Вритра
 ###### End ######
 
 #### File 1629: it059 ####
-Balmung
+Бальмунг
 ###### End ######
 
 #### File 1630: it060 ####
@@ -6504,820 +6503,819 @@ Balmung
 ###### End ######
 
 #### File 1631: it061 ####
-Raze Etoile
+Звезда Раза
 ###### End ######
 
 #### File 1632: it062 ####
-Nothung
+Нотунг
 ###### End ######
 
 #### File 1633: it063 ####
-Verian Sword
+Верийский меч
 ###### End ######
 
 #### File 1634: it064 ####
-Imperial Sword
+Имперский меч
 ###### End ######
 
 #### File 1635: it065 ####
-Poison Mace
+Аспидова палица
 ###### End ######
 
 #### File 1636: it066 ####
-Cutlass+
+Тальвар
 ###### End ######
 
 #### File 1637: it067 ####
-Iron Club
+Палица
 ###### End ######
 
 #### File 1638: it068 ####
-Ancient Sword
+Древний меч
 ###### End ######
 
 #### File 1639: it069 ####
-Albatross
+Альбатрос
 ###### End ######
 
 #### File 1640: it070 ####
-Zanbato
+Занбато
 ###### End ######
 
 #### File 1641: it071 ####
-Scimitar+
+Скимитар+
 ###### End ######
 
 #### File 1642: it072 ####
-Saber
+Сабля
 ###### End ######
 
 #### File 1643: it073 ####
-Wind Edge
+Клинок ветра
 ###### End ######
 
 #### File 1644: it074 ####
-Dark Mace
+Тёмная булава
 ###### End ######
 
 #### File 1645: it075 ####
-Balmung
+Бальмунг
 ###### End ######
 
 #### File 1646: it076 ####
-Balmung
+Бальмунг
 ###### End ######
 
 #### File 1647: it077 ####
-(DUMMY Sword)
+(DUMMY　Sword)
 ###### End ######
 
 #### File 1648: it078 ####
-(DUMMY Sword)
+(DUMMY　Sword)
 ###### End ######
 
 #### File 1649: it079 ####
-(DUMMY Sword)
+(DUMMY　Sword)
 ###### End ######
 
 #### File 1650: it080 ####
-(DUMMY Sword)
+(DUMMY　Sword)
 ###### End ######
 
 #### File 1651: it081 ####
-(DUMMY Sword)
+(DUMMY　Sword)
 ###### End ######
 
 #### File 1652: it082 ####
-(DUMMY Sword)
+(DUMMY　Sword)
 ###### End ######
 
 #### File 1653: it083 ####
-(DUMMY Sword)
+(DUMMY　Sword)
 ###### End ######
 
 #### File 1654: it084 ####
-(DUMMY Sword)
+(DUMMY　Sword)
 ###### End ######
 
 #### File 1655: it085 ####
-(DUMMY Sword)
+(DUMMY　Sword)
 ###### End ######
 
 #### File 1656: it086 ####
-(DUMMY Sword)
+(DUMMY　Sword)
 ###### End ######
 
 #### File 1657: it087 ####
-(DUMMY Sword)
+(DUMMY　Sword)
 ###### End ######
 
 #### File 1658: it088 ####
-(DUMMY Sword)
+(DUMMY　Sword)
 ###### End ######
 
 #### File 1659: it089 ####
-Infernal Edge
+Леватейн
 ###### End ######
 
 #### File 1660: it090 ####
-Colichemarde
+Колишемард
 ###### End ######
 
 #### File 1661: it091 ####
-Grimhild
+Кримхильда
 ###### End ######
 
 #### File 1662: it092 ####
-Harperia
+Гарперия
 ###### End ######
 
 #### File 1663: it093 ####
-Adrasteia
+Адрастея
 ###### End ######
 
 #### File 1664: it094 ####
-Broken Mace
+Сломанная булава
 ###### End ######
 
 #### File 1665: it095 ####
-Broken Blade
+Сломанный клинок
 ###### End ######
 
 #### File 1666: it096 ####
-Broken Sword
+Сломанный меч
 ###### End ######
 
 #### File 1667: it097 ####
-Pilum
+Пилум
 ###### End ######
 
 #### File 1668: it098 ####
-Verutum
+Верутум
 ###### End ######
 
 #### File 1669: it099 ####
-Javelin
+Сулица
 ###### End ######
 
 #### File 1670: it100 ####
-Iron Spear
+Железное копьё
 ###### End ######
 
 #### File 1671: it101 ####
-Steel Spear
+Стальное копьё
 ###### End ######
 
 #### File 1672: it102 ####
-Longspear
+Длинное копьё
 ###### End ######
 
 #### File 1673: it103 ####
-Mithril Spear
+Мифриловое копьё
 ###### End ######
 
 #### File 1674: it104 ####
-Doru
+Дори
 ###### End ######
 
 #### File 1675: it105 ####
-Glaive
+Глефа
 ###### End ######
 
 #### File 1676: it106 ####
-Iron Lance
+Рыцарская пика
 ###### End ######
 
 #### File 1677: it107 ####
-Oxtongue
+Воловий язык
 ###### End ######
 
 #### File 1678: it108 ####
-Xyston
+Ксистон
 ###### End ######
 
 #### File 1679: it109 ####
-Fauchard
+Фошар
 ###### End ######
 
 #### File 1680: it110 ####
-Killer Spear
+Копьё убийцы
 ###### End ######
 
 #### File 1681: it111 ####
-Drakelance
+Драконья пика
 ###### End ######
 
 #### File 1682: it112 ####
-(Glass Spear)
+(Glass　Spear)
 ###### End ######
 
 #### File 1683: it113 ####
-Wind Spear
+Копьё ветра
 ###### End ######
 
 #### File 1684: it114 ####
-Swift Spear
+Целус
 ###### End ######
 
 #### File 1685: it115 ####
-Pike
+Сарисса
 ###### End ######
 
 #### File 1686: it116 ####
-Euthyphro
+Евтифрон
 ###### End ######
 
 #### File 1687: it117 ####
-Verian Spear
+Верийское копьё
 ###### End ######
 
 #### File 1688: it118 ####
-Imperial Spear
+Имперское копьё
 ###### End ######
 
 #### File 1689: it119 ####
-Partisan
+Протазан
 ###### End ######
 
 #### File 1690: it120 ####
-Pitchfork
+Вилы
 ###### End ######
 
 #### File 1691: it121 ####
-Military Fork
+Боевые вилы
 ###### End ######
 
 #### File 1692: it122 ####
-Firebrand
+Калёные вилы
 ###### End ######
 
 #### File 1693: it123 ####
-Harpoon
+Гарпун
 ###### End ######
 
 #### File 1694: it124 ####
-Ancient Spear
+Древнее копьё
 ###### End ######
 
 #### File 1695: it125 ####
-Gore Fork
+Рогатина
 ###### End ######
 
 #### File 1696: it126 ####
-Slim Spear
+Лёгкое копьё
 ###### End ######
 
 #### File 1697: it127 ####
-Prototype Spear
+Опытное копьё
 ###### End ######
 
 #### File 1698: it128 ####
-(DUMMY Spear)
+(DUMMY　Spear)
 ###### End ######
 
 #### File 1699: it129 ####
-(DUMMY Spear)
+(DUMMY　Spear)
 ###### End ######
 
 #### File 1700: it130 ####
-(DUMMY Spear)
+(DUMMY　Spear)
 ###### End ######
 
 #### File 1701: it131 ####
-(DUMMY Spear)
+(DUMMY　Spear)
 ###### End ######
 
 #### File 1702: it132 ####
-(DUMMY Spear)
+(DUMMY　Spear)
 ###### End ######
 
 #### File 1703: it133 ####
-(DUMMY Spear)
+(DUMMY　Spear)
 ###### End ######
 
 #### File 1704: it134 ####
-(DUMMY Spear)
+(DUMMY　Spear)
 ###### End ######
 
 #### File 1705: it135 ####
-(DUMMY Spear)
+(DUMMY　Spear)
 ###### End ######
 
 #### File 1706: it136 ####
-(DUMMY Fork)
+(DUMMY　Fork)
 ###### End ######
 
 #### File 1707: it137 ####
-(DUMMY Lance)
+(DUMMY　Lance)
 ###### End ######
 
 #### File 1708: it138 ####
-Broken Fork
+Сломанные вилы
 ###### End ######
 
 #### File 1709: it139 ####
-Greatlance
+Контос
 ###### End ######
 
 #### File 1710: it140 ####
-(Altium Lance)
+(Altium　Lance)
 ###### End ######
 
 #### File 1711: it141 ####
-Angon
+Ангон
 ###### End ######
 
 #### File 1712: it142 ####
-Brionac
+Брионак
 ###### End ######
 
 #### File 1713: it143 ####
-Broken Lance
+Сломанная пика
 ###### End ######
 
 #### File 1714: it144 ####
-Broken Spear
+Сломанное копьё
 ###### End ######
 
 #### File 1715: it145 ####
-Hand Axe
+Метательный топор
 ###### End ######
 
 #### File 1716: it146 ####
-Francisca
+Франциска
 ###### End ######
 
 #### File 1717: it147 ####
-Hatchet
+Топорик
 ###### End ######
 
 #### File 1718: it148 ####
-Tomahawk
+Томагавк
 ###### End ######
 
 #### File 1719: it149 ####
-Bolt Axe
+Топор молний
 ###### End ######
 
 #### File 1720: it150 ####
-Iron Axe
+Железный топор
 ###### End ######
 
 #### File 1721: it151 ####
-Log Splitter
+Колун
 ###### End ######
 
 #### File 1722: it152 ####
-Bandit Axe
+Бандитский топор
 ###### End ######
 
 #### File 1723: it153 ####
-Broadaxe
+Секира
 ###### End ######
 
 #### File 1724: it154 ####
-Battleaxe
+Боевой топор
 ###### End ######
 
 #### File 1725: it155 ####
-Killer Axe
+Топор убийцы
 ###### End ######
 
 #### File 1726: it156 ####
-War Pick
+Клевец
 ###### End ######
 
 #### File 1727: it157 ####
-Mithril Axe
+Мифриловый топор
 ###### End ######
 
 #### File 1728: it158 ####
-Poleax
+Алебарда
 ###### End ######
 
 #### File 1729: it159 ####
-Hammer
+Боевой молот
 ###### End ######
 
 #### File 1730: it160 ####
-Breaker Axe
+Щитолом
 ###### End ######
 
 #### File 1731: it161 ####
-Greataxe
+Двуручный топор
 ###### End ######
 
 #### File 1732: it162 ####
-Koenigswolf
+Маут Дуг
 ###### End ######
 
 #### File 1733: it163 ####
-Shieldaxe
+Топор стража
 ###### End ######
 
 #### File 1734: it164 ####
-Gigas Axe
+Топор гиганта
 ###### End ######
 
 #### File 1735: it165 ####
-Verian Axe
+Верийский топор
 ###### End ######
 
 #### File 1736: it166 ####
-Imperial Axe
+Имперский топор
 ###### End ######
 
 #### File 1737: it167 ####
-Barbaric Axe
+Варварский топор
 ###### End ######
 
 #### File 1738: it168 ####
-Crooked Axe
+Проклятый топор
 ###### End ######
 
 #### File 1739: it169 ####
-Bhuj
+Вульж
 ###### End ######
 
 #### File 1740: it170 ####
-Battle Saw
+Зубчатый топор
 ###### End ######
 
 #### File 1741: it171 ####
-Ancient Axe
+Древняя секира
 ###### End ######
 
 #### File 1742: it172 ####
-Dark Axe
+Топор тьмы
 ###### End ######
 
 #### File 1743: it173 ####
-Volcano Axe
+Вулкан
 ###### End ######
 
 #### File 1744: it174 ####
-Glacier Axe
+Иберна
 ###### End ######
 
 #### File 1745: it175 ####
-Nimbus Axe
+Нимбус
 ###### End ######
 
 #### File 1746: it176 ####
-Pickaxe
+Кирка
 ###### End ######
 
 #### File 1747: it177 ####
-(DUMMY Axe)
+(DUMMY　Axe)
 ###### End ######
 
 #### File 1748: it178 ####
-(DUMMY Axe)
+(DUMMY　Axe)
 ###### End ######
 
 #### File 1749: it179 ####
-(DUMMY Axe)
+(DUMMY　Axe)
 ###### End ######
 
 #### File 1750: it180 ####
-(DUMMY Axe)
+(DUMMY　Axe)
 ###### End ######
 
 #### File 1751: it181 ####
-(DUMMY Axe)
+(DUMMY　Axe)
 ###### End ######
 
 #### File 1752: it182 ####
-(DUMMY Axe)
+(DUMMY　Axe)
 ###### End ######
 
 #### File 1753: it183 ####
-(DUMMY Axe)
+(DUMMY　Axe)
 ###### End ######
 
 #### File 1754: it184 ####
-(DUMMY Axe)
+(DUMMY　Axe)
 ###### End ######
 
 #### File 1755: it185 ####
-Pulverizer
+Осадный топор
 ###### End ######
 
 #### File 1756: it186 ####
-(DUMMY Axe)
+(DUMMY　Axe)
 ###### End ######
 
 #### File 1757: it187 ####
-(DUMMY Axe)
+(DUMMY　Axe)
 ###### End ######
 
 #### File 1758: it188 ####
-Tabarzin
+Табарзин
 ###### End ######
 
 #### File 1759: it189 ####
-Mjollnir
+Мьёльнир
 ###### End ######
 
 #### File 1760: it190 ####
-(Bronze Axe)
+(Bronze　Axe)
 ###### End ######
 
 #### File 1761: it191 ####
-Gullveig
+Гулльвейг
 ###### End ######
 
 #### File 1762: it192 ####
-Broken Axe
+Сломанный топор
 ###### End ######
 
 #### File 1763: it193 ####
-Iron Bow
+Железный лук
 ###### End ######
 
 #### File 1764: it194 ####
-Shortbow
+Короткий лук
 ###### End ######
 
 #### File 1765: it195 ####
-Longbow
+Длинный лук
 ###### End ######
 
 #### File 1766: it196 ####
-Composite Bow
+Составной лук
 ###### End ######
 
 #### File 1767: it197 ####
-Strongbow
+Крепкий лук
 ###### End ######
 
 #### File 1768: it198 ####
-Killer Bow
+Лук убийцы
 ###### End ######
 
 #### File 1769: it199 ####
-Greatbow
+Большой лук
 ###### End ######
 
 #### File 1770: it200 ####
-Pascanion
+Пасканион
 ###### End ######
 
 #### File 1771: it201 ####
-Verian Bow
+Верийский лук
 ###### End ######
 
 #### File 1772: it202 ####
-Imperial Bow
+Имперский лук
 ###### End ######
 
 #### File 1773: it203 ####
-Serenia Bow
+Лук Серении
 ###### End ######
 
 #### File 1774: it204 ####
-Bronze Bow
+Бронзовый лук
 ###### End ######
 
 #### File 1775: it205 ####
-Ancient Bow
+Древний лук
 ###### End ######
 
 #### File 1776: it206 ####
-Swift Bow
+Стремительный лук
 ###### End ######
 
 #### File 1777: it207 ####
-Apollyon
+Аполлион
 ###### End ######
 
 #### File 1778: it208 ####
-Triple-Fire Bow
+Трёхзарядный лук
 ###### End ######
 
 #### File 1779: it209 ####
-#plus
-Pascanion
+Пасканион
 ###### End ######
 
 #### File 1780: it210 ####
-(DUMMY Bow)
+(DUMMY　Bow)
 ###### End ######
 
 #### File 1781: it211 ####
-(DUMMY Bow)
+(DUMMY　Bow)
 ###### End ######
 
 #### File 1782: it212 ####
-(DUMMY Bow)
+(DUMMY　Bow)
 ###### End ######
 
 #### File 1783: it213 ####
-(DUMMY Bow)
+(DUMMY　Bow)
 ###### End ######
 
 #### File 1784: it214 ####
-Apeiron
+Апейрон
 ###### End ######
 
 #### File 1785: it215 ####
-Rossweisse
+Россвайсе
 ###### End ######
 
 #### File 1786: it216 ####
-Broken Bow
+Сломанный лук
 ###### End ######
 
 #### File 1787: it217 ####
-Iron Crossbow
+Железный арбалет
 ###### End ######
 
 #### File 1788: it218 ####
-Gastraphetes
+Гастрафет
 ###### End ######
 
 #### File 1789: it219 ####
-Heavy Crossbow
+Тяжёлый арбалет
 ###### End ######
 
 #### File 1790: it220 ####
-Arbalest
+Арбалест
 ###### End ######
 
 #### File 1791: it221 ####
-Brave Crossbow
+Шнеппер
 ###### End ######
 
 #### File 1792: it222 ####
-Chu-ko-nu
+Чо-ко-ну
 ###### End ######
 
 #### File 1793: it223 ####
-Rapid Crossbow
+Скорострел
 ###### End ######
 
 #### File 1794: it224 ####
-Killer Crossbow
+Арбалет убийцы
 ###### End ######
 
 #### File 1795: it225 ####
-Verian Crossbow
+Верийский арбалет
 ###### End ######
 
 #### File 1796: it226 ####
-Imperial Crossbow
+Имперский арбалет
 ###### End ######
 
 #### File 1797: it227 ####
-Bowgun
+Самострел
 ###### End ######
 
 #### File 1798: it228 ####
-Ancient Crossbow
+Древний арбалет
 ###### End ######
 
 #### File 1799: it229 ####
-Hawkeye
+Соколиный глаз
 ###### End ######
 
 #### File 1800: it230 ####
-(DUMMY Crossbow)
+(DUMMY　Crossbow)
 ###### End ######
 
 #### File 1801: it231 ####
-(DUMMY Crossbow)
+(DUMMY　Crossbow)
 ###### End ######
 
 #### File 1802: it232 ####
-(DUMMY Crossbow)
+(DUMMY　Crossbow)
 ###### End ######
 
 #### File 1803: it233 ####
-(DUMMY Crossbow)
+(DUMMY　Crossbow)
 ###### End ######
 
 #### File 1804: it234 ####
-(DUMMY Crossbow)
+(DUMMY　Crossbow)
 ###### End ######
 
 #### File 1805: it235 ####
-(DUMMY Crossbow)
+(DUMMY　Crossbow)
 ###### End ######
 
 #### File 1806: it236 ####
-(DUMMY Crossbow)
+(DUMMY　Crossbow)
 ###### End ######
 
 #### File 1807: it237 ####
-(DUMMY Crossbow)
+(DUMMY　Crossbow)
 ###### End ######
 
 #### File 1808: it238 ####
-(DUMMY Crossbow)
+(DUMMY　Crossbow)
 ###### End ######
 
 #### File 1809: it239 ####
-Ollerus
+Улль
 ###### End ######
 
 #### File 1810: it240 ####
-Broken Crossbow
+Сломанный арбалет
 ###### End ######
 
 #### File 1811: it241 ####
-Bronze Ballista
+Баллиста
 ###### End ######
 
 #### File 1812: it242 ####
-Iron Ballista
+Железная баллиста
 ###### End ######
 
 #### File 1813: it243 ####
-Steel Ballista
+Стальная баллиста
 ###### End ######
 
 #### File 1814: it244 ####
-Springald
+Спрингалд
 ###### End ######
 
 #### File 1815: it245 ####
-Old Ballista
+Старая баллиста
 ###### End ######
 
 #### File 1816: it246 ####
-Scorpio
+Скорпион
 ###### End ######
 
 #### File 1817: it247 ####
-Prototype Scorpio
+Опытный скорпион
 ###### End ######
 
 #### File 1818: it248 ####
-Prototype Springald
+Опытный спрингалд
 ###### End ######
 
 #### File 1819: it249 ####
-(DUMMY Ballista)
+(DUMMY　Ballista)
 ###### End ######
 
 #### File 1820: it250 ####
-(DUMMY Ballista)
+(DUMMY　Ballista)
 ###### End ######
 
 #### File 1821: it251 ####
-(DUMMY Ballista)
+(DUMMY　Ballista)
 ###### End ######
 
 #### File 1822: it252 ####
-Broken Ballista
+Сломанная баллиста
 ###### End ######
 
 #### File 1823: it253 ####
-Fire
+Пламя
 ###### End ######
 
 #### File 1824: it254 ####
-Hellfire
+Инферно
 ###### End ######
 
 #### File 1825: it255 ####
-Earthblaze
+Геенна огненная
 ###### End ######
 
 #### File 1826: it256 ####
-Pallas Leia
+Лея Паллада
 ###### End ######
 
 #### File 1827: it257 ####
-Flametongue
+Огненное дыхание
 ###### End ######
 
 #### File 1828: it258 ####
-Blazetongue
+Пламенное дыхание
 ###### End ######
 
 #### File 1829: it259 ####
-(DUMMY Fire)
+(DUMMY　Fire)
 ###### End ######
 
 #### File 1830: it260 ####
-Broken Orb
+Сломанная сфера
 ###### End ######
 
 #### File 1831: it261 ####
-Thunder
+Гром
 ###### End ######
 
 #### File 1832: it262 ####
-Lightning
+Молния
 ###### End ######
 
 #### File 1833: it263 ####
-Dire Thunder
+Великий рокот
 ###### End ######
 
 #### File 1834: it264 ####
-Pallas Serenia
+Серения Паллада
 ###### End ######
 
 #### File 1835: it265 ####
@@ -7329,163 +7327,163 @@ Pallas Serenia
 ###### End ######
 
 #### File 1837: it267 ####
-Stormtongue
+Грозовое дыхание
 ###### End ######
 
 #### File 1838: it268 ####
-Broken Orb
+Сломанная сфера
 ###### End ######
 
 #### File 1839: it269 ####
-Airblade
+Клинки ветра
 ###### End ######
 
 #### File 1840: it270 ####
-Blizzard
+Вьюга
 ###### End ######
 
 #### File 1841: it271 ####
-Pallas Riana
+Риана Паллада
 ###### End ######
 
 #### File 1842: it272 ####
-Windstorm
+Ураган
 ###### End ######
 
 #### File 1843: it273 ####
-Icetongue
+Морозное дыхание
 ###### End ######
 
 #### File 1844: it274 ####
-Windtongue
+Штормовое дыхание
 ###### End ######
 
 #### File 1845: it275 ####
-Sandstorm
+Песчаная буря
 ###### End ######
 
 #### File 1846: it276 ####
-Broken Orb
+Сломанная сфера
 ###### End ######
 
 #### File 1847: it277 ####
-Scylla
+Сцилла
 ###### End ######
 
 #### File 1848: it278 ####
-Nosferatu
+Носферату
 ###### End ######
 
 #### File 1849: it279 ####
-Tumahann
+Тумаханн
 ###### End ######
 
 #### File 1850: it280 ####
-Swarm
+Скнипы адовы
 ###### End ######
 
 #### File 1851: it281 ####
-(DUMMY Dark)
+(DUMMY　Dark)
 ###### End ######
 
 #### File 1852: it282 ####
-Kishar's Wrath
+Гнев Кишар
 ###### End ######
 
 #### File 1853: it283 ####
-Wormwood
+Горечь
 ###### End ######
 
 #### File 1854: it284 ####
-(DUMMY Dark)
+(DUMMY　Dark)
 ###### End ######
 
 #### File 1855: it285 ####
-Darkmend
+Тёмная благодать
 ###### End ######
 
 #### File 1856: it286 ####
-Sleep
+Сон
 ###### End ######
 
 #### File 1857: it287 ####
-Berserk
+Ярость
 ###### End ######
 
 #### File 1858: it288 ####
-Nosferatu+
+Носферату+
 ###### End ######
 
 #### File 1859: it289 ####
-(DUMMY Dark)
+(DUMMY　Dark)
 ###### End ######
 
 #### File 1860: it290 ####
-(DUMMY Dark)
+(DUMMY　Dark)
 ###### End ######
 
 #### File 1861: it291 ####
-(DUMMY Dark)
+(DUMMY　Dark)
 ###### End ######
 
 #### File 1862: it292 ####
-(DUMMY Dark)
+(DUMMY　Dark)
 ###### End ######
 
 #### File 1863: it293 ####
-(DUMMY Dark)
+(DUMMY　Dark)
 ###### End ######
 
 #### File 1864: it294 ####
-(DUMMY Dark)
+(DUMMY　Dark)
 ###### End ######
 
 #### File 1865: it295 ####
-Broken Orb
+Сломанная сфера
 ###### End ######
 
 #### File 1866: it296 ####
-Broken Orb
+Сломанная сфера
 ###### End ######
 
 #### File 1867: it297 ####
-Heal
+Лечение
 ###### End ######
 
 #### File 1868: it298 ####
-Physic
+Благословение
 ###### End ######
 
 #### File 1869: it299 ####
-Fortify
+Мужество
 ###### End ######
 
 #### File 1870: it300 ####
-Awaken
+Бодрство
 ###### End ######
 
 #### File 1871: it301 ####
-Pacify
+Усмирение
 ###### End ######
 
 #### File 1872: it302 ####
-Mend
+Исцеление
 ###### End ######
 
 #### File 1873: it303 ####
-Rehabilitate
+Врачевание
 ###### End ######
 
 #### File 1874: it304 ####
-Escape
+Спасение
 ###### End ######
 
 #### File 1875: it305 ####
-Detoxify
+Очищение
 ###### End ######
 
 #### File 1876: it306 ####
-Holy
+Святость
 ###### End ######
 
 #### File 1877: it307 ####
@@ -7497,35 +7495,35 @@ Holy
 ###### End ######
 
 #### File 1879: it309 ####
-Soothe
+Утешение
 ###### End ######
 
 #### File 1880: it310 ####
-Starlight
+Сияние звезды
 ###### End ######
 
 #### File 1881: it311 ####
-(DUMMY Light)
+(DUMMY　Light)
 ###### End ######
 
 #### File 1882: it312 ####
-(DUMMY Light)
+(DUMMY　Light)
 ###### End ######
 
 #### File 1883: it313 ####
-(DUMMY Light)
+(DUMMY　Light)
 ###### End ######
 
 #### File 1884: it314 ####
-(DUMMY Light)
+(DUMMY　Light)
 ###### End ######
 
 #### File 1885: it315 ####
-(DUMMY Light)
+(DUMMY　Light)
 ###### End ######
 
 #### File 1886: it316 ####
-(DUMMY Light)
+(DUMMY　Light)
 ###### End ######
 
 #### File 1887: it317 ####
@@ -7565,395 +7563,395 @@ Starlight
 ###### End ######
 
 #### File 1896: it326 ####
-(DUMMY Light)
+(DUMMY　Light)
 ###### End ######
 
 #### File 1897: it327 ####
-Broken Orb
+Сломанная сфера
 ###### End ######
 
 #### File 1898: it328 ####
-Broken Orb
+Сломанная сфера
 ###### End ######
 
 #### File 1899: it329 ####
-Verian SShd
+Верийский щит(S)
 ###### End ######
 
 #### File 1900: it330 ####
-Imp. Soldier SShd
+Щит имп.солдата(S)
 ###### End ######
 
 #### File 1901: it331 ####
-Buckler
+Баклер(S)
 ###### End ######
 
 #### File 1902: it332 ####
-Aspis
+Аспис(S)
 ###### End ######
 
 #### File 1903: it333 ####
-Metal Shield
+Железный щит(S)
 ###### End ######
 
 #### File 1904: it334 ####
-Mithril Shield
+Мифриловый щит(S)
 ###### End ######
 
 #### File 1905: it335 ####
-Lady Shield
+Щит девы(S)
 ###### End ######
 
 #### File 1906: it336 ####
-Round Shield
+Круглый щит(S)
 ###### End ######
 
 #### File 1907: it337 ####
-Shining Shield
+Сияющий щит(S)
 ###### End ######
 
 #### File 1908: it338 ####
-Perseid
+Персеида(S)
 ###### End ######
 
 #### File 1909: it339 ####
-Ancient SShd
+Древний щит(S)
 ###### End ######
 
 #### File 1910: it340 ####
-Fire Shield
+Огненный щит(S)
 ###### End ######
 
 #### File 1911: it341 ####
-Wind Shield
+Щит ветра(S)
 ###### End ######
 
 #### File 1912: it342 ####
-Thunder Shield
+Щит молний(S)
 ###### End ######
 
 #### File 1913: it343 ####
-Light Shield
+Щит света(S)
 ###### End ######
 
 #### File 1914: it344 ####
-Dark Shield
+Щит тьмы(S)
 ###### End ######
 
 #### File 1915: it345 ####
-Imp. Soldier SShd+
+Щит имп.капрала(S)
 ###### End ######
 
 #### File 1916: it346 ####
-Imp. Officer SShd
+Щит имп.офицера(S)
 ###### End ######
 
 #### File 1917: it347 ####
-Leather SShd
+Кожаный щит(S)
 ###### End ######
 
 #### File 1918: it348 ####
-Imp. Knight SShd
+Щит имп.рыцаря(S)
 ###### End ######
 
 #### File 1919: it349 ####
-Vollenden
+Фолленден(S)
 ###### End ######
 
 #### File 1920: it350 ####
-Prototype SShd
+Рондаш(S)
 ###### End ######
 
 #### File 1921: it351 ####
-(DUMMY Shield)
+(DUMMY　Shield)
 ###### End ######
 
 #### File 1922: it352 ####
-Aiantos
+Аякс(S)
 ###### End ######
 
 #### File 1923: it353 ####
-Verian MShd
+Верийский щит(M)
 ###### End ######
 
 #### File 1924: it354 ####
-Imp. Soldier MShd
+Щит имп.солдата(M)
 ###### End ######
 
 #### File 1925: it355 ####
-Kiteshield
+Каплевидный щит(M)
 ###### End ######
 
 #### File 1926: it356 ####
-Square Shield
+Башенный щит(M)
 ###### End ######
 
 #### File 1927: it357 ####
-Knight Shield
+Рыцарский щит(M)
 ###### End ######
 
 #### File 1928: it358 ####
-(Lady MShd)
+(Щит девы(M))
 ###### End ######
 
 #### File 1929: it359 ####
-Limit Shield
+Эгида(M)
 ###### End ######
 
 #### File 1930: it360 ####
-Paladin Shield
+Щит паладина(M)
 ###### End ######
 
 #### File 1931: it361 ####
-Wyrmskin Shield
+Драконий щит(M)
 ###### End ######
 
 #### File 1932: it362 ####
-Black Shield
+Чёрный щит(M)
 ###### End ######
 
 #### File 1933: it363 ####
-Blazing Shield
+Пылающий щит(M)
 ###### End ######
 
 #### File 1934: it364 ####
-Gale Shield
+Щит бури(M)
 ###### End ######
 
 #### File 1935: it365 ####
-Lightning Shield
+Щит молний(M)
 ###### End ######
 
 #### File 1936: it366 ####
-Radiant Shield
+Лучезарный щит(M)
 ###### End ######
 
 #### File 1937: it367 ####
-Shadow Shield
+Щит теней(M)
 ###### End ######
 
 #### File 1938: it368 ####
-Imp. Soldier MShd+
+Щит имп.капрала(M)
 ###### End ######
 
 #### File 1939: it369 ####
-Leather MShd
+Кожаный щит(M)
 ###### End ######
 
 #### File 1940: it370 ####
-Imp. Officer MShd
+Щит имп.офицера(M)
 ###### End ######
 
 #### File 1941: it371 ####
-Imp. Knight MShd
+Щит имп.рыцаря(M)
 ###### End ######
 
 #### File 1942: it372 ####
-(DUMMY Shield)
+(DUMMY　Shield)
 ###### End ######
 
 #### File 1943: it373 ####
-(DUMMY Shield)
+(DUMMY　Shield)
 ###### End ######
 
 #### File 1944: it374 ####
-(DUMMY Shield)
+(DUMMY　Shield)
 ###### End ######
 
 #### File 1945: it375 ####
-(DUMMY Shield)
+(DUMMY　Shield)
 ###### End ######
 
 #### File 1946: it376 ####
-Hestia
+Гестия(M)
 ###### End ######
 
 #### File 1947: it377 ####
-Verian LShd
+Верийский щит(L)
 ###### End ######
 
 #### File 1948: it378 ####
-Imp. Soldier LShd
+Щит имп.солдата(L)
 ###### End ######
 
 #### File 1949: it379 ####
-Wide Shield
+Скутум(L)
 ###### End ######
 
 #### File 1950: it380 ####
-Iron Shield
+Железный щит(L)
 ###### End ######
 
 #### File 1951: it381 ####
-(Iuppiter)
+(Юпитер(L))
 ###### End ######
 
 #### File 1952: it382 ####
-Leather LShd
+Кожаный щит(L)
 ###### End ######
 
 #### File 1953: it383 ####
-Greatshield
+Павеза(L)
 ###### End ######
 
 #### File 1954: it384 ####
-General Shield
+Маршальский щит(L)
 ###### End ######
 
 #### File 1955: it385 ####
-Kojin Shield
+Щит Гефеста(L)
 ###### End ######
 
 #### File 1956: it386 ####
-Fujin Shield
+Щит Эола(L)
 ###### End ######
 
 #### File 1957: it387 ####
-Raijin Shield
+Щит Зевса(L)
 ###### End ######
 
 #### File 1958: it388 ####
-Amaterasu Shield
+Щит Танатоса(L)
 ###### End ######
 
 #### File 1959: it389 ####
-(Tsukuyomi Shield)
+(Tsukuyomi　Shield)
 ###### End ######
 
 #### File 1960: it390 ####
-Imp. Soldier LShd+
+Щит имп.капрала(L)
 ###### End ######
 
 #### File 1961: it391 ####
-Imp. Officer LShd
+Щит имп.офицера(L)
 ###### End ######
 
 #### File 1962: it392 ####
-Imp. Knight LShd
+Щит имп.рыцаря(L)
 ###### End ######
 
 #### File 1963: it393 ####
-(DUMMY Shield)
+(DUMMY　Shield)
 ###### End ######
 
 #### File 1964: it394 ####
-(DUMMY Shield)
+(DUMMY　Shield)
 ###### End ######
 
 #### File 1965: it395 ####
-(DUMMY Shield)
+(DUMMY　Shield)
 ###### End ######
 
 #### File 1966: it396 ####
-(DUMMY Shield)
+(DUMMY　Shield)
 ###### End ######
 
 #### File 1967: it397 ####
-(DUMMY Shield)
+(DUMMY　Shield)
 ###### End ######
 
 #### File 1968: it398 ####
-Broken Shield
+Сломанный щит(S)
 ###### End ######
 
 #### File 1969: it399 ####
-Broken Shield
+Сломанный щит(M)
 ###### End ######
 
 #### File 1970: it400 ####
-Broken Shield
+Сломанный щит(L)
 ###### End ######
 
 #### File 1971: it401 ####
-Wooden Arrow
+Деревянная стрела
 ###### End ######
 
 #### File 1972: it402 ####
-Bronze Arrow
+Бронзовая стрела
 ###### End ######
 
 #### File 1973: it403 ####
-Iron Arrow
+Железная стрела
 ###### End ######
 
 #### File 1974: it404 ####
-Imperial Arrow
+Имперская стрела
 ###### End ######
 
 #### File 1975: it405 ####
-Imperial Arrow+
+Имперская стрела+
 ###### End ######
 
 #### File 1976: it406 ####
-Steel Arrow
+Стальная стрела
 ###### End ######
 
 #### File 1977: it407 ####
-Mithril Arrow
+Мифриловая стрела
 ###### End ######
 
 #### File 1978: it408 ####
-Killer Arrow
+Стрела убийцы
 ###### End ######
 
 #### File 1979: it409 ####
-Sleep Arrow
+Усыпляющая стрела
 ###### End ######
 
 #### File 1980: it410 ####
-Poison Arrow
+Ядовитая стрела
 ###### End ######
 
 #### File 1981: it411 ####
-Raijin Arrow
+Грозовая стрела
 ###### End ######
 
 #### File 1982: it412 ####
-Broadhead Arrow
+Broadhead　Arrow
 ###### End ######
 
 #### File 1983: it413 ####
-Sniper Arrow
+Стрела снайпера
 ###### End ######
 
 #### File 1984: it414 ####
-Bodkin Arrow
+Бодкин
 ###### End ######
 
 #### File 1985: it415 ####
-Breaker Arrow
+Калёная стрела
 ###### End ######
 
 #### File 1986: it416 ####
-Standard Bolt
+Обычный снаряд
 ###### End ######
 
 #### File 1987: it417 ####
-Old Bolt
+Старый снаряд
 ###### End ######
 
 #### File 1988: it418 ####
-Stone Arrow
+Каменная стрела
 ###### End ######
 
 #### File 1989: it419 ####
-Ember Arrow
+Огненная стрела
 ###### End ######
 
 #### File 1990: it420 ####
-Freeze Arrow
+Морозная стрела
 ###### End ######
 
 #### File 1991: it421 ####
-Iron Arrow+
+Железная стрела+
 ###### End ######
 
 #### File 1992: it422 ####
-Steel Arrow+
+Стальная стрела+
 ###### End ######
 
 #### File 1993: it423 ####
-Bronze Arrow+
+Бронзовая стрела+
 ###### End ######
 
 #### File 1994: it424 ####
@@ -7961,207 +7959,207 @@ Bronze Arrow+
 ###### End ######
 
 #### File 1995: it425 ####
-New-Type Bolt
+Новый снаряд
 ###### End ######
 
 #### File 1996: it426 ####
-(DUMMY Arrow)
+(DUMMY　Arrow)
 ###### End ######
 
 #### File 1997: it427 ####
-(DUMMY Arrow)
+(DUMMY　Arrow)
 ###### End ######
 
 #### File 1998: it428 ####
-(Special Bolt)
+(Special　Bolt)
 ###### End ######
 
 #### File 1999: it429 ####
-Eagle Brace
+Браслет орла
 ###### End ######
 
 #### File 2000: it430 ####
-Spirit Brace
+Браслет духа
 ###### End ######
 
 #### File 2001: it431 ####
-Feather Brace
+Пернатый браслет
 ###### End ######
 
 #### File 2002: it432 ####
-Guard Brace
+Охранный браслет
 ###### End ######
 
 #### File 2003: it433 ####
-Muscle Brace
+Браслет силы
 ###### End ######
 
 #### File 2004: it434 ####
-Fortune Charm
+Талисман удачи
 ###### End ######
 
 #### File 2005: it435 ####
-Miracle Charm
+Чудесный талисман
 ###### End ######
 
 #### File 2006: it436 ####
-(Growth Charm)
+(Growth　Charm)
 ###### End ######
 
 #### File 2007: it437 ####
-Health Charm
+Талисман жизни
 ###### End ######
 
 #### File 2008: it438 ####
-Thief's Charm
+Воровской амулет
 ###### End ######
 
 #### File 2009: it439 ####
-Dusk Charm
+Талисман заката
 ###### End ######
 
 #### File 2010: it440 ####
-Vanish Charm
+Амулет скрытности
 ###### End ######
 
 #### File 2011: it441 ####
-Dawn Charm
+Талисман рассвета
 ###### End ######
 
 #### File 2012: it442 ####
-Giant's Brace
+Браслет гиганта
 ###### End ######
 
 #### File 2013: it443 ####
-Pegasus Brace
+Браслет пегаса 
 ###### End ######
 
 #### File 2014: it444 ####
-Blessed Brace
+Браслет мудрости
 ###### End ######
 
 #### File 2015: it445 ####
-Divine Brace
+Священный браслет
 ###### End ######
 
 #### File 2016: it446 ####
-Tiger Brace
+Браслет тигра
 ###### End ######
 
 #### File 2017: it447 ####
-Phoenix Brace
+Браслет феникса
 ###### End ######
 
 #### File 2018: it448 ####
-Gambler's Brace
+Браслет Фортуны
 ###### End ######
 
 #### File 2019: it449 ####
-Peerless Brace
+Браслет королей
 ###### End ######
 
 #### File 2020: it450 ####
-(Invincibility Charm)
+(Invincibility　Charm)
 ###### End ######
 
 #### File 2021: it451 ####
-Fire Ring
+Кольцо ифрита
 ###### End ######
 
 #### File 2022: it452 ####
-Wind Ring
+Кольцо джинна
 ###### End ######
 
 #### File 2023: it453 ####
-Thunder Ring
+Кольцо марида
 ###### End ######
 
 #### File 2024: it454 ####
-Light Ring
+Кольцо Верии
 ###### End ######
 
 #### File 2025: it455 ####
-Dark RIng
+Кольцо Раза
 ###### End ######
 
 #### File 2026: it456 ####
-Fire Scale
+Огненная чешуя
 ###### End ######
 
 #### File 2027: it457 ####
-Ice Scale
+Ледяная чешуя
 ###### End ######
 
 #### File 2028: it458 ####
-Thunder Scale
+Грозовая чешуя
 ###### End ######
 
 #### File 2029: it459 ####
-Wyvern Scale
+Чешуя виверны
 ###### End ######
 
 #### File 2030: it460 ####
-Thor's Scale
+Чешуя Тора
 ###### End ######
 
 #### File 2031: it461 ####
-Vulnerary
+Припарка
 ###### End ######
 
 #### File 2032: it462 ####
-Concoction
+Снадобье
 ###### End ######
 
 #### File 2033: it463 ####
-Elixir
+Эликсир
 ###### End ######
 
 #### File 2034: it464 ####
-Treasure
+Сокровище
 ###### End ######
 
 #### File 2035: it465 ####
-Door Key
+Ключ
 ###### End ######
 
 #### File 2036: it466 ####
-Liquid Strength
+Зелье силы
 ###### End ######
 
 #### File 2037: it467 ####
-Liquid Defense
+Зелье защиты
 ###### End ######
 
 #### File 2038: it468 ####
-Liquid Speed
+Зелье ловкости
 ###### End ######
 
 #### File 2039: it469 ####
-Liquid Vitality
+Зелье здоровья
 ###### End ######
 
 #### File 2040: it470 ####
-Liquid Magic
+Зелье магии
 ###### End ######
 
 #### File 2041: it471 ####
-Panacea
+Панацея
 ###### End ######
 
 #### File 2042: it472 ####
-(DUMMY Item)
+(DUMMY　Item)
 ###### End ######
 
 #### File 2043: it473 ####
-Antitoxin
+Противоядие
 ###### End ######
 
 #### File 2044: it474 ####
-Bag
+Сумка
 ###### End ######
 
 #### File 2045: it475 ####
-(Robust Manual)
+(Robust　Manual)
 ###### End ######
 
 #### File 2046: it476 ####
@@ -8169,7 +8167,7 @@ Bag
 ###### End ######
 
 #### File 2047: it477 ####
-Repairstone
+Починный камень
 ###### End ######
 
 #### File 2048: it478 ####
@@ -8177,11 +8175,11 @@ Repairstone
 ###### End ######
 
 #### File 2049: it479 ####
-Smelling Salts
+Нюхательная соль
 ###### End ######
 
 #### File 2050: it480 ####
-Sedative
+Успокоительное
 ###### End ######
 
 #### File 2051: it481 ####
@@ -8189,771 +8187,771 @@ Sedative
 ###### End ######
 
 #### File 2052: it482 ####
-(Horse Amulet)
+(Horse　Amulet)
 ###### End ######
 
 #### File 2053: it483 ####
-(Lady Amulet)
+(Lady　Amulet)
 ###### End ######
 
 #### File 2054: it484 ####
-(DUMMY Item)
+(DUMMY　Item)
 ###### End ######
 
 #### File 2055: it485 ####
-(DUMMY Item)
+(DUMMY　Item)
 ###### End ######
 
 #### File 2056: it486 ####
-(Cast-Iron Guard)
+(Cast-Iron　Guard)
 ###### End ######
 
 #### File 2057: it487 ####
-Gold Coin 
+Золотая монета
 ###### End ######
 
 #### File 2058: it488 ####
-Silver Coin 
+Серебряная монета
 ###### End ######
 
 #### File 2059: it489 ####
-(DUMMY Item)
+(DUMMY　Item)
 ###### End ######
 
 #### File 2060: it490 ####
-Beryl Ring
+Кольцо с бериллом
 ###### End ######
 
 #### File 2061: it491 ####
-Pajuta Bundle
+Связка паджуты
 ###### End ######
 
 #### File 2062: it492 ####
-Barker's Poetry
+Поэзия Баркера
 ###### End ######
 
 #### File 2063: it493 ####
-Knit Cap
+Вязаная шапка
 ###### End ######
 
 #### File 2064: it494 ####
-Raijin Arrowheads
+Наконечники стрел
 ###### End ######
 
 #### File 2065: it495 ####
-Decorative Box
+Шкатулка
 ###### End ######
 
 #### File 2066: it496 ####
-Woman's Portrait
+Женский портрет
 ###### End ######
 
 #### File 2067: it497 ####
-Escapestone
+Портальный камень
 ###### End ######
 
 #### File 2068: it498 ####
-Vanishstone
+Камень-невидимка
 ###### End ######
 
 #### File 2069: it499 ####
-Tulsa Circlet
+Тулсовая диадема
 ###### End ######
 
 #### File 2070: it500 ####
-(DUMMY Item)
+(DUMMY　Item)
 ###### End ######
 
 #### File 2071: it501 ####
-(DUMMY Item)
+(DUMMY　Item)
 ###### End ######
 
 #### File 2072: it502 ####
-(DUMMY Item)
+(DUMMY　Item)
 ###### End ######
 
 #### File 2073: it503 ####
-(DUMMY Item)
+(DUMMY　Item)
 ###### End ######
 
 #### File 2074: it504 ####
-(DUMMY Item)
+(DUMMY　Item)
 ###### End ######
 
 #### File 2075: it505 ####
-Bridge Plans
+Чертежи моста
 ###### End ######
 
 #### File 2076: it506 ####
-Pickaxe
+Кирка
 ###### End ######
 
 #### File 2077: it507 ####
-(DUMMY Item)
+(DUMMY　Item)
 ###### End ######
 
 #### File 2078: it508 ####
-(DUMMY Item)
+(DUMMY　Item)
 ###### End ######
 
 #### File 2079: it509 ####
-(Obfuscate Manual)
+(Obfuscate　Manual)
 ###### End ######
 
 #### File 2080: it510 ####
-Armsthrift Manual
+Том: Бережность
 ###### End ######
 
 #### File 2081: it511 ####
-(Leader Manual)
+(Leader　Manual)
 ###### End ######
 
 #### File 2082: it512 ####
-(Quality Herbs)
+(Quality　Herbs)
 ###### End ######
 
 #### File 2083: it513 ####
-(DUMMY Item)
+(DUMMY　Item)
 ###### End ######
 
 #### File 2084: it514 ####
-(DUMMY Item)
+(DUMMY　Item)
 ###### End ######
 
 #### File 2085: it515 ####
-Broken Lyre
+Сломанная лира
 ###### End ######
 
 #### File 2086: it516 ####
-(Bag v2)
+(Bag　v2)
 ###### End ######
 
 #### File 2087: it517 ####
-Thin Horse
+Хилая кляча
 ###### End ######
 
 #### File 2088: it518 ####
-Plain Horse
+Конь
 ###### End ######
 
 #### File 2089: it519 ####
-Spry Horse
+Рысак
 ###### End ######
 
 #### File 2090: it520 ####
-Tough Horse
+Крепкий конь
 ###### End ######
 
 #### File 2091: it521 ####
-Strong Horse
+Сильный конь
 ###### End ######
 
 #### File 2092: it522 ####
-Ishs Stallion
+Ишский палфрей
 ###### End ######
 
 #### File 2093: it523 ####
-Sinon Stallion
+Синонский жеребец
 ###### End ######
 
 #### File 2094: it524 ####
-Liga Destrier
+Лигийский дестриэ
 ###### End ######
 
 #### File 2095: it525 ####
-Liga Courser
+Лигийский курсье
 ###### End ######
 
 #### File 2096: it526 ####
-Morach Horse
+Морахский дестриэ
 ###### End ######
 
 #### File 2097: it527 ####
-Ishs Courser
+Ишский курсье
 ###### End ######
 
 #### File 2098: it528 ####
-Tico
+Тико
 ###### End ######
 
 #### File 2099: it529 ####
-(DUMMY Horse)
+(DUMMY　Horse)
 ###### End ######
 
 #### File 2100: it530 ####
-(DUMMY Horse)
+(DUMMY　Horse)
 ###### End ######
 
 #### File 2101: it531 ####
-(DUMMY Horse)
+(DUMMY　Horse)
 ###### End ######
 
 #### File 2102: it532 ####
-Dead Horse
+Мёртвый конь
 ###### End ######
 
 #### File 2103: it533 ####
-Sun Shard
+Унция света
 ###### End ######
 
 #### File 2104: it534 ####
-Zerika Steel
+Селикская сталь
 ###### End ######
 
 #### File 2105: it535 ####
-Flame Dust
+Огненная пыль
 ###### End ######
 
 #### File 2106: it536 ####
-Mithril Sheet
+Мифрил
 ###### End ######
 
 #### File 2107: it537 ####
-(Yutona Steel)
+(Yutona　Steel)
 ###### End ######
 
 #### File 2108: it538 ####
-Eye of Balor
+Око Балора
 ###### End ######
 
 #### File 2109: it539 ####
-Wolf Pelt
+Шкура волка
 ###### End ######
 
 #### File 2110: it540 ####
-Argentum
+Серебро
 ###### End ######
 
 #### File 2111: it541 ####
-(DUMMY Material)
+(DUMMY　Material)
 ###### End ######
 
 #### File 2112: it542 ####
-Sinon Steel
+Синонская сталь
 ###### End ######
 
 #### File 2113: it543 ####
-Gurras Steel
+Гуррасская сталь
 ###### End ######
 
 #### File 2114: it544 ####
-(DUMMY Material)
+(DUMMY　Material)
 ###### End ######
 
 #### File 2115: it545 ####
-Meteoric Iron
+Метеоритная руда
 ###### End ######
 
 #### File 2116: it546 ####
-Ash Wood
+Ясеневый лес
 ###### End ######
 
 #### File 2117: it547 ####
-Nottos Iron
+Нотийское железо
 ###### End ######
 
 #### File 2118: it548 ####
-Linden Wood
+Липовый лес
 ###### End ######
 
 #### File 2119: it549 ####
-(DUMMY Material)
+(DUMMY　Material)
 ###### End ######
 
 #### File 2120: it550 ####
-Amalgam
+Ртутная амальгама
 ###### End ######
 
 #### File 2121: it551 ####
-Obsidian
+Обсидиан
 ###### End ######
 
 #### File 2122: it552 ####
-Pantaz Steel
+Пантазская сталь
 ###### End ######
 
 #### File 2123: it553 ####
-Lion Pelt
+Шкура льва
 ###### End ######
 
 #### File 2124: it554 ####
-Antelope Pelt
+Шкура антилопы
 ###### End ######
 
 #### File 2125: it555 ####
-(DUMMY Material)
+(DUMMY　Material)
 ###### End ######
 
 #### File 2126: it556 ####
-Storm Shard
+Унция шторма
 ###### End ######
 
 #### File 2127: it557 ####
-Jugud Wood
+Юггдральский лес
 ###### End ######
 
 #### File 2128: it558 ####
-Gale Shard
+Унция бури
 ###### End ######
 
 #### File 2129: it559 ####
-Bull Pelt
+Шкура быка
 ###### End ######
 
 #### File 2130: it560 ####
-Sapphire
+Сапфир
 ###### End ######
 
 #### File 2131: it561 ####
-Mithril Dust
+Мифриловая пыль
 ###### End ######
 
 #### File 2132: it562 ####
-Tiger Pelt
+Шкура тигра
 ###### End ######
 
 #### File 2133: it563 ####
-Garnet
+Гранат
 ###### End ######
 
 #### File 2134: it564 ####
-Simurgh Down
+Перо Симурга
 ###### End ######
 
 #### File 2135: it565 ####
-Boar Pelt
+Шкура вепря
 ###### End ######
 
 #### File 2136: it566 ####
-(DUMMY Material)
+(DUMMY　Material)
 ###### End ######
 
 #### File 2137: it567 ####
-Lapis Lazuli
+Лазурит
 ###### End ######
 
 #### File 2138: it568 ####
-Lightstone
+Люминит
 ###### End ######
 
 #### File 2139: it569 ####
-Soma
+Сома
 ###### End ######
 
 #### File 2140: it570 ####
-Pajuta Grass
+Трава паджута
 ###### End ######
 
 #### File 2141: it571 ####
-(DUMMY Material)
+(DUMMY　Material)
 ###### End ######
 
 #### File 2142: it572 ####
-Yew Wood
+Тисовый лес
 ###### End ######
 
 #### File 2143: it573 ####
-(DUMMY Material)
+(DUMMY　Material)
 ###### End ######
 
 #### File 2144: it574 ####
-(DUMMY Material)
+(DUMMY　Material)
 ###### End ######
 
 #### File 2145: it575 ####
-Ariadne Thread
+Нить Ариадны
 ###### End ######
 
 #### File 2146: it576 ####
-Winch
+Кранекин
 ###### End ######
 
 #### File 2147: it577 ####
-(DUMMY Material)
+(DUMMY　Material)
 ###### End ######
 
 #### File 2148: it578 ####
-(DUMMY Material)
+(DUMMY　Material)
 ###### End ######
 
 #### File 2149: it579 ####
-Steel Wire
+Стальная нить
 ###### End ######
 
 #### File 2150: it580 ####
-(DUMMY Material)
+(DUMMY　Material)
 ###### End ######
 
 #### File 2151: it581 ####
-Ancient Amulet
+Древний амулет
 ###### End ######
 
 #### File 2152: it582 ####
-Surab Fluid
+Эссенция сураба
 ###### End ######
 
 #### File 2153: it583 ####
-(DUMMY Material)
+(DUMMY　Material)
 ###### End ######
 
 #### File 2154: it584 ####
-Platinum
+Платина
 ###### End ######
 
 #### File 2155: it585 ####
-Opal
+Опал
 ###### End ######
 
 #### File 2156: it586 ####
-Ruby
+Рубин
 ###### End ######
 
 #### File 2157: it587 ####
-Gold Dust
+Золотая пыль
 ###### End ######
 
 #### File 2158: it588 ####
-Amber
+Янтарь
 ###### End ######
 
 #### File 2159: it589 ####
-Wyvern Pearl
+Драконий жемчуг
 ###### End ######
 
 #### File 2160: it590 ####
-(DUMMY Material)
+(DUMMY　Material)
 ###### End ######
 
 #### File 2161: it591 ####
-(DUMMY Material)
+(DUMMY　Material)
 ###### End ######
 
 #### File 2162: it592 ####
-(DUMMY Material)
+(DUMMY　Material)
 ###### End ######
 
 #### File 2163: it593 ####
-(DUMMY Material)
+(DUMMY　Material)
 ###### End ######
 
 #### File 2164: it594 ####
-(DUMMY Material)
+(DUMMY　Material)
 ###### End ######
 
 #### File 2165: it595 ####
-(DUMMY Material)
+(DUMMY　Material)
 ###### End ######
 
 #### File 2166: it596 ####
-(DUMMY Material)
+(DUMMY　Material)
 ###### End ######
 
 #### File 2167: it597 ####
-(DUMMY Material)
+(DUMMY　Material)
 ###### End ######
 
 #### File 2168: it598 ####
-(DUMMY Material)
+(DUMMY　Material)
 ###### End ######
 
 #### File 2169: it599 ####
-(DUMMY Material)
+(DUMMY　Material)
 ###### End ######
 
 #### File 2170: it600 ####
-(DUMMY Material)
+(DUMMY　Material)
 ###### End ######
 
 #### File 2171: it601 ####
-(DUMMY Material)
+(DUMMY　Material)
 ###### End ######
 
 #### File 2172: it602 ####
-(DUMMY Material)
+(DUMMY　Material)
 ###### End ######
 
 #### File 2173: it603 ####
-(DUMMY Material)
+(DUMMY　Material)
 ###### End ######
 
 #### File 2174: it604 ####
-(DUMMY Material)
+(DUMMY　Material)
 ###### End ######
 
 #### File 2175: it605 ####
-(DUMMY Material)
+(DUMMY　Material)
 ###### End ######
 
 #### File 2176: it606 ####
-(DUMMY Material)
+(DUMMY　Material)
 ###### End ######
 
 #### File 2177: it607 ####
-(DUMMY Material)
+(DUMMY　Material)
 ###### End ######
 
 #### File 2178: it608 ####
-(DUMMY Material)
+(DUMMY　Material)
 ###### End ######
 
 #### File 2179: it609 ####
-(DUMMY Material)
+(DUMMY　Material)
 ###### End ######
 
 #### File 2180: it610 ####
-(DUMMY Item)
+(DUMMY　Item)
 ###### End ######
 
 #### File 2181: it611 ####
-(DUMMY Item)
+(DUMMY　Item)
 ###### End ######
 
 #### File 2182: it612 ####
-Stolen Horse
+Краденый конь
 ###### End ######
 
 #### File 2183: it613 ####
-Thin Horse
+Хилая кляча
 ###### End ######
 
 #### File 2184: it614 ####
-Plain Horse
+Конь
 ###### End ######
 
 #### File 2185: it615 ####
-Spry Horse
+Рысак
 ###### End ######
 
 #### File 2186: it616 ####
-Tough Horse
+Крепкий конь
 ###### End ######
 
 #### File 2187: it617 ####
-Strong Horse
+Сильный конь
 ###### End ######
 
 #### File 2188: it618 ####
-Ishs Stallion
+Ишский палфрей
 ###### End ######
 
 #### File 2189: it619 ####
-Sinon Stallion
+Синонский жеребец
 ###### End ######
 
 #### File 2190: it620 ####
-Liga Destrier
+Лигийский дестриэ
 ###### End ######
 
 #### File 2191: it621 ####
-Liga Courser
+Лигийский курсье
 ###### End ######
 
 #### File 2192: it622 ####
-Morach Horse
+Морахский дестриэ
 ###### End ######
 
 #### File 2193: it623 ####
-Ishs Courser
+Ишский курсье
 ###### End ######
 
 #### File 2194: it624 ####
-Foal
+Жеребёнок
 ###### End ######
 
 #### File 2195: it625 ####
-(DUMMY Horse)
+(DUMMY　Horse)
 ###### End ######
 
 #### File 2196: it626 ####
-(DUMMY Horse)
+(DUMMY　Horse)
 ###### End ######
 
 #### File 2197: it627 ####
-(DUMMY Horse)
+(DUMMY　Horse)
 ###### End ######
 
 #### File 2198: it628 ####
-(DUMMY Horse)
+(DUMMY　Horse)
 ###### End ######
 
 #### File 2199: it629 ####
-Food
+Продовольствие
 ###### End ######
 
 #### File 2200: it630 ####
-(DUMMY Item)
+(DUMMY　Item)
 ###### End ######
 
 #### File 2201: it631 ####
-(DUMMY Item)
+(DUMMY　Item)
 ###### End ######
 
 #### File 2202: it632 ####
-Sacrifice
+Жертва
 ###### End ######
 
 #### File 2203: it633 ####
-Prisoner
+Пленник
 ###### End ######
 
 #### File 2204: it634 ####
-Throne Key
+Ключ тронного зала
 ###### End ######
 
 #### File 2205: it635 ####
-Prison Key
+Ключ от темницы
 ###### End ######
 
 #### File 2206: it636 ####
-(DUMMY Item)
+(DUMMY　Item)
 ###### End ######
 
 #### File 2207: it637 ####
-(DUMMY Item)
+(DUMMY　Item)
 ###### End ######
 
 #### File 2208: it638 ####
-(DUMMY Item)
+(DUMMY　Item)
 ###### End ######
 
 #### File 2209: it639 ####
-(Seer's Focus)
+(Seer's　Focus)
 ###### End ######
 
 #### File 2210: it640 ####
-(Seer's Focus)
+(Seer's　Focus)
 ###### End ######
 
 #### File 2211: it641 ####
-Djinn Ring
+Кольцо ракшасы
 ###### End ######
 
 #### File 2212: it642 ####
-Lullaby Lyre
+Колдовская лира
 ###### End ######
 
 #### File 2213: it643 ####
-(DUMMY Fire)
+(DUMMY　Fire)
 ###### End ######
 
 #### File 2214: it644 ####
-(DUMMY Wind)
+(DUMMY　Wind)
 ###### End ######
 
 #### File 2215: it645 ####
-(DUMMY Wind)
+(DUMMY　Wind)
 ###### End ######
 
 #### File 2216: it646 ####
-(DUMMY Thunder)
+(DUMMY　Thunder)
 ###### End ######
 
 #### File 2217: it647 ####
-(DUMMY Item)
+(DUMMY　Item)
 ###### End ######
 
 #### File 2218: it648 ####
-(DUMMY Item)
+(DUMMY　Item)
 ###### End ######
 
 #### File 2219: it649 ####
-(DUMMY Item)
+(DUMMY　Item)
 ###### End ######
 
 #### File 2220: it650 ####
-(DUMMY Item)
+(DUMMY　Item)
 ###### End ######
 
 #### File 2221: it651 ####
-(DUMMY Item)
+(DUMMY　Item)
 ###### End ######
 
 #### File 2222: it652 ####
-(DUMMY Item)
+(DUMMY　Item)
 ###### End ######
 
 #### File 2223: it653 ####
-(DUMMY Item)
+(DUMMY　Item)
 ###### End ######
 
 #### File 2224: it654 ####
-(DUMMY Item)
+(DUMMY　Item)
 ###### End ######
 
 #### File 2225: it655 ####
-(DUMMY Item)
+(DUMMY　Item)
 ###### End ######
 
 #### File 2226: it656 ####
-(DUMMY Item)
+(DUMMY　Item)
 ###### End ######
 
 #### File 2227: it657 ####
-(DUMMY Item)
+(DUMMY　Item)
 ###### End ######
 
 #### File 2228: it658 ####
-(DUMMY Item)
+(DUMMY　Item)
 ###### End ######
 
 #### File 2229: it659 ####
-(DUMMY Item)
+(DUMMY　Item)
 ###### End ######
 
 #### File 2230: it660 ####
-(DUMMY Item)
+(DUMMY　Item)
 ###### End ######
 
 #### File 2231: it661 ####
-(DUMMY Item)
+(DUMMY　Item)
 ###### End ######
 
 #### File 2232: it662 ####
-(DUMMY Item)
+(DUMMY　Item)
 ###### End ######
 
 #### File 2233: bp000 ####
-Plains
+Равнина
 ###### End ######
 
 #### File 2234: bp001 ####
-Grass
+Трава
 ###### End ######
 
 #### File 2235: bp002 ####
-Wilds
+Дебри
 ###### End ######
 
 #### File 2236: bp003 ####
-Sand
+Песок
 ###### End ######
 
 #### File 2237: bp004 ####
-Forest
+Лес
 ###### End ######
 
 #### File 2238: bp005 ####
-Thicket
+Чаща
 ###### End ######
 
 #### File 2239: bp006 ####
-Mountains
+Горы
 ###### End ######
 
 #### File 2240: bp007 ####
-Peak
+Горный пик
 ###### End ######
 
 #### File 2241: bp008 ####
-River
+Река
 ###### End ######
 
 #### File 2242: bp009 ####
-Shoal
+Отмель
 ###### End ######
 
 #### File 2243: bp010 ####
-Water
+Вода
 ###### End ######
 
 #### File 2244: bp011 ####
@@ -8961,15 +8959,15 @@ Water
 ###### End ######
 
 #### File 2245: bp012 ####
-Cave
+Пещера
 ###### End ######
 
 #### File 2246: bp013 ####
-Cave Interior
+Грот
 ###### End ######
 
 #### File 2247: bp014 ####
-Flag
+Флаг
 ###### End ######
 
 #### File 2248: bp015 ####
@@ -8977,43 +8975,43 @@ Flag
 ###### End ######
 
 #### File 2249: bp016 ####
-Castle Walls
+Крепостная стена
 ###### End ######
 
 #### File 2250: bp017 ####
-Castle Walls
+Крепостная стена
 ###### End ######
 
 #### File 2251: bp018 ####
-City
+Город
 ###### End ######
 
 #### File 2252: bp019 ####
-Inner Wall
+Inner　Wall
 ###### End ######
 
 #### File 2253: bp020 ####
-Gate
+Врата
 ###### End ######
 
 #### File 2254: bp021 ####
-Fort
+Форт
 ###### End ######
 
 #### File 2255: bp022 ####
-Castle
+Замок
 ###### End ######
 
 #### File 2256: bp023 ####
-Ruins
+Руины
 ###### End ######
 
 #### File 2257: bp024 ####
-Bridge
+Мост
 ###### End ######
 
 #### File 2258: bp025 ####
-Drawbridge
+Разводной мост
 ###### End ######
 
 #### File 2259: bp026 ####
@@ -9021,19 +9019,19 @@ Drawbridge
 ###### End ######
 
 #### File 2260: bp027 ####
-Door
+Дверь
 ###### End ######
 
 #### File 2261: bp028 ####
-Stairs
+Ступени
 ###### End ######
 
 #### File 2262: bp029 ####
-Temple
+Храм
 ###### End ######
 
 #### File 2263: bp030 ####
-Inner Floor
+Inner　Floor
 ###### End ######
 
 #### File 2264: bp031 ####
@@ -9041,7 +9039,7 @@ Healstone
 ###### End ######
 
 #### File 2265: bp032 ####
-Throne
+Трон
 ###### End ######
 
 #### File 2266: bp033 ####
@@ -9049,43 +9047,43 @@ Throne
 ###### End ######
 
 #### File 2267: bp034 ####
-Barrier
+Барьер
 ###### End ######
 
 #### File 2268: bp035 ####
-Cliff
+Утёс
 ###### End ######
 
 #### File 2269: bp036 ####
-House
+Дом
 ###### End ######
 
 #### File 2270: bp037 ####
-Road
+Дорога
 ###### End ######
 
 #### File 2271: bp038 ####
-Beacon
+Маяк
 ###### End ######
 
 #### File 2272: bp039 ####
-Building
+Здание
 ###### End ######
 
 #### File 2273: bp040 ####
-Guard Tower
+Дозорная вышка
 ###### End ######
 
 #### File 2274: bp041 ####
-Outer Floor
+Outer　Floor
 ###### End ######
 
 #### File 2275: bp042 ####
-Iron Gate
+Железные врата
 ###### End ######
 
 #### File 2276: bp043 ####
-Iron Door
+Железная дверь
 ###### End ######
 
 #### File 2277: bp044 ####
@@ -9093,51 +9091,51 @@ Bulwark
 ###### End ######
 
 #### File 2278: bp045 ####
-Church
+Церковь
 ###### End ######
 
 #### File 2279: bp046 ####
-Shop
+Лавка
 ###### End ######
 
 #### File 2280: bp047 ####
-Inn
+Таверна
 ###### End ######
 
 #### File 2281: bp048 ####
-Snowy Road
+Заснеженная дорога
 ###### End ######
 
 #### File 2282: bp049 ####
-Snowy Plains
+Заснеженная равнина
 ###### End ######
 
 #### File 2283: bp050 ####
-Snowy Woods
+Заснеженный лес
 ###### End ######
 
 #### File 2284: bp051 ####
-Swamp
+Болото
 ###### End ######
 
 #### File 2285: bp052 ####
-Grove
+Роща
 ###### End ######
 
 #### File 2286: bp053 ####
-Prison
+Тюрьма
 ###### End ######
 
 #### File 2287: bp054 ####
-Abbey
+Аббатство
 ###### End ######
 
 #### File 2288: bp055 ####
-House
+Дом
 ###### End ######
 
 #### File 2289: bp056 ####
-Plains
+Равнины
 ###### End ######
 
 #### File 2290: bp057 ####
@@ -9145,7 +9143,7 @@ Door+
 ###### End ######
 
 #### File 2291: bp058 ####
-Road
+Дорога
 ###### End ######
 
 #### File 2292: bp059 ####
@@ -9169,31 +9167,31 @@ Healstone
 ###### End ######
 
 #### File 2297: move_type_01 ####
-Cav
+Кав.
 ###### End ######
 
 #### File 2298: move_type_02 ####
-LtCav
+Л.кав.
 ###### End ######
 
 #### File 2299: move_type_03 ####
-Fly
+Полёт
 ###### End ######
 
 #### File 2300: move_type_04 ####
-Knt
+Рыц.
 ###### End ######
 
 #### File 2301: move_type_05 ####
-Armor
+Латн.
 ###### End ######
 
 #### File 2302: move_type_06 ####
-Inf
+Пех.
 ###### End ######
 
 #### File 2303: move_type_07 ####
-Thief
+Вор
 ###### End ######
 
 #### File 2304: move_type_08 ####
@@ -9201,11 +9199,11 @@ Comm
 ###### End ######
 
 #### File 2305: move_type_09 ####
-Spec
+Спец.
 ###### End ######
 
 #### File 2306: move_type_10 ####
-Snowy
+Снег
 ###### End ######
 
 #### File 2307: move_type_11 ####
@@ -9213,11 +9211,11 @@ Cler+
 ###### End ######
 
 #### File 2308: move_type_12 ####
-LtInf
+Л.пех.
 ###### End ######
 
 #### File 2309: move_type_13 ####
-Cler
+Свящ.
 ###### End ######
 
 #### File 2310: move_type_14 ####
@@ -9225,31 +9223,31 @@ EX
 ###### End ######
 
 #### File 2311: st001 ####
-Sex
+Пол
 ###### End ######
 
 #### File 2312: st002 ####
-Age
+Возраст
 ###### End ######
 
 #### File 2313: st003 ####
-yrs.
+лет
 ###### End ######
 
 #### File 2314: st004 ####
-Job
+Профессия
 ###### End ######
 
 #### File 2315: st005 ####
-Home
+Дом
 ###### End ######
 
 #### File 2316: st006 ####
-Family
+Семья
 ###### End ######
 
 #### File 2317: st007 ####
-Cost
+Цена
 ###### End ######
 
 #### File 2318: st008 ####
@@ -9261,11 +9259,11 @@ Person
 ###### End ######
 
 #### File 2320: st010 ####
-Male
+Мужчина
 ###### End ######
 
 #### File 2321: st011 ####
-Female
+Женщина
 ###### End ######
 
 #### File 2322: st012 ####
@@ -9285,35 +9283,35 @@ Wife
 ###### End ######
 
 #### File 2326: st016 ####
-Elder Brother
+Elder　Brother
 ###### End ######
 
 #### File 2327: st017 ####
-Younger Brother
+Younger　Brother
 ###### End ######
 
 #### File 2328: st018 ####
-Elder Sister
+Elder　Sister
 ###### End ######
 
 #### File 2329: st019 ####
-Younger Sister
+Younger　Sister
 ###### End ######
 
 #### File 2330: st028 ####
-Class
+Класс
 ###### End ######
 
 #### File 2331: st029 ####
-Name
+Имя
 ###### End ######
 
 #### File 2332: st030 ####
-Active
+В строю
 ###### End ######
 
 #### File 2333: st031 ####
-Crippled
+Травмирован(а)
 ###### End ######
 
 #### File 2334: st041 ####
@@ -9321,27 +9319,27 @@ Output
 ###### End ######
 
 #### File 2335: st042 ####
-Stock
+Запас
 ###### End ######
 
 #### File 2336: st043 ####
-No. Citizen
+No.　Житель
 ###### End ######
 
 #### File 2337: st044 ####
-Armorer
+Оружейник
 ###### End ######
 
 #### File 2338: st045 ####
-Vendor
+Торговец
 ###### End ######
 
 #### File 2339: st046 ####
-Abbey
+Аббатство
 ###### End ######
 
 #### File 2340: st047 ####
-Place
+Дворец
 ###### End ######
 
 #### File 2341: st048 ####
@@ -9353,7 +9351,7 @@ Age
 ###### End ######
 
 #### File 2343: st050 ####
-Name
+Имя
 ###### End ######
 
 #### File 2344: st051 ####
@@ -9385,323 +9383,323 @@ Revenue
 ###### End ######
 
 #### File 2351: st060 ####
-Total Map Config
+Total　Map　Config
 ###### End ######
 
 #### File 2352: st061 ####
-Battle Map Config
+Battle　Map　Config
 ###### End ######
 
 #### File 2353: st062 ####
-Game Speed
+Скорость игры
 ###### End ######
 
 #### File 2354: st063 ####
-Sound Config
+Настройки звука
 ###### End ######
 
 #### File 2355: st064 ####
-Other Config
+Прочие настройки
 ###### End ######
 
 #### File 2356: st065 ####
-Show Battle Animations
+Показывать анимации боя
 ###### End ######
 
 #### File 2357: st066 ####
-All
+Все
 ###### End ######
 
 #### File 2358: st067 ####
-Some
+Особые
 ###### End ######
 
 #### File 2359: st068 ####
-Map Only
+Нет
 ###### End ######
 
 #### File 2360: st069 ####
-Support Off
+Кроме поддержки
 ###### End ######
 
 #### File 2361: st070 ####
-Show Grid
+Вывести сетку
 ###### End ######
 
 #### File 2362: st071 ####
-On
+Вкл.
 ###### End ######
 
 #### File 2363: st072 ####
-Off
+Выкл.
 ###### End ######
 
 #### File 2364: st073 ####
-Unit Focus
+Фокус на юните
 ###### End ######
 
 #### File 2365: st074 ####
-Leader
+Лидер
 ###### End ######
 
 #### File 2366: st075 ####
-Previous
+Предыдущий
 ###### End ######
 
 #### File 2367: st076 ####
-Cursor Movement
+Ограничение движения курсора
 ###### End ######
 
 #### File 2368: st077 ####
-Free
+Нет
 ###### End ######
 
 #### File 2369: st078 ####
-Limit
+Да
 ###### End ######
 
 #### File 2370: st079 ####
-Terrain Indicator
+Индикатор местности
 ###### End ######
 
 #### File 2371: st080 ####
-Turn Indicator
+Индикатор хода
 ###### End ######
 
 #### File 2372: st081 ####
-Screen Flickering
+Мерцание экрана
 ###### End ######
 
 #### File 2373: st082 ####
-Screen Adjustment
+Настройка экрана
 ###### End ######
 
 #### File 2374: st083 ####
-Music Volume
+Громкость музыки
 ###### End ######
 
 #### File 2375: st084 ####
-Sound Effect Volume
+Громкость звуковых эффектов
 ###### End ######
 
 #### File 2376: st085 ####
-Movement Speed
+Скорость перемещения
 ###### End ######
 
 #### File 2377: st086 ####
-Message Auto-Scroll
+Message　Auto-Scroll
 ###### End ######
 
 #### File 2378: st087 ####
-Normal
+Норма
 ###### End ######
 
 #### File 2379: st088 ####
-Fast
+Быстр.
 ###### End ######
 
 #### File 2380: st089 ####
-Fast
+Быстр.
 ###### End ######
 
 #### File 2381: st090 ####
-Defaults
+Стандарт
 ###### End ######
 
 #### File 2382: st091 ####
-On
+Вкл.
 ###### End ######
 
 #### File 2383: st092 ####
-Off
+Выкл.
 ###### End ######
 
 #### File 2384: st093 ####
-Show Attack Range
+Показать дальность атаки
 ###### End ######
 
 #### File 2385: st094 ####
-Help Messages
+Справочные сообщения
 ###### End ######
 
 #### File 2386: st095 ####
-Not in Menus
+Не в меню
 ###### End ######
 
 #### File 2387: st096 ####
-Audio Output
+Вывод звука
 ###### End ######
 
 #### File 2388: st097 ####
-Stereo
+Стерео
 ###### End ######
 
 #### File 2389: st098 ####
-Mono
+Моно
 ###### End ######
 
 #### File 2390: st099 ####
-HUD 1
+HUD　1
 ###### End ######
 
 #### File 2391: st100 ####
-Controls
+Управление
 ###### End ######
 
 #### File 2392: st101 ####
-Sound
+Звук
 ###### End ######
 
 #### File 2393: st102 ####
-Other
+Прочее
 ###### End ######
 
 #### File 2394: st103 ####
-Vibrate
+Вибрация
 ###### End ######
 
 #### File 2395: st104 ####
-Unit Select
+Выбор юнита
 ###### End ######
 
 #### File 2396: st105 ####
-Mode 1
+Режим 1
 ###### End ######
 
 #### File 2397: st106 ####
-Mode 2
+Режим 2
 ###### End ######
 
 #### File 2398: st107 ####
-Mode 3
+Режим 3
 ###### End ######
 
 #### File 2399: st108 ####
-Slow
+Медлено
 ###### End ######
 
 #### File 2400: st109 ####
-CPU Cursor
+CPU　курсор
 ###### End ######
 
 #### File 2401: st110 ####
-Show HP in Battle
+Показывать ОЗ в бою
 ###### End ######
 
 #### File 2402: st111 ####
-Combat Forecast
+Прогноз боя
 ###### End ######
 
 #### File 2403: st112 ####
-Show Turn Order
+Показать порядок ходов
 ###### End ######
 
 #### File 2404: st113 ####
-HUD 2
+HUD　2
 ###### End ######
 
 #### File 2405: st114 ####
-Unmoved Unit Warning
+Предупреждение о неходивших юнитах
 ###### End ######
 
 #### File 2406: st115 ####
-Movement Paths
+Пути передвижения
 ###### End ######
 
 #### File 2407: st116 ####
-Affiliation Markers
+Цвета отрядов
 ###### End ######
 
 #### File 2408: st117 ####
-Fast Enemy
+Быстр. враг
 ###### End ######
 
 #### File 2409: st118 ####
-Show Staff/Skill Range
+Дальность посохов/умений
 ###### End ######
 
 #### File 2410: st119 ####
-by HP
+по ОЗ
 ###### End ######
 
 #### File 2411: st120 ####
-Narvia
+Нарвия
 ###### End ######
 
 #### File 2412: st121 ####
-L1/R1 Target
+L1/R1　цель
 ###### End ######
 
 #### File 2413: st122 ####
-Up/Down Target
+Up/Down　цель
 ###### End ######
 
 #### File 2414: st123 ####
-Mercenary
+Наёмник
 ###### End ######
 
 #### File 2415: st124 ####
-Citizen
+Житель
 ###### End ######
 
 #### File 2416: st125 ####
-Location
+Локация
 ###### End ######
 
 #### File 2417: st126 ####
-Standby Warning
+Предупреждение о режиме ожидания
 ###### End ######
 
 #### File 2418: st127 ####
-Pause
+Пауза
 ###### End ######
 
 #### File 2419: st128 ####
-Unit Info
+Сведения о юните
 ###### End ######
 
 #### File 2420: st129 ####
-All
+Всё
 ###### End ######
 
 #### File 2421: st130 ####
-Player Turn
+Ход игрока
 ###### End ######
 
 #### File 2422: st131 ####
-Sharp
+Резко
 ###### End ######
 
 #### File 2423: st132 ####
-Soft
+Мягко
 ###### End ######
 
 #### File 2424: st133 ####
-Mercenary Warning
+Предупреждения наёмников
 ###### End ######
 
 #### File 2425: st134 ####
-Message Speed
+Скорость сообщений
 ###### End ######
 
 #### File 2426: st135 ####
-Slow
+Медл.
 ###### End ######
 
 #### File 2427: st136 ####
-Close Settings
+Закрыть настройки
 ###### End ######
 
 #### File 2428: st137 ####
-Animate
+Анимировать
 ###### End ######
 
 #### File 2429: st138 ####
-Map Battle
+Карта сражения
 ###### End ######
 
 #### File 2430: st139 ####
-Info
+Инфо
 ###### End ######
 
 #### File 2431: st200 ####
@@ -9721,47 +9719,47 @@ Lord-Enemy
 ###### End ######
 
 #### File 2435: st250 ####
-Type
+Тип
 ###### End ######
 
 #### File 2436: st251 ####
-Items
+Предметы
 ###### End ######
 
 #### File 2437: st252 ####
-Price
+Цена
 ###### End ######
 
 #### File 2438: st253 ####
-More Info
+More　Info
 ###### End ######
 
 #### File 2439: st260 ####
-Product
+Заказ
 ###### End ######
 
 #### File 2440: st261 ####
-Materials
+Материалы
 ###### End ######
 
 #### File 2441: st262 ####
-Material 1
+Материал　1
 ###### End ######
 
 #### File 2442: st263 ####
-Material 2
+Материал　2
 ###### End ######
 
 #### File 2443: st264 ####
-Material 3
+Материал　3
 ###### End ######
 
 #### File 2444: st265 ####
-Material 4
+Материал　4
 ###### End ######
 
 #### File 2445: st300 ####
-Location
+Локация
 ###### End ######
 
 #### File 2446: st301 ####
@@ -9773,15 +9771,15 @@ Kana
 ###### End ######
 
 #### File 2448: st303 ####
-Stamina
+Выносливость
 ###### End ######
 
 #### File 2449: st304 ####
-Weapon
+Оружие
 ###### End ######
 
 #### File 2450: st305 ####
-Cost
+Цена
 ###### End ######
 
 #### File 2451: st306 ####
@@ -9789,11 +9787,11 @@ Corps
 ###### End ######
 
 #### File 2452: st307 ####
-Level
+Уровень
 ###### End ######
 
 #### File 2453: st308 ####
-Age
+Возраст
 ###### End ######
 
 #### File 2454: st309 ####
@@ -9809,7 +9807,7 @@ Tax
 ###### End ######
 
 #### File 2457: st350 ####
-Hiring Fee
+Hiring　Fee
 ###### End ######
 
 #### File 2458: st351 ####
@@ -9817,23 +9815,23 @@ Deployment
 ###### End ######
 
 #### File 2459: st352 ####
-Sword Mount
+Парадный клинок
 ###### End ######
 
 #### File 2460: st353 ####
-Tiger Carpet
+Тигровый ковёр
 ###### End ######
 
 #### File 2461: st354 ####
-Porcelain Vase
+Фарфоровая ваза
 ###### End ######
 
 #### File 2462: st355 ####
-Deer Mount
+Охотничий трофей
 ###### End ######
 
 #### File 2463: st356 ####
-Coat of Arms
+Гербовый щит
 ###### End ######
 
 #### File 2464: st357 ####
@@ -9841,51 +9839,51 @@ EX
 ###### End ######
 
 #### File 2465: st358 ####
-Coffer
+Ларец
 ###### End ######
 
 #### File 2466: st359 ####
-Tapestry
+Гобелен
 ###### End ######
 
 #### File 2467: st360 ####
-Bird Statue
+Статуэтка птицы
 ###### End ######
 
 #### File 2468: st361 ####
-Art: "Revival"
+Картина:　"Возрождение"
 ###### End ######
 
 #### File 2469: st362 ####
-Goddess Statue
+Статуя Богини
 ###### End ######
 
 #### File 2470: st363 ####
-Treasure Chest
+Сундук
 ###### End ######
 
 #### File 2471: st364 ####
-Art: "Hope"
+Картина:　"Надежда"
 ###### End ######
 
 #### File 2472: st365 ####
-Luxury Bed
+Роскошная кровать
 ###### End ######
 
 #### File 2473: st370 ####
-Continue
+Продолжить
 ###### End ######
 
 #### File 2474: st371 ####
-Current Funds
+Текущие средства
 ###### End ######
 
 #### File 2475: st372 ####
-Sale Total
+Сумма сделки
 ###### End ######
 
 #### File 2476: st373 ####
-Leftover Funds
+Остаток средств
 ###### End ######
 
 #### File 2477: st374 ####
@@ -9893,159 +9891,159 @@ Leftover Funds
 ###### End ######
 
 #### File 2478: st375 ####
-Crippled
+Увечье
 ###### End ######
 
 #### File 2479: st381 ####
-Owner
+Владелец
 ###### End ######
 
 #### File 2480: st382 ####
-Type
+Тип
 ###### End ######
 
 #### File 2481: st383 ####
-New
+Новый
 ###### End ######
 
 #### File 2482: st384 ####
-Name
+Название
 ###### End ######
 
 #### File 2483: st385 ####
-Give Item
+Передать
 ###### End ######
 
 #### File 2484: st386 ####
-View Item
+Осмотреть
 ###### End ######
 
 #### File 2485: st400 ####
-Buy
+Купить
 ###### End ######
 
 #### File 2486: st401 ####
-Sell
+Продать
 ###### End ######
 
 #### File 2487: st402 ####
-End
+Закончить
 ###### End ######
 
 #### File 2488: st403 ####
-Give
+Передать
 ###### End ######
 
 #### File 2489: st404 ####
-Withdraw
+Отступить
 ###### End ######
 
 #### File 2490: sort_baikyaku ####
-Sell Off
+Продать
 ###### End ######
 
 #### File 2491: sort_owner ####
-Owner
+Владелец
 ###### End ######
 
 #### File 2492: sort_itemtype ####
-Type
+Тип
 ###### End ######
 
 #### File 2493: sort_itemprice ####
-Price
+Цена
 ###### End ######
 
 #### File 2494: sort_itemendur ####
-Durability
+Прочность
 ###### End ######
 
 #### File 2495: sort_item_new ####
-New Items
+Новинки
 ###### End ######
 
 #### File 2496: st410 ####
-Knife and Sword Seller
+Торговец клинками
 ###### End ######
 
 #### File 2497: st411 ####
-Shield Seller
+Торговка щитами
 ###### End ######
 
 #### File 2498: st412 ####
-Spear Seller
+Торговец копьями
 ###### End ######
 
 #### File 2499: st413 ####
-Axe Seller
+Торговец топорами
 ###### End ######
 
 #### File 2500: st414 ####
-Shield Seller
+Торговец щитами
 ###### End ######
 
 #### File 2501: st415 ####
-Item Seller
+Торговец снадобьями
 ###### End ######
 
 #### File 2502: st416 ####
-Light Magic Seller
+Торговка магическими сферами
 ###### End ######
 
 #### File 2503: st417 ####
-Item Seller
+Торговец снадобьями
 ###### End ######
 
 #### File 2504: st418 ####
-Receptionist
+Распорядитель
 ###### End ######
 
 #### File 2505: st419 ####
-Bounty Desk
+Писарь
 ###### End ######
 
 #### File 2506: st420 ####
-Hostess
+Трактирщица
 ###### End ######
 
 #### File 2507: st421 ####
-Waiter
+Подавальщица
 ###### End ######
 
 #### File 2508: st422 ####
-Barkeep
+Кабатчик
 ###### End ######
 
 #### File 2509: st423 ####
-Secretary
+Секретарь
 ###### End ######
 
 #### File 2510: st424 ####
-Mercenary
+Наёмник
 ###### End ######
 
 #### File 2511: st425 ####
-Warden
+Блюститель
 ###### End ######
 
 #### File 2512: st426 ####
-Jailor
+Тюремщик
 ###### End ######
 
 #### File 2513: st427 ####
-Alchemist
+Алхимик
 ###### End ######
 
 #### File 2514: st428 ####
-Blacksmith
+Кузнец
 ###### End ######
 
 #### File 2515: st429 ####
-Engineer
+Инженер
 ###### End ######
 
 #### File 2516: st430 ####
-Stableman
+Конюший
 ###### End ######
 
 #### File 2517: st431 ####
@@ -10069,43 +10067,43 @@ Shield-Worker
 ###### End ######
 
 #### File 2522: st436 ####
-Loan Shark
+Ростовщик
 ###### End ######
 
 #### File 2523: st437 ####
-Bow Seller
+Торговец луками
 ###### End ######
 
 #### File 2524: st438 ####
-Arrow Seller
+Торговка стрелами
 ###### End ######
 
 #### File 2525: st439 ####
-Priestess
+Монахиня
 ###### End ######
 
 #### File 2526: st440 ####
-Adjutant
+Адъютант
 ###### End ######
 
 #### File 2527: st441 ####
-Furniture Store
+Торговец утварью
 ###### End ######
 
 #### File 2528: st442 ####
-Maid
+Горничная
 ###### End ######
 
 #### File 2529: st443 ####
-Material Shop
+Торговец припасами
 ###### End ######
 
 #### File 2530: st444 ####
-Student
+Книжник
 ###### End ######
 
 #### File 2531: st450 ####
-Unit Search
+Поиск бойца
 ###### End ######
 
 #### File 2532: st451 ####
@@ -10113,19 +10111,19 @@ Sort
 ###### End ######
 
 #### File 2533: st480 ####
-Skill
+Навык
 ###### End ######
 
 #### File 2534: st481 ####
-Skill
+Навык
 ###### End ######
 
 #### File 2535: st500 ####
-Bag Contents
+Содержимое сумки
 ###### End ######
 
 #### File 2536: st501 ####
-Item Synthesis
+Item　Synthesis
 ###### End ######
 
 #### File 2537: st503 ####
@@ -10133,11 +10131,11 @@ Synthesize
 ###### End ######
 
 #### File 2538: st504 ####
-Cancel
+Отмена
 ###### End ######
 
 #### File 2539: st505 ####
-Repair Rate
+Repair　Rate
 ###### End ######
 
 #### File 2540: st506 ####
@@ -10149,11 +10147,11 @@ Place:
 ###### End ######
 
 #### File 2542: st508 ####
-Deploy Map:
+Deploy　Map:
 ###### End ######
 
 #### File 2543: st509 ####
-Deploy Task
+Deploy　Task
 ###### End ######
 
 #### File 2544: st510 ####
@@ -10161,7 +10159,7 @@ Mission
 ###### End ######
 
 #### File 2545: st511 ####
-Mission Info
+Mission　Info
 ###### End ######
 
 #### File 2546: st512 ####
@@ -10177,7 +10175,7 @@ After
 ###### End ######
 
 #### File 2549: st515 ####
-Until Ch.
+Until　Ch.
 ###### End ######
 
 #### File 2550: st516 ####
@@ -10205,7 +10203,7 @@ Units:
 ###### End ######
 
 #### File 2556: st522 ####
-To Prep Screen
+To　Prep　Screen
 ###### End ######
 
 #### File 2557: st600 ####
@@ -10229,143 +10227,143 @@ Shield-maker
 ###### End ######
 
 #### File 2562: st605 ####
-Item Master
+Item　Master
 ###### End ######
 
 #### File 2563: st606 ####
-Apothecary
+Травник
 ###### End ######
 
 #### File 2564: st610 ####
-Knf Seller
+Knf　Seller
 ###### End ######
 
 #### File 2565: st611 ####
-Clerk: Swords
+Лавка:　Мечи
 ###### End ######
 
 #### File 2566: st612 ####
-Clerk: Spears
+Лавка:　Копья
 ###### End ######
 
 #### File 2567: st613 ####
-Clerk: Axes
+Лавка:　Топоры
 ###### End ######
 
 #### File 2568: st614 ####
-Clerk: Bows
+Лавка:　Луки
 ###### End ######
 
 #### File 2569: st615 ####
-Clerk: Arrows
+Лавка:　Стрелы
 ###### End ######
 
 #### File 2570: st616 ####
-Clerk: Shields
+Лавка:　Щиты
 ###### End ######
 
 #### File 2571: st617 ####
-Orb Market
+Торговец сферами
 ###### End ######
 
 #### File 2572: st618 ####
-Clerk: Items
+Лавка:　Припасы
 ###### End ######
 
 #### File 2573: st619 ####
-Horse Market
+Конный рынок
 ###### End ######
 
 #### File 2574: st620 ####
-Horse Cost
+Стоимость коня
 ###### End ######
 
 #### File 2575: st621 ####
-Metal Trader
+Торговец рудой
 ###### End ######
 
 #### File 2576: st622 ####
-Valuables Trader
+Торговец ценностями
 ###### End ######
 
 #### File 2577: st623 ####
-Raw Materials Trader
+Торговец сырьём
 ###### End ######
 
 #### File 2578: st624 ####
-Refined Materials Trader
+Refined　Materials　Trader
 ###### End ######
 
 #### File 2579: st625 ####
-Horse Trader
+Торговец лошадьми
 ###### End ######
 
 #### File 2580: st801 ####
-Their Possessions:
+Their　Possessions:
 ###### End ######
 
 #### File 2581: st802 ####
-Our Possessions:
+Our　Possessions:
 ###### End ######
 
 #### File 2582: st803 ####
-Funds
+Средства
 ###### End ######
 
 #### File 2583: st804 ####
-Funds
+Средства
 ###### End ######
 
 #### File 2584: st811 ####
-Memory Card Slot 1
+Карта памяти. Слот 1
 ###### End ######
 
 #### File 2585: st812 ####
-Memory Card Slot 2
+Карта памяти. Слот 2
 ###### End ######
 
 #### File 2586: st813 ####
-Funds
+Средства
 ###### End ######
 
 #### File 2587: st814 ####
-Unit
+Размер отряда
 ###### End ######
 
 #### File 2588: st815 ####
-Turn
+Ход
 ###### End ######
 
 #### File 2589: st816 ####
-Berwick Saga (A)
+Berwick　Saga　(A)
 ###### End ######
 
 #### File 2590: st817 ####
-Berwick Saga (B)
+Berwick　Saga　(B)
 ###### End ######
 
 #### File 2591: st818 ####
-Berwick Saga (C)
+Berwick　Saga　(C)
 ###### End ######
 
 #### File 2592: st819 ####
-Berwick Saga (D)
+Berwick　Saga　(D)
 ###### End ######
 
 #### File 2593: st820 ####
-Most Recent Data
+Most　Recent　Data
 ###### End ######
 
 #### File 2594: st821 ####
-Decide Now
+Decide　Now
 ###### End ######
 
 #### File 2595: st822 ####
-Don't Promote
+Don't　Promote
 ###### End ######
 
 #### File 2596: st823 ####
-Back to List
+Back　to　List
 ###### End ######
 
 #### File 2597: st841 ####
@@ -10381,27 +10379,27 @@ Clear
 ###### End ######
 
 #### File 2600: st844 ####
-(Suspend Data)
+(Временное сохранение)
 ###### End ######
 
 #### File 2601: st845 ####
--New File-
+-Новые данные-
 ###### End ######
 
 #### File 2602: st846 ####
-(Corrupt File)
+(Данные повреждены)
 ###### End ######
 
 #### File 2603: st847 ####
-(Unused File)
+(Нет данных)
 ###### End ######
 
 #### File 2604: st848 ####
-(Checking...)
+(Проверка...)
 ###### End ######
 
 #### File 2605: st849 ####
-[Suspend]
+Временный
 ###### End ######
 
 #### File 2607: st851 ####
@@ -10409,19 +10407,19 @@ Preparation
 ###### End ######
 
 #### File 2608: st852 ####
-Quest Prep
+Quest　Prep
 ###### End ######
 
 #### File 2610: st854 ####
-Quest Clear
+Quest　Clear
 ###### End ######
 
 #### File 2611: st855 ####
-Ch.
+Гл.
 ###### End ######
 
 #### File 2612: st856 ####
-Office
+Кабинет
 ###### End ######
 
 #### File 2613: st857 ####
@@ -10441,43 +10439,43 @@ Request
 ###### End ######
 
 #### File 2617: st861 ####
- 
+　
 ###### End ######
 
 #### File 2618: st862 ####
-Office
+Кабинет
 ###### End ######
 
 #### File 2619: st863 ####
-Office
+Кабинет
 ###### End ######
 
 #### File 2620: st864 ####
-Suspend Data
+Временное сохранение
 ###### End ######
 
 #### File 2621: item_e100_61 ####
-New items will rarely break.
+В идеальном состоянии.
 ###### End ######
 
 #### File 2622: item_e60_41 ####
-Only slightly damaged.
+Низкий шанс поломки.
 ###### End ######
 
 #### File 2623: item_e40_21 ####
-Somewhat damaged.
+Средний шанс поломки.
 ###### End ######
 
 #### File 2624: item_e20_1 ####
-Quite damaged.
+Высокий шанс поломки.
 ###### End ######
 
-#### File 2625: item_e0 ####
-On the verge of breaking.
+#### File 2625: item_broken ####
+Сломано.
 ###### End ######
 
-#### File 2626: item_broken ####
-Broken and unusable.
+#### File 2626: item_e0 ####
+На грани поломки.
 ###### End ######
 
 #### File 2627: st999 ####
@@ -10496,1391 +10494,1391 @@ HA
 WO
 ###### End ######
 
-#### File 2631: se_to ####
- and 
+#### File 2631: itemget ####
+　получено!
 ###### End ######
 
-#### File 2632: itemget ####
- obtained!
+#### File 2632: passitem ####
+　передано!
 ###### End ######
 
-#### File 2633: passitem ####
- was given!
+#### File 2633: se_to ####
+　и　
 ###### End ######
 
 #### File 2634: item_steal ####
- stolen!
+　украдено!
 ###### End ######
 
 #### File 2635: item_stolen ####
- was stolen!
+　похищается!
 ###### End ######
 
-#### File 2636: itembrk ####
- broke!
+#### File 2636: capture ####
+　попадает в плен!
 ###### End ######
 
-#### File 2637: itemuse ####
- used.
+#### File 2637: itembrk ####
+　ломается!
 ###### End ######
 
-#### File 2638: capture ####
- was captured!
+#### File 2638: itemuse ####
+　используется.
 ###### End ######
 
-#### File 2639: rescue ####
- was rescued!
+#### File 2639: kyujo ####
+　was　aided!
 ###### End ######
 
-#### File 2640: kyujo ####
- was aided!
+#### File 2640: rescue ####
+　вызволяется из плена!
 ###### End ######
 
 #### File 2641: tyohit ####
- was provoked!
+　поддаётся на провокацию!
 ###### End ######
 
 #### File 2642: tyomiss ####
- wasn't provoked!
+　не поддаётся на провокацию!
 ###### End ######
 
 #### File 2643: ikakuhit ####
- was intimidated!
+　пугается!
 ###### End ######
 
-#### File 2644: ikakumiss ####
- wasn't intimidated!
+#### File 2644: captured ####
+　попадает в плен!
 ###### End ######
 
-#### File 2645: surrend ####
- surrendered!
+#### File 2645: ikakumiss ####
+　не поддаётся страху!
 ###### End ######
 
-#### File 2646: captured ####
- was captured!
+#### File 2646: surrend ####
+　сдаётся в плен!
 ###### End ######
 
 #### File 2647: antidote ####
- recovered from poison.
+　исцеляется от яда.
 ###### End ######
 
 #### File 2648: recover_injury ####
- recovered from crippling!
+　исцеляется от увечья!
 ###### End ######
 
 #### File 2649: get_skill ####
- skill was learned!
+　обучается навыку!
 ###### End ######
 
 #### File 2650: senrihin ####
-Spoils
+Трофей
 ###### End ######
 
 #### File 2651: shildbrk ####
-Shield broke!
+Щит раскалывается!
 ###### End ######
 
 #### File 2652: hoursebrk ####
-Horse was slain!
+Лошадь погибает!
 ###### End ######
 
-#### File 2653: pegasusbrk ####
-Pegasus was slain!
+#### File 2653: dragonbrk ####
+Виверна　погибает!
 ###### End ######
 
-#### File 2654: dragonbrk ####
-Wyvern was slain!
+#### File 2654: pegasusbrk ####
+Пегас погибает!
 ###### End ######
 
 #### File 2655: get_gold ####
- denarii obtained!
+　динариев получено!
 ###### End ######
 
 #### File 2656: plunder_gold ####
- denarii pilfered!
+　динариев украдено!
 ###### End ######
 
 #### File 2657: rodfail ####
- was ineffective!
+　не возымело действия!
 ###### End ######
 
 #### File 2658: param_up ####
- point increase!
+　point　increase!
 ###### End ######
 
 #### File 2659: repare_ok ####
- was successfully repaired!
+　отремонтировано!
 ###### End ######
 
 #### File 2660: wakeup ####
- woke up!
+　просыпается!
 ###### End ######
 
-#### File 2661: sleep ####
- fell asleep!
+#### File 2661: recover_confusion ####
+　приходит в себя!
 ###### End ######
 
-#### File 2662: recover_confusion ####
- is no longer confused!
+#### File 2662: sleep ####
+　засыпает!
 ###### End ######
 
 #### File 2663: recover_kyouran ####
- is no longer berserk!
+　укрощает свою ярость!
 ###### End ######
 
-#### File 2664: recover_minjury ####
- recovered from injury!
+#### File 2664: param_mhp ####
+Макс. ОЗ
 ###### End ######
 
-#### File 2665: param_mhp ####
-Max HP
+#### File 2665: param_pow ####
+Сил
 ###### End ######
 
-#### File 2666: param_pow ####
-Str
+#### File 2666: recover_minjury ####
+　оправляется от раны!
 ###### End ######
 
 #### File 2667: param_def ####
-Def
+Защ
 ###### End ######
 
 #### File 2668: param_spd ####
-Spd
+Лвк
 ###### End ######
 
 #### File 2669: param_mag ####
-Mag
+Маг
 ###### End ######
 
 #### File 2670: param_maxlp ####
-Max Life
+Макс. здоровье
 ###### End ######
 
-#### File 2671: repare_item ####
- was repaired.
+#### File 2671: get_horse ####
+　обзаводится конём!
 ###### End ######
 
-#### File 2672: get_horse ####
- obtained a horse!
+#### File 2672: repare_item ####
+　отремонтировано.
 ###### End ######
 
 #### File 2673: no_getitem ####
- could not find anything!
+　ничего не находит!
 ###### End ######
 
 #### File 2674: item_erase_effect ####
-'s effect wore off.
+ развеивается.
 ###### End ######
 
 #### File 2675: item_found ####
- was found!
+　получено!
 ###### End ######
 
 #### File 2676: important_item ####
-Key Item: 
+Ключевой предмет:　
 ###### End ######
 
 #### File 2677: escape_unit ####
- retreated.
+　отступает.
 ###### End ######
 
 #### File 2678: invisi_unit ####
- disappeared.
+　исчезает.
 ###### End ######
 
-#### File 2679: turn_off_inv ####
-'s Vanishstone wore off.
+#### File 2679: classchange ####
+　promotion　achieved!
 ###### End ######
 
-#### File 2680: classchange ####
- promotion achieved!
+#### File 2680: runaway ####
+　убегает!
 ###### End ######
 
-#### File 2681: runaway ####
- fled!
+#### File 2681: turn_off_inv ####
+ Камня-невидимки　развеивается.
 ###### End ######
 
 #### File 2682: horsechange ####
- switched horses!
+　обменялись конями!
 ###### End ######
 
 #### File 2683: open_ribon_box ####
-Opened the box.
+Вскрывает сундук.
 ###### End ######
 
-#### File 2684: itembrk2 ####
- broke.
+#### File 2684: book_01 ####
+Книга 1
 ###### End ######
 
-#### File 2685: rodfail2 ####
- was silenced!
+#### File 2685: itembrk2 ####
+　ломается.
 ###### End ######
 
-#### File 2686: book_01 ####
-Book 1
+#### File 2686: rodfail2 ####
+　лишается голоса!
 ###### End ######
 
 #### File 2687: book_02 ####
-Book 2
+Книга 2
 ###### End ######
 
 #### File 2688: food_eff_hp1 ####
-HP
+ОЗ
 ###### End ######
 
 #### File 2689: food_eff_hp2 ####
- rose!
+　rose!
 ###### End ######
 
 #### File 2690: food_eff_hp3 ####
- fell!
+　fell!
 ###### End ######
 
 #### File 2691: food_eff_1 ####
-Experience Rate
+Experience　Rate
 ###### End ######
 
 #### File 2692: food_eff_2 ####
-Avoid
+Уворот
 ###### End ######
 
 #### File 2693: food_eff_3 ####
-Crippled Movement
+Crippled　Movement
 ###### End ######
 
 #### File 2694: food_eff_4 ####
-Sleep Recovery Rate
+Сопротивление сну
 ###### End ######
 
 #### File 2695: food_eff_5 ####
-Confusion Recovery Rate
+Сопротивление замешательству
 ###### End ######
 
 #### File 2696: food_eff_6 ####
-Crit Dodge Rate
+Сопротивление крит. атакам
 ###### End ######
 
 #### File 2697: food_eff_7 ####
-Crit
+Крит. шанс
 ###### End ######
 
 #### File 2698: food_eff_8 ####
-Hit
+Точность
 ###### End ######
 
 #### File 2699: food_eff_9 ####
-Counter skill
+Навык "Контратака"
 ###### End ######
 
 #### File 2700: food_eff_10 ####
-武器破損率減少
+<558><651><332><736><698><782><279>
 ###### End ######
 
 #### File 2701: food_eff_11 ####
-武器消耗率減少
+<558><651><416><783><698><782><279>
 ###### End ######
 
 #### File 2702: food_eff_12 ####
-スキル不足武器補正
+a<125>f<552><646><558><651><203><324>
 ###### End ######
 
 #### File 2703: food_eff_13 ####
-魔法ダメージダウン
+<344><784>x:fff
 ###### End ######
 
 #### File 2704: food_eff_14 ####
-盾発動率補正
+<333><751>E<698><203><324>
 ###### End ######
 
 #### File 2705: food_eff_15 ####
-魔法回復量増加
+<344><784><512><513><555><142><785>
 ###### End ######
 
 #### File 2706: food_eff_16 ####
-戦闘不能確率減少
+<319>B<552><553><627><698><782><279>
 ###### End ######
 
 #### File 2707: food_eff_17 ####
-毒無効
+<376><405><620>
 ###### End ######
 
 #### File 2708: food_eff_18 ####
-混乱無効
+<778><779><405><620>
 ###### End ######
 
 #### File 2709: food_eff_19 ####
-睡眠無効
+<777><375><405><620>
 ###### End ######
 
 #### File 2710: food_eff_20 ####
-筋力が
+<411><385><250>
 ###### End ######
 
 #### File 2711: food_eff_21 ####
-俊敏が
+<383><384><250>
 ###### End ######
 
 #### File 2712: food_eff_22 ####
-精神が
+<379>x<250>
 ###### End ######
 
 #### File 2713: food_eff_23 ####
-防御が
+<196><237><250>
 ###### End ######
 
 #### File 2714: food_eff_24 ####
-移動力が
+<582>E<385><250>
 ###### End ######
 
 #### File 2715: food_eff_25 ####
-攻撃力が
+<600><166><385><250>
 ###### End ######
 
 #### File 2716: food_eff_26 ####
-癒しの護符の効果
+<390><340><103><161><387><103><620><621>
 ###### End ######
 
 #### File 2717: food_eff_27 ####
-毒回復率補正
+<376><512><513><698><203><324>
 ###### End ######
 
 #### File 2718: food_eff_28 ####
-スキル「反撃」の効果
+a<125>f<786><781><166><787><103><620><621>
 ###### End ######
 
 #### File 2719: food_eff_29 ####
-スキル「待ち伏せ」の効果
+a<125>f<786><626><584><755><176><787><103><620><621>
 ###### End ######
 
 #### File 2720: food_eff_30 ####
-スキル「弓回避」の効果
+a<125>f<786><180><512><776><787><103><620><621>
 ###### End ######
 
 #### File 2721: food_eff_31 ####
-スキル「魔法回避」の効果
+a<125>f<786><344><784><512><776><787><103><620><621>
 ###### End ######
 
 #### File 2722: food_eff_32 ####
-スキル「連続」の効果
+a<125>f<786><284><625><787><103><620><621>
 ###### End ######
 
 #### File 2723: food_eff_33 ####
-軽傷無効
+<348><744><405><620>
 ###### End ######
 
 #### File 2724: food_eff_34 ####
-騎馬のダメージ減少
+<151>d<103>x:zzz<782><279>
 ###### End ######
 
 #### File 2725: food_eff_35 ####
-騎馬ＨＰ回復
+<151>a<563><512><513>
 ###### End ######
 
 #### File 2726: food_eff_36 ####
-幸運増加
+<788><789><142><785>
 ###### End ######
 
 #### File 2727: food_eff_37 ####
-取得経験値増加
+<749><790><615><182><791><142><785>
 ###### End ######
 
 #### File 2728: food_eff_38 ####
-剣・槍・斧・盾技能上昇
+A<635><245><635><247><635><333><792><553><358><793>
 ###### End ######
 
 #### File 2729: food_eff_39 ####
-魔法技能上昇
+<344><784><792><553><358><793>
 ###### End ######
 
 #### File 2730: food_eff_40 ####
-弓・石弓技能上昇
+<180><635><346><180><792><553><358><793>
 ###### End ######
 
 #### File 2731: food_eff_41 ####
-ヒールオーブ効果補正
+<185>dssdffdsfds<620><621><203><324>
 ###### End ######
 
 #### File 2732: food_eff_42 ####
-敵戦闘不能確率増加
+<619><319>B<552><553><627><698><142><785>
 ###### End ######
 
 #### File 2733: food_eff_43 ####
-敵軽傷確率増加
+<619><348><744><627><698><142><785>
 ###### End ######
 
 #### File 2734: food_eff_44 ####
-軽傷確率増加
+<348><744><627><698><142><785>
 ###### End ######
 
 #### File 2735: food_eff_50 ####
-ＨＰは増加しなかった
+<563><339><142><785><340><457><175><312><323>
 ###### End ######
 
 #### File 2736: food_eff_51 ####
-ＨＰは減少しなかった
+<563><339><782><279><340><457><175><312><323>
 ###### End ######
 
 #### File 2737: food_eff_52 ####
-回避率は増加しなかった
+<512><776><698><339><142><785><340><457><175><312><323>
 ###### End ######
 
 #### File 2738: food_eff_53 ####
-回避率は減少しなかった
+<512><776><698><339><782><279><340><457><175><312><323>
 ###### End ######
 
 #### File 2739: food_eff_54 ####
-致命率は増加しなかった
+<373><374><698><339><142><785><340><457><175><312><323>
 ###### End ######
 
 #### File 2740: food_eff_55 ####
-致命率は減少しなかった
+<373><374><698><339><782><279><340><457><175><312><323>
 ###### End ######
 
 #### File 2741: food_eff_56 ####
-命中率は増加しなかった
+<374><233><698><339><142><785><340><457><175><312><323>
 ###### End ######
 
 #### File 2742: food_eff_57 ####
-命中率は減少しなかった
+<374><233><698><339><782><279><340><457><175><312><323>
 ###### End ######
 
 #### File 2743: food_eff_58 ####
-筋力は増加しなかった
+<411><385><339><142><785><340><457><175><312><323>
 ###### End ######
 
 #### File 2744: food_eff_59 ####
-筋力は減少しなかった
+<411><385><339><782><279><340><457><175><312><323>
 ###### End ######
 
 #### File 2745: food_eff_60 ####
-俊敏は増加しなかった
+<383><384><339><142><785><340><457><175><312><323>
 ###### End ######
 
 #### File 2746: food_eff_61 ####
-俊敏は減少しなかった
+<383><384><339><782><279><340><457><175><312><323>
 ###### End ######
 
 #### File 2747: food_eff_62 ####
-精神は増加しなかった
+<379><339><142><785><340><457><175><312><323>
 ###### End ######
 
 #### File 2748: food_eff_63 ####
-精神は減少しなかった
+<379><339><782><279><340><457><175><312><323>
 ###### End ######
 
 #### File 2749: food_eff_64 ####
-防御は増加しなかった
+<196><237><339><142><785><340><457><175><312><323>
 ###### End ######
 
 #### File 2750: food_eff_65 ####
-防御は減少しなかった
+<196><237><339><782><279><340><457><175><312><323>
 ###### End ######
 
 #### File 2751: food_eff_66 ####
-移動力は増加しなかった
+<582>E<385><339><142><785><340><457><175><312><323>
 ###### End ######
 
 #### File 2752: food_eff_67 ####
-移動力は減少しなかった
+<582>E<385><339><782><279><340><457><175><312><323>
 ###### End ######
 
 #### File 2753: food_eff_68 ####
-攻撃力は増加しなかった
+<600><166><385><339><142><785><340><457><175><312><323>
 ###### End ######
 
 #### File 2754: food_eff_69 ####
-攻撃力は減少しなかった
+<600><166><385><339><782><279><340><457><175><312><323>
 ###### End ######
 
-#### File 2755: food_eff_senzai ####
-食事効果：
+#### File 2755: food_eff_big ####
+<230><329><234>
 ###### End ######
 
-#### File 2756: food_eff_big ####
-（大）
+#### File 2756: food_eff_senzai ####
+<482><794><620><621><701>
 ###### End ######
 
 #### File 2757: food_eff_middle ####
-（中）
+<230><233><234>
 ###### End ######
 
 #### File 2758: food_eff_small ####
-（小）
+<230><435><234>
 ###### End ######
 
 #### File 2759: skill001 ####
-開錠
+<299><795>
 ###### End ######
 
 #### File 2760: skill001_exp ####
-扉や門、宝箱を開けることができます
+V<453>T<796><410><436><704><299><419>~<294><637><250><708><707><575>
 ###### End ######
 
 #### File 2761: skill002 ####
-再移動
+<797><582>E
 ###### End ######
 
 #### File 2762: skill002_exp ####
-攻撃した後に残った移動力で移動できます
+<600><166><340><323><798><484><670><312><323><582>E<385><708><582>E<708><707><575>
 ###### End ######
 
 #### File 2763: skill003 ####
-先制射撃
+<799><709><255><166>
 ###### End ######
 
 #### File 2764: skill003_exp ####
-射撃待機中、射程内に入ってきた敵を攻撃します
+<255><166><626><603><233><796><255><800><302><484><282><312>"<323><619><704><600><166><340><707><575>
 ###### End ######
 
 #### File 2765: skill004 ####
-索敵
+<694><619>
 ###### End ######
 
 #### File 2766: skill004_exp ####
-３ヘクス以内の地形に隠れた敵が見えます
+K<131>sa<579><302><103><491><362><484><801><322><323><619><250><705><485><707><575>
 ###### End ######
 
 #### File 2767: skill005 ####
-三連射
+<172><284><255>
 ###### End ######
 
 #### File 2768: skill005_exp ####
-弓で三連続攻撃を行います
+<180><708><172><284><625><600><166><704><288><212><707><575>
 ###### End ######
 
 #### File 2769: skill006 ####
-反撃
+<781><166>
 ###### End ######
 
 #### File 2770: skill006_exp ####
-攻撃されてダメージを受けた場合でも反撃できます
+<600><166><414><322>"x:zo<704><680><419><323><285><708><747><781><166><708><707><575>
 ###### End ######
 
 #### File 2771: skill007 ####
-盾熟練
+<333><802><717>
 ###### End ######
 
 #### File 2772: skill007_exp ####
-盾の発動率が＋１８％上昇します
+<333><103><751>E<698><250><357>IP<803><358><793><340><707><575>
 ###### End ######
 
 #### File 2773: skill008 ####
-手加減
+<256><785><782>
 ###### End ######
 
 #### File 2774: skill008_exp ####
-相手のＨＰを１残します
+<804><256><103><563><704>I<670><340><707><575>
 ###### End ######
 
 #### File 2775: skill009 ####
-連続
+<284><625>
 ###### End ######
 
 #### File 2776: skill009_exp ####
-２回続けて攻撃する場合があります
+J<512><625><419>"<600><166><575>~<285><250><581><251><707><575>
 ###### End ######
 
 #### File 2777: skill010 ####
-待伏せ
+<626><755><176>
 ###### End ######
 
 #### File 2778: skill010_exp ####
-攻撃を仕掛けられたときに先手を取れることがあります
+<600><166><704><686><653><419><314><322><323><637><484><799><256><704><749><322>~<294><637><250><581><251><707><575>
 ###### End ######
 
 #### File 2779: skill011 ####
-怒り
+<805><251>
 ###### End ######
 
 #### File 2780: skill011_exp ####
-敵の攻撃を受けたときに反撃することがあります
+<619><103><600><166><704><680><419><323><637><484><781><166><575>~<294><637><250><581><251><707><575>
 ###### End ######
 
 #### File 2781: skill012 ####
-槍回避
+<245><512><776>
 ###### End ######
 
 #### File 2782: skill012_exp ####
-槍の攻撃があたりにくくなります
+<245><103><600><166><250><581><323><251><484><774><774><457><251><707><575>
 ###### End ######
 
 #### File 2783: skill013 ####
-挑発
+<750><751>
 ###### End ######
 
 #### File 2784: skill013_exp ####
-５ヘクス以内の敵を自分にひきつけます
+M<131>sa<579><302><103><619><704>D<806><484><807><338><419><707><575>
 ###### End ######
 
 #### File 2785: skill014 ####
-結界
+<808><809>
 ###### End ######
 
 #### File 2786: skill014_exp ####
-３ヘクス以内の味方の命中と回避が１５％上昇します
+K<131>sa<579><302><103><810><361><103><374><233><637><512><776><250>IM<803><358><793><340><707><575>
 ###### End ######
 
 #### File 2787: skill015 ####
-護衛
+<161><162>
 ###### End ######
 
 #### File 2788: skill015_exp ####
-指定したユニットが攻撃を受けると代わりに戦います
+<197><276><340><323><129>?rh<250><600><166><704><680><419>~<637><476><758><251><484><319><212><707><575>
 ###### End ######
 
 #### File 2789: skill016 ####
-神舞剣
+<811>A
 ###### End ######
 
 #### File 2790: skill016_exp ####
-舞う様に剣を振るって大ダメージ
+<811><674><812><484>A<704><602>~<312>"<329>x:
 ###### End ######
 
 #### File 2791: skill017 ####
-弓回避
+<180><512><776>
 ###### End ######
 
 #### File 2792: skill017_exp ####
-弓の攻撃があたりにくくなります
+<180><103><600><166><250><581><323><251><484><774><774><457><251><707><575>
 ###### End ######
 
 #### File 2793: skill018 ####
-指揮官
+<197><198>
 ###### End ######
 
 #### File 2794: skill018_exp ####
-３ヘクス以内の味方の命中率が１０％上昇します
+K<131>sa<579><302><103><810><361><103><374><233><698><250>IR<803><358><793><340><707><575>
 ###### End ######
 
 #### File 2795: skill019 ####
-早熟
+<813><802>
 ###### End ######
 
 #### File 2796: skill019_exp ####
-低レベルで敵を倒したときの経験値が若干増えます
+<606><708><619><704><814><340><323><637><103><615><182><791><250><815><816><142><485><707><575>
 ###### End ######
 
 #### File 2797: skill020 ####
-見切り
+<705><573><251>
 ###### End ######
 
 #### File 2798: skill020_exp ####
-相手の致命攻撃を封じます
+<804><256><103><373><374><600><166><704><817><818><707><575>
 ###### End ######
 
 #### File 2799: skill021 ####
-シャドウ
+p<93>db
 ###### End ######
 
 #### File 2800: skill021_exp ####
-パラメータを見ることができません
+z1:Z<91><704><705>~<294><637><250><708><707><176><462>
 ###### End ######
 
 #### File 2801: skill022 ####
-盗む
+<112><819>
 ###### End ######
 
 #### File 2802: skill022_exp ####
-装備以外の敵のアイテムを奪い取れます
+<820>X<579><580><103><619><103>kt3-<704><757><212><749><322><707><575>
 ###### End ######
 
 #### File 2803: skill023 ####
-巫女の祈り
+<821><280><103><386><251>
 ###### End ######
 
 #### File 2804: skill023_exp ####
-暗黒魔法を封じることができます
+<173><174><344><784><704><817><818>~<294><637><250><708><707><575>
 ###### End ######
 
 #### File 2805: skill024 ####
-ヘイト
+<131>th
 ###### End ######
 
 #### File 2806: skill024_exp ####
-攻撃を受けた相手を狙う
+<600><166><704><680><419><323><804><256><704><165><674>
 ###### End ######
 
 #### File 2807: skill025 ####
-気合
+<417><285>
 ###### End ######
 
 #### File 2808: skill025_exp ####
-気合いをためて命中率と物理攻撃力を上昇させます
+<417><285><212><704><323><763>"<374><233><698><637><546><696><600><166><385><704><358><793><414><176><707><575>
 ###### End ######
 
 #### File 2809: skill026 ####
-癒し
+<390><340>
 ###### End ######
 
 #### File 2810: skill026_exp ####
-周囲の味方のＨＰを少しだけ回復します
+<822><164><103><810><361><103><563>)<704><279><340><463><419><512><513><340><707><575>
 ###### End ######
 
 #### File 2811: skill027 ####
-必殺
+<823><328>
 ###### End ######
 
 #### File 2812: skill027_exp ####
-次の一撃の致命率が上昇します
+<824><103>u<166><103><373><374><698><250><358><793><340><707><575>
 ###### End ######
 
 #### File 2813: skill028 ####
-支援
+<158><143>
 ###### End ######
 
 #### File 2814: skill028_exp ####
-５ヘクス以内の味方の命中率が３％上昇します
+M<131>sa<579><302><103><810><361><103><374><233><698><250>K<803><358><793><340><707><575>
 ###### End ######
 
 #### File 2815: skill029 ####
-自在移動
+D<556><582>E
 ###### End ######
 
 #### File 2816: skill029_exp ####
-建物以外の地形の進入ロスを無視して移動できます
+<825><546><579><580><103><491><362><103><826><282>qa<704><405><249><340>"<582>E<708><707><575>
 ###### End ######
 
 #### File 2817: skill030 ####
-全力回避
+<567><385><512><776>
 ###### End ######
 
 #### File 2818: skill030_exp ####
-全力回避中、回避率が５０％上昇します
+<567><385><512><776><233><796><512><776><698><250>MR<803><358><793><340><707><575>
 ###### End ######
 
 #### File 2819: skill031 ####
-斧防御
+<247><196><237>
 ###### End ######
 
 #### File 2820: skill031_exp ####
-斧装備時に防御状態で待機します
+<247><820>X<607><484><196><237><649><756><708><626><603><340><707><575>
 ###### End ######
 
 #### File 2821: skill032 ####
-強弓
+<254><180>
 ###### End ######
 
 #### File 2822: skill032_exp ####
-射程＋１の距離が攻撃できます
+<255><800><357>I<103><827><768><250><600><166><708><707><575>
 ###### End ######
 
 #### File 2823: skill033 ####
-狩人
+<217><138>
 ###### End ######
 
 #### File 2824: skill033_exp ####
-森にいる敵の地形効果を無視することができます
+<102><484><212>~<619><103><491><362><620><621><704><405><249><575>~<294><637><250><708><707><575>
 ###### End ######
 
 #### File 2825: skill034 ####
-狙撃
+<165><166>
 ###### End ######
 
 #### File 2826: skill034_exp ####
-弓や石弓の命中率が上昇します
+<180><453><346><180><103><374><233><698><250><358><793><340><707><575>
 ###### End ######
 
 #### File 2827: skill035 ####
-泳ぐ
+<828><829>
 ###### End ######
 
 #### File 2828: skill035_exp ####
-川、海、湖、浅瀬の上を平地と同様に移動できます
+<497><796><123><796><501><796><498><499><103><358><704><490><491><637><113><812><484><582>E<708><707><575>
 ###### End ######
 
 #### File 2829: skill036 ####
-女神の守り
+<280><103><150><251>
 ###### End ######
 
 #### File 2830: skill036_exp ####
-３ヘクス以内の味方の魔法防御が＋５されます
+K<131>sa<579><302><103><810><361><103><344><784><196><237><250><357>M<414><322><707><575>
 ###### End ######
 
 #### File 2831: skill037 ####
-探索
+<830><694>
 ###### End ######
 
 #### File 2832: skill037_exp ####
-隠されたアイテムを探し出して入手できます
+<801><414><322><323>kt3-<704><830><340><540><340>"<282><256><708><707><575>
 ###### End ######
 
 #### File 2833: skill038 ####
-再攻撃
+<797><600><166>
 ###### End ######
 
 #### File 2834: skill038_exp ####
-攻撃後もう一度攻撃できます
+<600><166><798><747><674>u<380><600><166><708><707><575>
 ###### End ######
 
 #### File 2835: skill039 ####
-死闘
+<461>B
 ###### End ######
 
 #### File 2836: skill039_exp ####
-どちらかが死亡するまで最大５回継続して戦闘します
+<350><584><314><175><250><461><232><575>~<707><708><594><329>M<512><624><625><340>"<319>B<340><707><575>
 ###### End ######
 
 #### File 2837: skill040 ####
-馬交換
+<772><773>
 ###### End ######
 
 #### File 2838: skill040_exp ####
-隣接する味方ユニットと馬を交換できます
+<831><832><575>~<810><361><129>?rh<637><704><772><773><708><707><575>
 ###### End ######
 
 #### File 2839: skill041 ####
-投擲
+<833><834>
 ###### End ######
 
 #### File 2840: skill041_exp ####
-戦闘終了後、自動的に投擲前の装備に戻します
+<319>B<631><632><798><796>DE<835><484><833><834><551><103><820>X<484><732><340><707><575>
 ###### End ######
 
 #### File 2841: skill042 ####
-受け流し
+<680><419><391><340>
 ###### End ######
 
 #### File 2842: skill042_exp ####
-敵の攻撃を受け流すことがあります
+<619><103><600><166><704><680><419><391><575><294><637><250><581><251><707><575>
 ###### End ######
 
 #### File 2843: skill043 ####
-反撃装備
+<781><166><820>X
 ###### End ######
 
 #### File 2844: skill043_exp ####
-攻撃を受けた時に装備変更することがあります
+<600><166><704><680><419><323><607><484><820>X<836><730><575>~<294><637><250><581><251><707><575>
 ###### End ######
 
 #### File 2845: skill044 ####
-強健
+<254><837>
 ###### End ######
 
 #### File 2846: skill044_exp ####
-軽傷、戦闘不能になりません
+<348><744><796><319>B<552><553><484><457><251><707><176><462>
 ###### End ######
 
 #### File 2847: skill045 ####
-虚弱
+<838><839>
 ###### End ######
 
 #### File 2848: skill045_exp ####
-戦闘不能になりやすい
+<319>B<552><553><484><457><251><453><575><212>
 ###### End ######
 
 #### File 2849: skill046 ####
-精神集中
+<379><430><233>
 ###### End ######
 
 #### File 2850: skill046_exp ####
-魔法攻撃の命中率、攻撃力が上昇します
+<344><784><600><166><103><374><233><698><796><600><166><385><250><358><793><340><707><575>
 ###### End ######
 
 #### File 2851: skill047 ####
-特殊支援
+<529><530><158><143>
 ###### End ######
 
 #### File 2852: skill047_exp ####
-Reese隣接時にReeseの致命率が１００％になる
+Риз<831><832><607><484>Риз<103><373><374><698><250>IRR<803><484><457>~
 ###### End ######
 
 #### File 2853: skill048 ####
-愛馬
+<840>
 ###### End ######
 
 #### File 2854: skill048_exp ####
-馬のＨＰが徐々に（章ごとに）回復します
+<103><563>)<250><841><842><484><230><706><843><637><484><234><512><513><340><707><575>
 ###### End ######
 
 #### File 2855: skill049 ####
-強奪
+<254><757>
 ###### End ######
 
 #### File 2856: skill049_exp ####
-敵を倒すと所持品を入手することがあります
+<619><704><814><575><637><227><669><648><704><282><256><575>~<294><637><250><581><251><707><575>
 ###### End ######
 
 #### File 2857: skill050 ####
-略奪
+<844><757>
 ###### End ######
 
 #### File 2858: skill050_exp ####
-敵を倒すとお金を入手できます
+<619><704><814><575><637><685><423><704><282><256><708><707><575>
 ###### End ######
 
 #### File 2859: skill051 ####
-篭手
+<845><256>
 ###### End ######
 
 #### File 2860: skill051_exp ####
-命中時に相手の盾装備を解除することがあります
+<374><233><607><484><804><256><103><333><820>X<704><846><847><575>~<294><637><250><581><251><707><575>
 ###### End ######
 
 #### File 2861: skill052 ####
-居合
+<848><285>
 ###### End ######
 
 #### File 2862: skill052_exp ####
-反撃時に確率で発生し、命中率と致命率が上昇します
+<781><166><607><484><627><698><708><751>F<340><796><374><233><698><637><373><374><698><250><358><793><340><707><575>
 ###### End ######
 
 #### File 2863: skill053 ####
-粉砕
+<341><342>
 ###### End ######
 
 #### File 2864: skill053_exp ####
-斧、大剣の攻撃力が上昇します。但し防御は下がります
+<247><796><329>A<103><600><166><385><250><358><793><340><707><575><849><850><340><196><237><339><623><250><251><707><575>
 ###### End ######
 
 #### File 2865: skill054 ####
-スリ取るⅡ
+aY<749>~<352>
 ###### End ######
 
 #### File 2866: skill054_exp ####
-戦闘時に敵からアイテムを入手できます
+<319>B<607><484><619><175><314>kt3-<704><282><256><708><707><575>
 ###### End ######
 
 #### File 2867: skill055 ####
-加護
+<785><161>
 ###### End ######
 
 #### File 2868: skill055_exp ####
-死亡しにくくなります
+<461><232><340><484><774><774><457><251><707><575>
 ###### End ######
 
 #### File 2869: skill056 ####
-武器手入
+<558><651><256><282>
 ###### End ######
 
 #### File 2870: skill056_exp ####
-装備武器が少しだけ壊れにくくなります
+<820>X<558><651><250><279><340><463><419><321><322><484><774><774><457><251><707><575>
 ###### End ######
 
 #### File 2871: skill057 ####
-潜む
+<851><819>
 ###### End ######
 
 #### File 2872: skill057_exp ####
-森や建物で姿を隠すことができます
+<102><453><825><546><708><769><704><801><575><294><637><250><708><707><575>
 ###### End ######
 
 #### File 2873: skill058 ####
-全力移動
+<567><385><582>E
 ###### End ######
 
 #### File 2874: skill058_exp ####
-移動力を＋１して移動できます
+<582>E<385><704><357>I<340>"<582>E<708><707><575>
 ###### End ######
 
 #### File 2875: skill059 ####
-ランス
+1oa
 ###### End ######
 
 #### File 2876: skill059_exp ####
-ランスを装備することができます
+1oa<704><820>X<575>~<294><637><250><708><707><575>
 ###### End ######
 
 #### File 2877: skill060 ####
-大剣
+<329>A
 ###### End ######
 
 #### File 2878: skill060_exp ####
-大剣を装備することができます
+<329>A<704><820>X<575>~<294><637><250><708><707><575>
 ###### End ######
 
 #### File 2879: skill061 ####
-名馬騎乗
+H<151><771>
 ###### End ######
 
 #### File 2880: skill061_exp ####
-付加効果を持つ馬に騎乗しています
+<418><785><620><621><704><669><338><484><151><771><340>"<212><707><575>
 ###### End ######
 
 #### File 2881: skill061_exp01 ####
-イシス白馬：俊敏＋５
+tpa<399><701><383><384><357>M
 ###### End ######
 
 #### File 2882: skill061_exp02 ####
-シノン馬：俊敏＋２
+p<121>o<701><383><384><357>J
 ###### End ######
 
 #### File 2883: skill061_exp03 ####
-リガ黒馬：攻撃力＋１
+Y<99><174><701><600><166><385><357>I
 ###### End ######
 
 #### File 2884: skill061_exp04 ####
-リガ駿馬：移動力＋１
+Y<99><460><701><582>E<385><357>I
 ###### End ######
 
 #### File 2885: skill061_exp05 ####
-モラキア軍馬：防御＋３
+<148>1<125>k　<701><196><237><357>K
 ###### End ######
 
 #### File 2886: skill061_exp06 ####
-イシス駿馬：移動力＋１
+tpa<460><701><582>E<385><357>I
 ###### End ######
 
 #### File 2887: skill061_exp07 ####
-ティコ：攻撃＋１、移動＋１、俊敏＋５、愛馬効果
+34<130><701><600><166><357>I<796><582>E<357>I<796><383><384><357>M<796><840><620><621>
 ###### End ######
 
 #### File 2888: skill_etc ####
-‥他
+<852><570>
 ###### End ######
 
 #### File 2889: horse_eff01 ####
-俊敏＋５
+<383><384><357>M
 ###### End ######
 
 #### File 2890: horse_eff02 ####
-俊敏＋２
+<383><384><357>J
 ###### End ######
 
 #### File 2891: horse_eff03 ####
-攻撃力＋１
+<600><166><385><357>I
 ###### End ######
 
 #### File 2892: horse_eff04 ####
-移動力＋１
+<582>E<385><357>I
 ###### End ######
 
 #### File 2893: horse_eff05 ####
-防御＋３
+<196><237><357>K
 ###### End ######
 
 #### File 2894: horse_eff06 ####
-移動力＋１
+<582>E<385><357>I
 ###### End ######
 
 #### File 2895: horse_eff07 ####
-力防俊精＋３
+<385><196><383><379><357>K
 ###### End ######
 
 #### File 2896: skill062 ####
-疾走
+<853><96>
 ###### End ######
 
 #### File 2897: skill062_exp ####
-移動力が＋１されます
+<582>E<385><250><357>I<414><322><707><575>
 ###### End ######
 
 #### File 2898: skill063 ####
-剣回避
+A<512><776>
 ###### End ######
 
 #### File 2899: skill063_exp ####
-剣の攻撃があたりにくくなります
+A<103><600><166><250><581><323><251><484><774><774><457><251><707><575>
 ###### End ######
 
 #### File 2900: skill064 ####
-斧回避
+<247><512><776>
 ###### End ######
 
 #### File 2901: skill064_exp ####
-斧の攻撃があたりにくくなります
+<247><103><600><166><250><581><323><251><484><774><774><457><251><707><575>
 ###### End ######
 
 #### File 2902: skill065 ####
-限定装備
+<854><276><820>X
 ###### End ######
 
 #### File 2903: skill065_exp ####
-ランク３までの武器や盾しか使いこなせません
+1osK<707><708><103><558><651><453><333><340><175><305><212><294><457><176><707><176><462>
 ###### End ######
 
 #### File 2904: skill066 ####
-改宗
+<855><856>
 ###### End ######
 
 #### File 2905: skill066_exp ####
-ラーズ神官、ハイプReeseトにチェンジできる
+1Zy<796><92>t<97>Ризh<484><708>~
 ###### End ######
 
 #### File 2906: skill067 ####
-上級装備
+<358><359><820>X
 ###### End ######
 
 #### File 2907: skill067_exp ####
-レベル＋７ランクまでの武器や盾が使いこなせます
+<357>O1os<707><708><103><558><651><453><333><250><305><212><294><457><176><707><575>
 ###### End ######
 
 #### File 2908: skill068 ####
-魔法回避
+<344><784><512><776>
 ###### End ######
 
 #### File 2909: skill068_exp ####
-魔法攻撃があたりにくくなります
+<344><784><600><166><250><581><323><251><484><774><774><457><251><707><575>
 ###### End ######
 
 #### File 2910: skill069 ####
-スリ取る
+aY<749>~
 ###### End ######
 
 #### File 2911: skill069_exp ####
-戦闘時に敵からアイテムを入手できます
+<319>B<607><484><619><175><314>kt3-<704><282><256><708><707><575>
 ###### End ######
 
 #### File 2912: skill070 ####
-詠唱
+<857><775>
 ###### End ######
 
 #### File 2913: skill070_exp ####
-装備変更無しでヒール等の補助魔法が使えます
+<820>X<836><730><405><340><708><185>Zf<858><103><203><578><344><784><250><305><485><707><575>
 ###### End ######
 
 #### File 2914: skill071 ####
-低速
+<606><343>
 ###### End ######
 
 #### File 2915: skill071_exp ####
-移動力が−１されます
+<582>E<385><250><711>I<414><322><707><575>
 ###### End ######
 
 #### File 2916: skill072 ####
-フォーク
+6cZs
 ###### End ######
 
 #### File 2917: skill072_exp ####
-フォークが装備できます
+6cZs<250><820>X<708><707><575>
 ###### End ######
 
 #### File 2918: skill073 ####
-追撃
+<859><166>
 ###### End ######
 
 #### File 2919: skill073_exp ####
-攻撃数が＋１されることがあります
+<600><166><557><250><357>I<414><322>~<294><637><250><581><251><707><575>
 ###### End ######
 
 #### File 2920: skill074 ####
-連射
+<284><255>
 ###### End ######
 
 #### File 2921: skill074_exp ####
-弓で二連続攻撃を行います
+<180><708><171><284><625><600><166><704><288><212><707><575>
 ###### End ######
 
 #### File 2922: skill075 ####
-指揮官Ⅱ
+<197><198><352>
 ###### End ######
 
 #### File 2923: skill075_exp ####
-３ヘクス以内の味方の回避率が５％上昇します
+K<131>sa<579><302><103><810><361><103><512><776><698><250>M<803><358><793><340><707><575>
 ###### End ######
 
 #### File 2924: skill076 ####
-帰還
+<440><441>
 ###### End ######
 
 #### File 2925: skill076_exp ####
-マップから離脱できる
+ir<97><175><314><768><95><708>~
 ###### End ######
 
 #### File 2926: skill077 ####
-迷彩
+<860><861>
 ###### End ######
 
 #### File 2927: skill077_exp ####
-地形にまぎれ地形効果が１．５倍になる
+<491><362><484><707><177><322><491><362><620><621><250>I<862>M<863><484><457>~
 ###### End ######
 
 #### File 2928: skill078 ####
-夜目
+<864><761>
 ###### End ######
 
 #### File 2929: skill078_exp ####
-索敵マップでの視界が＋１される
+<694><619>ir<97><708><103><249><809><250><357>I<414><322>~
 ###### End ######
 
 #### File 2930: skill079 ####
-連携
+<284>+
 ###### End ######
 
 #### File 2931: skill079_exp ####
-３ヘクス以内の味方と連携効果があります
+K<131>sa<579><302><103><810><361><637><284>+<620><621><250><581><251><707><575>
 ###### End ######
 
 #### File 2932: skill080 ####
-崖移動
+<515><582>E
 ###### End ######
 
 #### File 2933: skill080_exp ####
-崖地形でも回避率が０％にならない
+<515><491><362><708><747><512><776><698><250>R<803><484><457><314><457><212>
 ###### End ######
 
 #### File 2934: skill081 ####
-奇襲
+<388><865>
 ###### End ######
 
 #### File 2935: skill081_exp ####
-反撃を受けない
+<781><166><704><680><419><457><212>
 ###### End ######
 
 #### File 2936: skill082 ####
-捨て身
+'"<541>
 ###### End ######
 
 #### File 2937: skill082_exp ####
-命中率が上昇しますが、必ず相手の反撃を受けます
+<374><233><698><250><358><793><340><707><575><250><796><823><866><804><256><103><781><166><704><680><419><707><575>
 ###### End ######
 
 #### File 2938: skill083 ####
-当て身
+<867>"<541>
 ###### End ######
 
 #### File 2939: skill083_exp ####
-攻撃力が半減し、軽傷確率が上昇します
+<600><166><385><250><868><782><340><796><348><744><627><698><250><358><793><340><707><575>
 ###### End ######
 
 #### File 2940: skill084 ####
-低速Ⅱ
+<606><343><352>
 ###### End ######
 
 #### File 2941: skill084_exp ####
-移動力−１
+<582>E<385><711>I
 ###### End ######
 
 #### File 2942: skill085 ####
-強健Ⅱ
+<254><837><352>
 ###### End ######
 
 #### File 2943: skill085_exp ####
-軽傷、戦闘不能になりません
+<348><744><796><319>B<552><553><484><457><251><707><176><462>
 ###### End ######
 
 #### File 2944: skill086 ####
-自己回復
+D<869><512><513>
 ###### End ######
 
 #### File 2945: skill086_exp ####
-自分自身にヒールをかけることができる
+D<806>D<541><484><185>Zf<704><175><419>~<294><637><250><708>~
 ###### End ######
 
 #### File 2946: skill087 ####
-必殺Ⅱ
+<823><328><352>
 ###### End ######
 
 #### File 2947: skill087_exp ####
-致命率にレベルが加算される
+<373><374><698><484><250><785><870><414><322>~
 ###### End ######
 
 #### File 2948: skill088 ####
-乙女の守り
+<871><280><103><150><251>
 ###### End ######
 
 #### File 2949: skill088_exp ####
-３ヘクス以内の味方の物理防御が＋５されます
+K<131>sa<579><302><103><810><361><103><546><696><196><237><250><357>M<414><322><707><575>
 ###### End ######
 
 #### File 2950: skill089 ####
-衰弱
+<872><839>
 ###### End ######
 
 #### File 2951: skill089_exp ####
-パラメータが半減している状態
+z1:Z<91><250><868><782><340>"<212>~<649><756>
 ###### End ######
 
 #### File 2952: skill090 ####
-峰打ち
+<873><874><584>
 ###### End ######
 
 #### File 2953: skill090_exp ####
-相手を戦闘不能にしやすくなる
+<804><256><704><319>B<552><553><484><340><453><575><774><457>~
 ###### End ######
 
 #### File 2954: skill_exp_opt1 ####
-（あとターン）
+<230><581><637><91>Zo<234>
 ###### End ######
 
 #### File 2955: skill_exp_opt2 ####
-（使用可能）
+<230><305><875><553><234>
 ###### End ######
 
 #### File 2956: skill_exp_opt3 ####
-（あと１２３４５６７８９０回）
+<230><581><637>IJKLMNOPQR<512><234>
 ###### End ######
 
-#### File 2957: status_pow ####
-未使用
+#### File 2957: status_mag ####
+<274><305>
 ###### End ######
 
-#### File 2958: status_mag ####
-未使用
+#### File 2958: status_pow ####
+<274><305>
 ###### End ######
 
 #### File 2959: status_def ####
-未使用
+<274><305>
 ###### End ######
 
 #### File 2960: status_chin ####
-未使用
+<274><305>
 ###### End ######
 
-#### File 2961: status_ouen ####
-未使用
+#### File 2961: status_konran ####
+<274><305>
 ###### End ######
 
-#### File 2962: status_konran ####
-未使用
+#### File 2962: status_ouen ####
+<274><305>
 ###### End ######
 
 #### File 2963: status_kobu ####
-未使用
+<274><305>
 ###### End ######
 
 #### File 2964: status_kyofu ####
-未使用
+<274><305>
 ###### End ######
 
 #### File 2965: synth_item ####
-−以下のアイテムの素材です−
+<711><579><623><103>kt3-<103><466><467><708><575><711>
 ###### End ######
 
-#### File 2966: warning_menuconf ####
-メニューエディットモードに入ります
+#### File 2966: cannot_enter ####
+<582>E<799><484><129>?rh<250><212><707><575><748>
 ###### End ######
 
-#### File 2967: cannot_enter ####
-移動先にユニットがいます！
+#### File 2967: cannot_move ####
+<569><103><491><362><712><339><582>E<708><707><176><462><748>
 ###### End ######
 
-#### File 2968: cannot_move ####
-その地形へは移動できません！
+#### File 2968: warning_menuconf ####
+:?<132>Zel4rh<148>Zd<484><282><251><707><575>
 ###### End ######
 
-#### File 2969: waring_not_enter ####
-ここに入ることはできません
+#### File 2969: error_repare ####
+<670><251><512><557><250><646><314><457><212><103><708><527><696><708><707><176><462>
 ###### End ######
 
-#### File 2970: error_repare ####
-残り回数が足らないので修理できません
+#### File 2970: waring_not_enter ####
+<294><294><484><282>~<294><637><339><708><707><176><462>
 ###### End ######
 
 #### File 2971: cannot_pull ####
-しかし引き抜けなかった
+<340><175><340><449><876><419><457><175><312><323>
 ###### End ######
 
-#### File 2972: kigou ####
-！？＃＄＆／・（）【】剣槍斧弓盾炎雷風魔法宝用EX高低矢素材売却携帯袋武器防具専短大精神石薬特別中下級保存重女性騎士Mercenary男
+#### File 2972: alphal ####
+<725><588><542><726><590><599><589><563><883><884><885><366><365><598><597>)<886><622><360><887><888><889><564><98><724><890>
 ###### End ######
 
-#### File 2973: number ####
-０１２３４５６７８９
+#### File 2973: kigou ####
+<748><547><877><878><879><500><635><230><234><660><662>A<245><247><180><333><351><336><355><344><784><410>EX<593><606><368><466><467><675><677>+/*<558><651><196><559><880><320><329><379><346><413><529><534><233><623><359><881><882><349><280><533><151>CНаёмник<271>
 ###### End ######
 
-#### File 2974: alphal ####
-ＡＢＣＤＥＦＧＨＩＪＫＬＭＮＯＰＱＲＳＴＵＶＷＸＹＺ
+#### File 2974: number ####
+RIJKLMNOPQ
 ###### End ######
 
 #### File 2975: alphas ####
-ａｂｃｄｅｆｇｈｉｊｋｌｍｎｏｐｑｒｓｔｕｖｗｘｙｚ
+<891><892><893><894><766><765><895><896><764><897><898><899><900><901><543><565><902><903><544><545><904><905><906><907><908><909>
 ###### End ######
 
 #### File 2976: hiragana ####
-ぁあぃいぅうぇえぉおかがきぎくぐけげこごさざしじすずせぜそぞただちぢっつづてでとどなにぬねのはばぱひびぴふぶぷへべぺほぼぽまみむめもゃやゅゆょよらりるれろゎわゐゑをん　　　　　　　　　　　
+<910><581><911><212><912><674><913><485><914><685><175><250><177><774><829><419><770><294><843><414><915><340><818><575><866><176><916><569><917><323><463><584><918><312><338><919>"<708><637><350><457><484><920><921><103><339><922><313><807><923><924><925><926><927><712><576><928><929><930><931><707><432><819><763><747><932><453><933><934><935><936><314><251>~<322><937><938><758><939><940><704><462>　　　　　　　　　　　
 ###### End ######
 
 #### File 2977: katakana ####
-ァアィイゥウェエォオカガキギクグケゲコゴサザシジスズセゼソゾタダチヂッツヅテデトドナニヌネノハバパヒビピフブプヘベペホボポマミムメモャヤュユョヨラリルレロヮワヰヱヲンヴヵヶ　　　　　　　　
+7k4t<127>b5ecn<116><99><125>.s;<126><133><130><111>wpayj!<119><124><91>x<941>r<122><942>3lhd,?<183>0<121><92>gz<185><184><105>6<97><131>8<128><115><188>i2-:<148><93><178><132><129><262><159>1Yfmq<943><160><944><945><946>o9<947><948>　　　　　　　　
 ###### End ######
 
